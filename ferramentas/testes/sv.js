@@ -1,0 +1,2 @@
+const http=require('http'),fs=require('fs');const mt={js:'text/javascript',css:'text/css',html:'text/html',mp3:'audio/mpeg',woff2:'font/woff2'};
+module.exports=(D='/home/user/pipa')=>new Promise(k=>{const s=http.createServer((q,r)=>{let f=D+decodeURIComponent(q.url.split(/[?#]/)[0]);if(f.endsWith('/'))f+='index.html';if(!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':mt[f.split('.').pop()]||'text/plain'});fs.createReadStream(f).pipe(r)}).listen(0,()=>k({s,U:'http://localhost:'+s.address().port+'/index.html'}))});

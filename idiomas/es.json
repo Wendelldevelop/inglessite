@@ -1,0 +1,8875 @@
+{
+ "frases": [
+  {
+   "n": 0,
+   "t": "Hola",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 1,
+   "t": "Buenos días",
+   "r": "",
+   "alt": [
+    "Buen día"
+   ]
+  },
+  {
+   "n": 2,
+   "t": "Gracias",
+   "r": "",
+   "alt": [
+    "Muchas gracias"
+   ]
+  },
+  {
+   "n": 3,
+   "t": "Por favor",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 4,
+   "t": "Adiós",
+   "r": "",
+   "alt": [
+    "Chao",
+    "Hasta luego",
+    "Nos vemos"
+   ]
+  },
+  {
+   "n": 5,
+   "t": "Me llamo Ana",
+   "r": "",
+   "alt": [
+    "Mi nombre es Ana",
+    "Yo me llamo Ana"
+   ]
+  },
+  {
+   "n": 6,
+   "t": "Soy de Brasil",
+   "r": "",
+   "alt": [
+    "Yo soy de Brasil"
+   ]
+  },
+  {
+   "n": 7,
+   "t": "¿Cómo te llamas?",
+   "r": "",
+   "alt": [
+    "¿Cuál es tu nombre?",
+    "¿Cómo se llama?",
+    "¿Cómo se llama usted?",
+    "¿Cuál es su nombre?"
+   ]
+  },
+  {
+   "n": 8,
+   "t": "Mucho gusto",
+   "r": "",
+   "alt": [
+    "Encantado",
+    "Encantada",
+    "Encantado de conocerte",
+    "Encantada de conocerte"
+   ]
+  },
+  {
+   "n": 9,
+   "t": "Sí",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 10,
+   "t": "Un café, por favor",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 11,
+   "t": "Agua",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 12,
+   "t": "¿Cuánto cuesta?",
+   "r": "",
+   "alt": [
+    "¿Cuánto es?",
+    "¿Cuánto vale?",
+    "¿Qué precio tiene?"
+   ]
+  },
+  {
+   "n": 13,
+   "t": "La cuenta, por favor",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 14,
+   "t": "Está delicioso",
+   "r": "",
+   "alt": [
+    "Está buenísimo",
+    "Está muy rico",
+    "Está riquísimo",
+    "Está muy bueno"
+   ]
+  },
+  {
+   "n": 15,
+   "t": "¿Dónde está el baño?",
+   "r": "",
+   "alt": [
+    "¿Dónde queda el baño?",
+    "¿Dónde está el servicio?",
+    "¿Dónde están los servicios?",
+    "¿Dónde está el aseo?"
+   ]
+  },
+  {
+   "n": 16,
+   "t": "No entiendo",
+   "r": "",
+   "alt": [
+    "Yo no entiendo",
+    "No comprendo"
+   ]
+  },
+  {
+   "n": 17,
+   "t": "¿Habla portugués?",
+   "r": "",
+   "alt": [
+    "¿Hablas portugués?",
+    "¿Usted habla portugués?",
+    "¿Tú hablas portugués?"
+   ]
+  },
+  {
+   "n": 18,
+   "t": "Necesito ayuda",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 19,
+   "t": "Disculpe",
+   "r": "",
+   "alt": [
+    "Con permiso",
+    "Perdón",
+    "Disculpa",
+    "Perdone"
+   ]
+  },
+  {
+   "n": 20,
+   "t": "gato",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 21,
+   "t": "perro",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 22,
+   "t": "pájaro",
+   "r": "",
+   "alt": [
+    "ave"
+   ]
+  },
+  {
+   "n": 23,
+   "t": "pez",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 24,
+   "t": "conejo",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 25,
+   "t": "rojo",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 26,
+   "t": "azul",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 27,
+   "t": "amarillo",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 28,
+   "t": "verde",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 29,
+   "t": "negro",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 30,
+   "t": "manzana",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 31,
+   "t": "leche",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 32,
+   "t": "pan",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 33,
+   "t": "plátano",
+   "r": "",
+   "alt": [
+    "banana",
+    "banano",
+    "guineo"
+   ]
+  },
+  {
+   "n": 34,
+   "t": "huevo",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 35,
+   "t": "mamá",
+   "r": "",
+   "alt": [
+    "madre"
+   ]
+  },
+  {
+   "n": 36,
+   "t": "papá",
+   "r": "",
+   "alt": [
+    "padre"
+   ]
+  },
+  {
+   "n": 37,
+   "t": "bebé",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 38,
+   "t": "amigo",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 39,
+   "t": "casa",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 40,
+   "t": "Me despierto a las siete.",
+   "r": "",
+   "alt": [
+    "Yo me despierto a las siete."
+   ]
+  },
+  {
+   "n": 41,
+   "t": "Los lunes trabajo desde casa.",
+   "r": "",
+   "alt": [
+    "Los lunes trabajo en casa.",
+    "Trabajo desde casa los lunes.",
+    "Trabajo en casa los lunes."
+   ]
+  },
+  {
+   "n": 42,
+   "t": "Después del almuerzo, tomo café.",
+   "r": "",
+   "alt": [
+    "Después de comer, tomo café.",
+    "Después de almorzar, tomo café.",
+    "Después del almuerzo, tomo un café.",
+    "Tomo café después del almuerzo."
+   ]
+  },
+  {
+   "n": 43,
+   "t": "Por la noche, estudio un poco.",
+   "r": "",
+   "alt": [
+    "En la noche, estudio un poco.",
+    "De noche, estudio un poco.",
+    "Estudio un poco por la noche."
+   ]
+  },
+  {
+   "n": 44,
+   "t": "Una mesa para dos, por favor.",
+   "r": "",
+   "alt": [
+    "Una mesa para dos personas, por favor."
+   ]
+  },
+  {
+   "n": 45,
+   "t": "¿Qué me recomienda?",
+   "r": "",
+   "alt": [
+    "¿Qué me recomiendas?",
+    "¿Qué recomienda?",
+    "¿Qué recomiendas?"
+   ]
+  },
+  {
+   "n": 46,
+   "t": "Soy alérgico a los cacahuetes.",
+   "r": "",
+   "alt": [
+    "Soy alérgica a los cacahuetes.",
+    "Tengo alergia a los cacahuetes.",
+    "Soy alérgico al maní.",
+    "Soy alérgica al maní."
+   ]
+  },
+  {
+   "n": 47,
+   "t": "¿Puedo pagar con tarjeta?",
+   "r": "",
+   "alt": [
+    "¿Se puede pagar con tarjeta?"
+   ]
+  },
+  {
+   "n": 48,
+   "t": "Perdí el tren.",
+   "r": "",
+   "alt": [
+    "He perdido el tren.",
+    "Yo perdí el tren."
+   ]
+  },
+  {
+   "n": 49,
+   "t": "¿A qué hora sale el próximo autobús?",
+   "r": "",
+   "alt": [
+    "¿A qué hora sale el próximo bus?",
+    "¿A qué hora sale el siguiente autobús?"
+   ]
+  },
+  {
+   "n": 50,
+   "t": "Tengo una reserva.",
+   "r": "",
+   "alt": [
+    "Tengo una reservación.",
+    "Yo tengo una reserva."
+   ]
+  },
+  {
+   "n": 51,
+   "t": "¿Me lo puede mostrar en el mapa?",
+   "r": "",
+   "alt": [
+    "¿Puede mostrármelo en el mapa?",
+    "¿Me lo puedes mostrar en el mapa?",
+    "¿Puedes mostrármelo en el mapa?",
+    "¿Me lo puede enseñar en el mapa?"
+   ]
+  },
+  {
+   "n": 52,
+   "t": "Ayer fui al mercado.",
+   "r": "",
+   "alt": [
+    "Ayer fui al supermercado.",
+    "Fui al mercado ayer."
+   ]
+  },
+  {
+   "n": 53,
+   "t": "Vi una película muy buena.",
+   "r": "",
+   "alt": [
+    "Vi una película buenísima.",
+    "He visto una película muy buena.",
+    "Yo vi una película muy buena."
+   ]
+  },
+  {
+   "n": 54,
+   "t": "Llovió todo el día.",
+   "r": "",
+   "alt": [
+    "Ha llovido todo el día."
+   ]
+  },
+  {
+   "n": 55,
+   "t": "Nunca he estado allí.",
+   "r": "",
+   "alt": [
+    "Nunca estuve allí.",
+    "Nunca he estado allá.",
+    "Nunca he estado ahí.",
+    "Yo nunca he estado allí."
+   ]
+  },
+  {
+   "n": 56,
+   "t": "Tengo un gato.",
+   "r": "",
+   "alt": [
+    "Yo tengo un gato."
+   ]
+  },
+  {
+   "n": 57,
+   "t": "El perro es grande.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 58,
+   "t": "El pájaro es azul.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 59,
+   "t": "¿Dónde está el conejo?",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 60,
+   "t": "Quiero leche.",
+   "r": "",
+   "alt": [
+    "Yo quiero leche."
+   ]
+  },
+  {
+   "n": 61,
+   "t": "Me gustan los plátanos.",
+   "r": "",
+   "alt": [
+    "Me gusta el plátano.",
+    "Me gustan las bananas.",
+    "Me gusta la banana."
+   ]
+  },
+  {
+   "n": 62,
+   "t": "La manzana es roja.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 63,
+   "t": "Tengo hambre.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 64,
+   "t": "Iba a viajar el viernes, pero cancelaron el vuelo.",
+   "r": "",
+   "alt": [
+    "Iba a viajar el viernes, pero se canceló el vuelo.",
+    "Iba a viajar el viernes, pero el vuelo fue cancelado.",
+    "Yo iba a viajar el viernes, pero cancelaron el vuelo."
+   ]
+  },
+  {
+   "n": 65,
+   "t": "La aerolínea me ofreció un hotel y un billete para el día siguiente.",
+   "r": "",
+   "alt": [
+    "La compañía me ofreció un hotel y un billete para el día siguiente.",
+    "La aerolínea me ofreció un hotel y un boleto para el día siguiente.",
+    "La aerolínea me ofreció un hotel y un pasaje para el día siguiente."
+   ]
+  },
+  {
+   "n": 66,
+   "t": "Al principio me enfadé, pero terminé descubriendo un barrio increíble.",
+   "r": "",
+   "alt": [
+    "Al principio me enojé, pero terminé descubriendo un barrio increíble.",
+    "Al principio me enfadé, pero acabé descubriendo un barrio increíble.",
+    "Al principio me molesté, pero terminé descubriendo un barrio increíble."
+   ]
+  },
+  {
+   "n": 67,
+   "t": "A veces, la mejor parte del viaje es la que no estaba planeada.",
+   "r": "",
+   "alt": [
+    "A veces, la mejor parte del viaje es la que no se planeó.",
+    "A veces, la mejor parte del viaje es la que no fue planeada.",
+    "A veces, la mejor parte del viaje es la que no planeaste."
+   ]
+  },
+  {
+   "n": 68,
+   "t": "Si tuviera más tiempo, revisaría todo el informe.",
+   "r": "",
+   "alt": [
+    "Si tuviese más tiempo, revisaría todo el informe.",
+    "Si tuviera más tiempo, revisaría el informe entero.",
+    "Si tuviera más tiempo, revisaría el informe completo."
+   ]
+  },
+  {
+   "n": 69,
+   "t": "Tenemos que decidir antes de que termine el plazo.",
+   "r": "",
+   "alt": [
+    "Necesitamos decidir antes de que termine el plazo.",
+    "Tenemos que decidir antes del fin del plazo.",
+    "Debemos decidir antes de que termine el plazo."
+   ]
+  },
+  {
+   "n": 70,
+   "t": "La idea es buena, pero cuesta demasiado.",
+   "r": "",
+   "alt": [
+    "La idea es buena, pero es demasiado cara.",
+    "La idea es buena, pero sale demasiado cara."
+   ]
+  },
+  {
+   "n": 71,
+   "t": "¿Qué tal si empezamos con una prueba pequeña?",
+   "r": "",
+   "alt": [
+    "¿Y si empezamos con una prueba pequeña?",
+    "¿Qué tal empezar con una prueba pequeña?",
+    "¿Qué te parece si empezamos con una prueba pequeña?"
+   ]
+  },
+  {
+   "n": 72,
+   "t": "Dicen que las redes sociales nos acercan, pero no estoy tan seguro.",
+   "r": "",
+   "alt": [
+    "Dicen que las redes sociales nos acercan, pero no estoy tan segura.",
+    "Dicen que las redes sociales nos acercan, pero no lo tengo tan claro."
+   ]
+  },
+  {
+   "n": 73,
+   "t": "Por un lado, puedo hablar con amigos que viven lejos.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 74,
+   "t": "Por otro lado, pierdo horas sin darme cuenta.",
+   "r": "",
+   "alt": [
+    "Por otra parte, pierdo horas sin darme cuenta."
+   ]
+  },
+  {
+   "n": 75,
+   "t": "Al final, depende de cómo las usemos.",
+   "r": "",
+   "alt": [
+    "Al final, depende de cómo las usamos.",
+    "Al final, todo depende de cómo las usemos."
+   ]
+  },
+  {
+   "n": 76,
+   "t": "Mi gato desapareció esta mañana.",
+   "r": "",
+   "alt": [
+    "Mi gato ha desaparecido esta mañana.",
+    "Mi gato se perdió esta mañana.",
+    "Esta mañana desapareció mi gato."
+   ]
+  },
+  {
+   "n": 77,
+   "t": "Lo busqué en la cocina y en el jardín.",
+   "r": "",
+   "alt": [
+    "Busqué en la cocina y en el jardín.",
+    "Lo he buscado en la cocina y en el jardín.",
+    "Yo lo busqué en la cocina y en el jardín."
+   ]
+  },
+  {
+   "n": 78,
+   "t": "Estaba durmiendo dentro de mi mochila.",
+   "r": "",
+   "alt": [
+    "Estaba dormido dentro de mi mochila.",
+    "Él estaba durmiendo dentro de mi mochila."
+   ]
+  },
+  {
+   "n": 79,
+   "t": "Ahora siempre miro la mochila antes de salir.",
+   "r": "",
+   "alt": [
+    "Ahora siempre reviso la mochila antes de salir.",
+    "Ahora siempre miro mi mochila antes de salir."
+   ]
+  },
+  {
+   "n": 80,
+   "t": "Hoy llovió y no fuimos al parque.",
+   "r": "",
+   "alt": [
+    "Hoy ha llovido y no hemos ido al parque."
+   ]
+  },
+  {
+   "n": 81,
+   "t": "Mi papá hizo un pastel de chocolate.",
+   "r": "",
+   "alt": [
+    "Mi padre hizo un pastel de chocolate.",
+    "Mi papá hizo una tarta de chocolate.",
+    "Mi papá hizo una torta de chocolate.",
+    "Mi papá hizo un bizcocho de chocolate."
+   ]
+  },
+  {
+   "n": 82,
+   "t": "Construimos un castillo con cojines.",
+   "r": "",
+   "alt": [
+    "Hicimos un castillo con cojines.",
+    "Construimos un castillo de cojines.",
+    "Construimos un castillo con almohadones."
+   ]
+  },
+  {
+   "n": 83,
+   "t": "Fue el mejor día de lluvia de todos.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 84,
+   "t": "uno",
+   "r": "",
+   "alt": [
+    "un",
+    "una"
+   ]
+  },
+  {
+   "n": 85,
+   "t": "dos",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 86,
+   "t": "tres",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 87,
+   "t": "cuatro",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 88,
+   "t": "cinco",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 89,
+   "t": "seis",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 90,
+   "t": "siete",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 91,
+   "t": "ocho",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 92,
+   "t": "nueve",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 93,
+   "t": "diez",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 94,
+   "t": "Esta es mi madre",
+   "r": "",
+   "alt": [
+    "Esta es mi mamá",
+    "Ella es mi madre"
+   ]
+  },
+  {
+   "n": 95,
+   "t": "Este es mi hermano",
+   "r": "",
+   "alt": [
+    "Él es mi hermano"
+   ]
+  },
+  {
+   "n": 96,
+   "t": "Tengo dos hijos",
+   "r": "",
+   "alt": [
+    "Yo tengo dos hijos"
+   ]
+  },
+  {
+   "n": 97,
+   "t": "Ella es mi amiga",
+   "r": "",
+   "alt": [
+    "Es mi amiga",
+    "Ella es amiga mía"
+   ]
+  },
+  {
+   "n": 98,
+   "t": "Estoy casado",
+   "r": "",
+   "alt": [
+    "Estoy casada",
+    "Soy casado",
+    "Soy casada",
+    "Yo estoy casado"
+   ]
+  },
+  {
+   "n": 99,
+   "t": "hoy",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 100,
+   "t": "mañana",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 101,
+   "t": "ayer",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 102,
+   "t": "ahora",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 103,
+   "t": "¿Qué hora es?",
+   "r": "",
+   "alt": [
+    "¿Qué horas son?"
+   ]
+  },
+  {
+   "n": 104,
+   "t": "Me gusta la música",
+   "r": "",
+   "alt": [
+    "A mí me gusta la música"
+   ]
+  },
+  {
+   "n": 105,
+   "t": "No me gusta el café",
+   "r": "",
+   "alt": [
+    "A mí no me gusta el café"
+   ]
+  },
+  {
+   "n": 106,
+   "t": "Quiero comer",
+   "r": "",
+   "alt": [
+    "Yo quiero comer"
+   ]
+  },
+  {
+   "n": 107,
+   "t": "Quiero dormir",
+   "r": "",
+   "alt": [
+    "Yo quiero dormir"
+   ]
+  },
+  {
+   "n": 108,
+   "t": "¿Y tú?",
+   "r": "",
+   "alt": [
+    "¿Y usted?",
+    "¿Y vos?"
+   ]
+  },
+  {
+   "n": 109,
+   "t": "¿Qué tal?",
+   "r": "",
+   "alt": [
+    "¿Todo bien?",
+    "¿Cómo estás?",
+    "¿Cómo está?",
+    "¿Cómo te va?"
+   ]
+  },
+  {
+   "n": 110,
+   "t": "Estoy bien",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 111,
+   "t": "Estoy cansado",
+   "r": "",
+   "alt": [
+    "Estoy cansada"
+   ]
+  },
+  {
+   "n": 112,
+   "t": "Estoy feliz",
+   "r": "",
+   "alt": [
+    "Estoy contento",
+    "Estoy contenta"
+   ]
+  },
+  {
+   "n": 113,
+   "t": "Estoy enfermo",
+   "r": "",
+   "alt": [
+    "Estoy enferma",
+    "Estoy malo",
+    "Estoy mala"
+   ]
+  },
+  {
+   "n": 114,
+   "t": "uno",
+   "r": "",
+   "alt": [
+    "un",
+    "una"
+   ]
+  },
+  {
+   "n": 115,
+   "t": "dos",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 116,
+   "t": "tres",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 117,
+   "t": "cuatro",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 118,
+   "t": "cinco",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 119,
+   "t": "ojo",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 120,
+   "t": "mano",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 121,
+   "t": "pie",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 122,
+   "t": "boca",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 123,
+   "t": "oreja",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 124,
+   "t": "sol",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 125,
+   "t": "luna",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 126,
+   "t": "lluvia",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 127,
+   "t": "flor",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 128,
+   "t": "árbol",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 129,
+   "t": "pelota",
+   "r": "",
+   "alt": [
+    "balón",
+    "bola"
+   ]
+  },
+  {
+   "n": 130,
+   "t": "libro",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 131,
+   "t": "coche",
+   "r": "",
+   "alt": [
+    "carro",
+    "auto"
+   ]
+  },
+  {
+   "n": 132,
+   "t": "bicicleta",
+   "r": "",
+   "alt": [
+    "bici"
+   ]
+  },
+  {
+   "n": 133,
+   "t": "juego",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 134,
+   "t": "Estoy buscando una camisa azul.",
+   "r": "",
+   "alt": [
+    "Busco una camisa azul."
+   ]
+  },
+  {
+   "n": 135,
+   "t": "¿Puedo probármela?",
+   "r": "",
+   "alt": [
+    "¿Me la puedo probar?",
+    "¿Puedo probármelo?",
+    "¿Me lo puedo probar?"
+   ]
+  },
+  {
+   "n": 136,
+   "t": "Me queda demasiado grande.",
+   "r": "",
+   "alt": [
+    "Me queda muy grande.",
+    "Es demasiado grande para mí.",
+    "Me está demasiado grande."
+   ]
+  },
+  {
+   "n": 137,
+   "t": "Me llevo este.",
+   "r": "",
+   "alt": [
+    "Me llevo esta.",
+    "Voy a llevarme este.",
+    "Me voy a llevar este.",
+    "Voy a llevar este."
+   ]
+  },
+  {
+   "n": 138,
+   "t": "Me duele la cabeza.",
+   "r": "",
+   "alt": [
+    "Tengo dolor de cabeza."
+   ]
+  },
+  {
+   "n": 139,
+   "t": "Empezó hace dos días.",
+   "r": "",
+   "alt": [
+    "Comenzó hace dos días.",
+    "Me empezó hace dos días.",
+    "Empezó hace 2 días."
+   ]
+  },
+  {
+   "n": 140,
+   "t": "¿Tengo que tomar algún medicamento?",
+   "r": "",
+   "alt": [
+    "¿Necesito tomar algún medicamento?",
+    "¿Tengo que tomar alguna medicina?",
+    "¿Debo tomar algún medicamento?"
+   ]
+  },
+  {
+   "n": 141,
+   "t": "Ya me siento mejor.",
+   "r": "",
+   "alt": [
+    "Ya me encuentro mejor.",
+    "Ya estoy mejor."
+   ]
+  },
+  {
+   "n": 142,
+   "t": "¿Qué vas a hacer el sábado?",
+   "r": "",
+   "alt": [
+    "¿Qué va a hacer el sábado?",
+    "¿Qué harás el sábado?",
+    "¿Qué haces el sábado?"
+   ]
+  },
+  {
+   "n": 143,
+   "t": "¿Vamos al cine?",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 144,
+   "t": "Hoy no puedo, pero mañana sí.",
+   "r": "",
+   "alt": [
+    "Hoy no puedo, pero mañana puedo.",
+    "Hoy no puedo, pero mañana sí puedo."
+   ]
+  },
+  {
+   "n": 145,
+   "t": "Te llamo más tarde.",
+   "r": "",
+   "alt": [
+    "Te voy a llamar más tarde.",
+    "Voy a llamarte más tarde.",
+    "Te llamaré más tarde.",
+    "Te llamo luego."
+   ]
+  },
+  {
+   "n": 146,
+   "t": "Trabajo en ventas.",
+   "r": "",
+   "alt": [
+    "Me dedico a las ventas.",
+    "Trabajo en el área de ventas.",
+    "Yo trabajo en ventas."
+   ]
+  },
+  {
+   "n": 147,
+   "t": "Tengo una reunión a las diez.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 148,
+   "t": "¿Me puede enviar un correo?",
+   "r": "",
+   "alt": [
+    "¿Me puedes enviar un correo?",
+    "¿Puede enviarme un correo electrónico?",
+    "¿Me puede mandar un correo electrónico?",
+    "¿Me puedes mandar un email?"
+   ]
+  },
+  {
+   "n": 149,
+   "t": "Estoy aprendiendo mucho.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 150,
+   "t": "Me gusta mi escuela.",
+   "r": "",
+   "alt": [
+    "Me gusta mi colegio.",
+    "Me gusta mi cole."
+   ]
+  },
+  {
+   "n": 151,
+   "t": "Mi maestra es simpática.",
+   "r": "",
+   "alt": [
+    "Mi profesora es simpática.",
+    "Mi profe es simpática.",
+    "Mi maestra es genial."
+   ]
+  },
+  {
+   "n": 152,
+   "t": "Este es mi libro.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 153,
+   "t": "¿Puedo ir al baño?",
+   "r": "",
+   "alt": [
+    "¿Puedo ir al servicio?"
+   ]
+  },
+  {
+   "n": 154,
+   "t": "¡Vamos a jugar!",
+   "r": "",
+   "alt": [
+    "¡A jugar!",
+    "¡Juguemos!"
+   ]
+  },
+  {
+   "n": 155,
+   "t": "Es mi turno.",
+   "r": "",
+   "alt": [
+    "Me toca a mí.",
+    "Me toca.",
+    "Ahora me toca a mí."
+   ]
+  },
+  {
+   "n": 156,
+   "t": "Sé nadar.",
+   "r": "",
+   "alt": [
+    "Yo sé nadar."
+   ]
+  },
+  {
+   "n": 157,
+   "t": "¿Quieres jugar a la pelota?",
+   "r": "",
+   "alt": [
+    "¿Quieres jugar al balón?",
+    "¿Quieres jugar al fútbol?",
+    "¿Quieres jugar a la pelota conmigo?"
+   ]
+  },
+  {
+   "n": 158,
+   "t": "Esta es mi mamá.",
+   "r": "",
+   "alt": [
+    "Esta es mi madre.",
+    "Ella es mi mamá."
+   ]
+  },
+  {
+   "n": 159,
+   "t": "Mi papá es alto.",
+   "r": "",
+   "alt": [
+    "Mi padre es alto."
+   ]
+  },
+  {
+   "n": 160,
+   "t": "Quiero a mi familia.",
+   "r": "",
+   "alt": [
+    "Amo a mi familia.",
+    "Quiero mucho a mi familia.",
+    "Yo quiero a mi familia."
+   ]
+  },
+  {
+   "n": 161,
+   "t": "El bebé está durmiendo.",
+   "r": "",
+   "alt": [
+    "La bebé está durmiendo.",
+    "El bebé está dormido.",
+    "El bebé duerme."
+   ]
+  },
+  {
+   "n": 162,
+   "t": "Hace seis meses que me mudé aquí.",
+   "r": "",
+   "alt": [
+    "Me mudé aquí hace seis meses.",
+    "Hace seis meses que me mudé acá.",
+    "Hace seis meses me mudé aquí."
+   ]
+  },
+  {
+   "n": 163,
+   "t": "Al principio, extrañaba a mis amigos todo el tiempo.",
+   "r": "",
+   "alt": [
+    "Al principio, echaba de menos a mis amigos todo el tiempo.",
+    "Al principio, yo extrañaba a mis amigos todo el tiempo.",
+    "Al comienzo, extrañaba a mis amigos todo el tiempo."
+   ]
+  },
+  {
+   "n": 164,
+   "t": "Poco a poco, me fui acostumbrando al ritmo de la ciudad.",
+   "r": "",
+   "alt": [
+    "Poco a poco, fui acostumbrándome al ritmo de la ciudad.",
+    "Poco a poco, me acostumbré al ritmo de la ciudad."
+   ]
+  },
+  {
+   "n": 165,
+   "t": "Hoy no me imagino viviendo en otro lugar.",
+   "r": "",
+   "alt": [
+    "Hoy no me imagino viviendo en otro sitio.",
+    "Hoy en día no me imagino viviendo en otro lugar."
+   ]
+  },
+  {
+   "n": 166,
+   "t": "Creo que entendiste mal lo que dije.",
+   "r": "",
+   "alt": [
+    "Creo que has entendido mal lo que he dicho.",
+    "Creo que malinterpretaste lo que dije.",
+    "Creo que entendió mal lo que dije."
+   ]
+  },
+  {
+   "n": 167,
+   "t": "No quise criticar tu trabajo.",
+   "r": "",
+   "alt": [
+    "No quería criticar tu trabajo.",
+    "No quise criticar su trabajo.",
+    "No era mi intención criticar tu trabajo."
+   ]
+  },
+  {
+   "n": 168,
+   "t": "Lo que quise decir es que necesitamos más tiempo.",
+   "r": "",
+   "alt": [
+    "Lo que quería decir es que necesitamos más tiempo."
+   ]
+  },
+  {
+   "n": 169,
+   "t": "Gracias por avisarme, debería haber sido más claro.",
+   "r": "",
+   "alt": [
+    "Gracias por avisarme, debería haber sido más clara.",
+    "Gracias por avisarme, debí haber sido más claro.",
+    "Gracias por avisarme, tendría que haber sido más claro."
+   ]
+  },
+  {
+   "n": 170,
+   "t": "Si quieres crear un hábito, empieza con algo pequeño.",
+   "r": "",
+   "alt": [
+    "Si quieres crear un hábito, empieza por algo pequeño.",
+    "Si quieres crear un hábito, empieza poco a poco.",
+    "Si quiere crear un hábito, empiece con algo pequeño."
+   ]
+  },
+  {
+   "n": 171,
+   "t": "Solía estudiar dos horas y me rendía en una semana.",
+   "r": "",
+   "alt": [
+    "Antes estudiaba dos horas y me rendía en una semana.",
+    "Solía estudiar dos horas y lo dejaba en una semana.",
+    "Antes estudiaba dos horas y lo dejaba en una semana."
+   ]
+  },
+  {
+   "n": 172,
+   "t": "Ahora estudio diez minutos al día, incluso cuando estoy cansado.",
+   "r": "",
+   "alt": [
+    "Ahora estudio diez minutos al día, incluso cuando estoy cansada.",
+    "Ahora estudio diez minutos por día, incluso cuando estoy cansado.",
+    "Ahora estudio diez minutos al día, aunque esté cansado."
+   ]
+  },
+  {
+   "n": 173,
+   "t": "Lo importante no es la cantidad, sino no parar.",
+   "r": "",
+   "alt": [
+    "Lo importante no es la cantidad, sino no detenerse.",
+    "Lo importante no es la cantidad, sino no dejarlo.",
+    "Lo importante no es la cantidad, sino seguir."
+   ]
+  },
+  {
+   "n": 174,
+   "t": "Tenía un diente flojo desde hacía una semana.",
+   "r": "",
+   "alt": [
+    "Hacía una semana que tenía un diente flojo.",
+    "Llevaba una semana con un diente flojo.",
+    "Mi diente estaba flojo desde hacía una semana."
+   ]
+  },
+  {
+   "n": 175,
+   "t": "Ayer mordí una manzana y se me cayó.",
+   "r": "",
+   "alt": [
+    "Ayer mordí una manzana y se cayó.",
+    "Ayer mordí una manzana y el diente se me cayó."
+   ]
+  },
+  {
+   "n": 176,
+   "t": "Primero me dio miedo, después me reí.",
+   "r": "",
+   "alt": [
+    "Primero tuve miedo, después me reí.",
+    "Primero me dio miedo, luego me reí.",
+    "Primero me asusté, después me reí."
+   ]
+  },
+  {
+   "n": 177,
+   "t": "Puse el diente debajo de la almohada.",
+   "r": "",
+   "alt": [
+    "Coloqué el diente debajo de la almohada.",
+    "Puse el diente bajo la almohada.",
+    "Puse el diente debajo de mi almohada."
+   ]
+  },
+  {
+   "n": 178,
+   "t": "En la escuela, cada uno plantó una semilla.",
+   "r": "",
+   "alt": [
+    "En el colegio, cada uno plantó una semilla.",
+    "En la escuela, cada uno sembró una semilla.",
+    "En el cole, cada uno plantó una semilla."
+   ]
+  },
+  {
+   "n": 179,
+   "t": "Le puse agua todos los días.",
+   "r": "",
+   "alt": [
+    "Le eché agua todos los días.",
+    "La regué todos los días.",
+    "Puse agua todos los días."
+   ]
+  },
+  {
+   "n": 180,
+   "t": "Después de dos semanas, apareció una hoja verde.",
+   "r": "",
+   "alt": [
+    "Dos semanas después, apareció una hoja verde.",
+    "Después de dos semanas, salió una hoja verde.",
+    "A las dos semanas, apareció una hoja verde."
+   ]
+  },
+  {
+   "n": 181,
+   "t": "Cuando crezca, va a dar tomates.",
+   "r": "",
+   "alt": [
+    "Cuando crezca, dará tomates."
+   ]
+  },
+  {
+   "n": 182,
+   "t": "¡Buenos días! ¿Qué desea?",
+   "r": "",
+   "alt": [
+    "¡Buenos días! ¿Qué le pongo?",
+    "¡Buenos días! ¿Qué va a tomar?",
+    "¡Buenos días! ¿Qué deseas?"
+   ]
+  },
+  {
+   "n": 183,
+   "t": "¡Buenos días! Un café, por favor.",
+   "r": "",
+   "alt": [
+    "¡Buen día! Un café, por favor."
+   ]
+  },
+  {
+   "n": 184,
+   "t": "¿Algo más?",
+   "r": "",
+   "alt": [
+    "¿Alguna cosa más?",
+    "¿Desea algo más?",
+    "¿Quiere algo más?"
+   ]
+  },
+  {
+   "n": 185,
+   "t": "Sí, un agua también.",
+   "r": "",
+   "alt": [
+    "Sí, también un agua.",
+    "Sí, y un agua.",
+    "Sí, agua también."
+   ]
+  },
+  {
+   "n": 186,
+   "t": "Son cinco en total.",
+   "r": "",
+   "alt": [
+    "En total son cinco.",
+    "Son cinco euros en total."
+   ]
+  },
+  {
+   "n": 187,
+   "t": "Aquí tiene, gracias.",
+   "r": "",
+   "alt": [
+    "Aquí está, gracias.",
+    "Aquí tienes, gracias.",
+    "Tenga, gracias."
+   ]
+  },
+  {
+   "n": 188,
+   "t": "¡Hola! ¿Cómo te llamas?",
+   "r": "",
+   "alt": [
+    "¡Hola! ¿Cuál es tu nombre?"
+   ]
+  },
+  {
+   "n": 189,
+   "t": "Me llamo Sam. ¿Y tú?",
+   "r": "",
+   "alt": [
+    "Mi nombre es Sam. ¿Y el tuyo?",
+    "Mi nombre es Sam. ¿Y tú?",
+    "Me llamo Sam. ¿Y vos?"
+   ]
+  },
+  {
+   "n": 190,
+   "t": "Soy Alex. ¿De dónde eres?",
+   "r": "",
+   "alt": [
+    "Yo soy Alex. ¿De dónde eres?",
+    "Me llamo Alex. ¿De dónde eres?",
+    "Soy Alex. ¿De dónde sos?"
+   ]
+  },
+  {
+   "n": 191,
+   "t": "Soy de Brasil.",
+   "r": "",
+   "alt": [
+    "Yo soy de Brasil."
+   ]
+  },
+  {
+   "n": 192,
+   "t": "¡Qué bien! ¿Te gusta este lugar?",
+   "r": "",
+   "alt": [
+    "¡Qué bien! ¿Te gusta estar aquí?",
+    "¡Qué guay! ¿Te gusta este lugar?",
+    "¡Qué genial! ¿Te gusta este lugar?"
+   ]
+  },
+  {
+   "n": 193,
+   "t": "¡Sí, me gusta mucho!",
+   "r": "",
+   "alt": [
+    "¡Sí, mucho!",
+    "¡Sí, me encanta!"
+   ]
+  },
+  {
+   "n": 194,
+   "t": "Buenas noches, ¿tiene reserva?",
+   "r": "",
+   "alt": [
+    "Buenas noches, ¿tiene una reserva?",
+    "Buenas noches, ¿tiene reservación?",
+    "Buenas noches, ¿tienes reserva?"
+   ]
+  },
+  {
+   "n": 195,
+   "t": "Sí, está a nombre de Silva.",
+   "r": "",
+   "alt": [
+    "Sí, a nombre de Silva."
+   ]
+  },
+  {
+   "n": 196,
+   "t": "¿Cuántas noches se va a quedar?",
+   "r": "",
+   "alt": [
+    "¿Cuántas noches va a quedarse?",
+    "¿Cuántas noches se quedará?",
+    "¿Cuántas noches te vas a quedar?"
+   ]
+  },
+  {
+   "n": 197,
+   "t": "Tres noches. ¿El desayuno está incluido?",
+   "r": "",
+   "alt": [
+    "Tres noches. ¿Está incluido el desayuno?",
+    "Tres noches. ¿Incluye el desayuno?"
+   ]
+  },
+  {
+   "n": 198,
+   "t": "Sí, de siete a diez.",
+   "r": "",
+   "alt": [
+    "Sí, de las siete a las diez."
+   ]
+  },
+  {
+   "n": 199,
+   "t": "Perfecto. ¿Cuál es la contraseña del wifi?",
+   "r": "",
+   "alt": [
+    "Perfecto. ¿Cuál es la contraseña del Wi-Fi?",
+    "Perfecto. ¿Cuál es la clave del wifi?"
+   ]
+  },
+  {
+   "n": 200,
+   "t": "¡Hola! ¿Estás libre mañana por la noche?",
+   "r": "",
+   "alt": [
+    "¡Hola! ¿Estás libre mañana en la noche?",
+    "¡Hola! ¿Estás libre mañana a la noche?",
+    "¡Hola! ¿Tienes libre mañana por la noche?"
+   ]
+  },
+  {
+   "n": 201,
+   "t": "Sí, estoy libre. ¿Qué quieres hacer?",
+   "r": "",
+   "alt": [
+    "Sí. ¿Qué quieres hacer?",
+    "Sí, claro. ¿Qué quieres hacer?",
+    "Sí, lo estoy. ¿Qué quieres hacer?"
+   ]
+  },
+  {
+   "n": 202,
+   "t": "¿Vamos a cenar a ese restaurante nuevo?",
+   "r": "",
+   "alt": [
+    "¿Vamos a cenar en ese restaurante nuevo?",
+    "¿Cenamos en ese restaurante nuevo?",
+    "¿Vamos a cenar a aquel restaurante nuevo?"
+   ]
+  },
+  {
+   "n": 203,
+   "t": "¡Buena idea! ¿A qué hora?",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 204,
+   "t": "¿A las ocho está bien?",
+   "r": "",
+   "alt": [
+    "¿Está bien a las ocho?",
+    "¿Te parece bien a las ocho?",
+    "¿Te va bien a las ocho?"
+   ]
+  },
+  {
+   "n": 205,
+   "t": "Perfecto, nos vemos allí.",
+   "r": "",
+   "alt": [
+    "Perfecto, nos vemos allá.",
+    "Genial, nos vemos allí.",
+    "Está perfecto, nos vemos allí.",
+    "Muy bien, nos vemos allí."
+   ]
+  },
+  {
+   "n": 206,
+   "t": "¿Por qué le interesó este puesto?",
+   "r": "",
+   "alt": [
+    "¿Por qué te interesó este puesto?",
+    "¿Por qué se interesó por este puesto?",
+    "¿Por qué le interesa este puesto?",
+    "¿Por qué le interesó esta vacante?"
+   ]
+  },
+  {
+   "n": 207,
+   "t": "Porque quiero crecer en un área en la que ya tengo experiencia.",
+   "r": "",
+   "alt": [
+    "Porque quiero crecer en un área donde ya tengo experiencia.",
+    "Porque quiero crecer en un área en que ya tengo experiencia."
+   ]
+  },
+  {
+   "n": 208,
+   "t": "Cuénteme un problema difícil que haya resuelto.",
+   "r": "",
+   "alt": [
+    "Cuéntame un problema difícil que hayas resuelto.",
+    "Hábleme de un problema difícil que haya resuelto.",
+    "Cuente un problema difícil que haya resuelto."
+   ]
+  },
+  {
+   "n": 209,
+   "t": "Una vez perdimos a un cliente y conseguí recuperarlo.",
+   "r": "",
+   "alt": [
+    "Una vez perdimos un cliente y conseguí recuperarlo.",
+    "Una vez perdimos a un cliente y logré recuperarlo.",
+    "Una vez perdimos a un cliente y conseguí que volviera."
+   ]
+  },
+  {
+   "n": 210,
+   "t": "¿Cómo maneja la presión?",
+   "r": "",
+   "alt": [
+    "¿Cómo manejas la presión?",
+    "¿Cómo lidia con la presión?",
+    "¿Cómo lleva la presión?"
+   ]
+  },
+  {
+   "n": 211,
+   "t": "Defino prioridades y pido ayuda cuando la necesito.",
+   "r": "",
+   "alt": [
+    "Defino prioridades y pido ayuda cuando lo necesito.",
+    "Establezco prioridades y pido ayuda cuando la necesito."
+   ]
+  },
+  {
+   "n": 212,
+   "t": "¡Hola! Soy Leo.",
+   "r": "",
+   "alt": [
+    "¡Hola! Yo soy Leo.",
+    "¡Hola! Me llamo Leo."
+   ]
+  },
+  {
+   "n": 213,
+   "t": "¡Hola! Soy Bia.",
+   "r": "",
+   "alt": [
+    "¡Hola! Yo soy Bia.",
+    "¡Hola! Me llamo Bia."
+   ]
+  },
+  {
+   "n": 214,
+   "t": "¿Te gustan los gatos?",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 215,
+   "t": "¡Sí, me gustan los gatos!",
+   "r": "",
+   "alt": [
+    "¡Sí, me gustan!"
+   ]
+  },
+  {
+   "n": 216,
+   "t": "¿Vamos a jugar?",
+   "r": "",
+   "alt": [
+    "¿Jugamos?",
+    "¿Quieres jugar?"
+   ]
+  },
+  {
+   "n": 217,
+   "t": "¡Vamos!",
+   "r": "",
+   "alt": [
+    "¡Dale!",
+    "¡Venga!"
+   ]
+  },
+  {
+   "n": 218,
+   "t": "¿Tienes hambre?",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 219,
+   "t": "¡Sí, tengo mucha hambre!",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 220,
+   "t": "¿Quieres pan o plátano?",
+   "r": "",
+   "alt": [
+    "¿Quieres pan o un plátano?",
+    "¿Quieres pan o banana?"
+   ]
+  },
+  {
+   "n": 221,
+   "t": "Quiero un plátano, por favor.",
+   "r": "",
+   "alt": [
+    "Quiero una banana, por favor.",
+    "Un plátano, por favor.",
+    "Yo quiero un plátano, por favor."
+   ]
+  },
+  {
+   "n": 222,
+   "t": "¡Aquí tienes!",
+   "r": "",
+   "alt": [
+    "¡Aquí está!",
+    "¡Toma!"
+   ]
+  },
+  {
+   "n": 223,
+   "t": "¡Gracias, abuela!",
+   "r": "",
+   "alt": [
+    "¡Gracias, abuelita!",
+    "¡Gracias, yaya!"
+   ]
+  },
+  {
+   "n": 224,
+   "t": "¿Por qué estás triste?",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 225,
+   "t": "Porque no encuentro mi osito.",
+   "r": "",
+   "alt": [
+    "Porque no encuentro mi oso.",
+    "Porque no encuentro a mi osito.",
+    "Porque no encuentro mi oso de peluche."
+   ]
+  },
+  {
+   "n": 226,
+   "t": "¿Dónde viste el osito por última vez?",
+   "r": "",
+   "alt": [
+    "¿Dónde lo viste por última vez?",
+    "¿Dónde viste el oso por última vez?",
+    "¿Dónde viste a tu osito por última vez?"
+   ]
+  },
+  {
+   "n": 227,
+   "t": "Creo que estaba en el coche.",
+   "r": "",
+   "alt": [
+    "Creo que estaba en el carro.",
+    "Creo que estaba en el auto."
+   ]
+  },
+  {
+   "n": 228,
+   "t": "¡Mira, estaba debajo del asiento!",
+   "r": "",
+   "alt": [
+    "¡Mira, estaba bajo el asiento!"
+   ]
+  },
+  {
+   "n": 229,
+   "t": "¡Lo encontraste! ¡Gracias, papá!",
+   "r": "",
+   "alt": [
+    "¡Lo has encontrado! ¡Gracias, papá!",
+    "¡Lo encontraste! ¡Gracias, papi!"
+   ]
+  },
+  {
+   "n": 230,
+   "t": "Gracias a todos por estar aquí hoy.",
+   "r": "",
+   "alt": [
+    "Gracias a todos por estar hoy aquí.",
+    "Muchas gracias a todos por estar aquí hoy."
+   ]
+  },
+  {
+   "n": 231,
+   "t": "Voy a hablar de tres puntos y, al final, responderé a sus preguntas.",
+   "r": "",
+   "alt": [
+    "Voy a hablar de tres puntos y, al final, respondo a las preguntas.",
+    "Hablaré de tres puntos y, al final, responderé a sus preguntas."
+   ]
+  },
+  {
+   "n": 232,
+   "t": "Antes de empezar, quiero contarles una historia corta.",
+   "r": "",
+   "alt": [
+    "Antes de comenzar, quiero contarles una historia corta.",
+    "Antes de empezar, quiero contaros una historia corta."
+   ]
+  },
+  {
+   "n": 233,
+   "t": "Si recuerdan una sola cosa, que sea esta.",
+   "r": "",
+   "alt": [
+    "Si recuerdan solo una cosa, que sea esta.",
+    "Si recordáis una sola cosa, que sea esta."
+   ]
+  },
+  {
+   "n": 234,
+   "t": "Entiendo tu duda, yo también pensaba así.",
+   "r": "",
+   "alt": [
+    "Entiendo tus dudas, yo también pensaba así.",
+    "Entiendo su duda, yo también pensaba así."
+   ]
+  },
+  {
+   "n": 235,
+   "t": "Los números muestran que el cambio ahorra tiempo.",
+   "r": "",
+   "alt": [
+    "Los datos muestran que el cambio ahorra tiempo.",
+    "Los números muestran que este cambio ahorra tiempo."
+   ]
+  },
+  {
+   "n": 236,
+   "t": "Si no funciona, podemos volver atrás.",
+   "r": "",
+   "alt": [
+    "Si no funciona, podemos dar marcha atrás."
+   ]
+  },
+  {
+   "n": 237,
+   "t": "¿Qué necesitas para aceptar?",
+   "r": "",
+   "alt": [
+    "¿Qué te falta para aceptar?",
+    "¿Qué necesita para aceptar?"
+   ]
+  },
+  {
+   "n": 238,
+   "t": "Le escribo para confirmar nuestra reunión del jueves.",
+   "r": "",
+   "alt": [
+    "Escribo para confirmar nuestra reunión del jueves.",
+    "Te escribo para confirmar nuestra reunión del jueves."
+   ]
+  },
+  {
+   "n": 239,
+   "t": "Le adjunto el documento que me pidió.",
+   "r": "",
+   "alt": [
+    "Adjunto el documento que me pidió.",
+    "Te adjunto el documento que me pediste."
+   ]
+  },
+  {
+   "n": 240,
+   "t": "¿Podría responderme a más tardar el viernes?",
+   "r": "",
+   "alt": [
+    "¿Podría responderme antes del viernes?",
+    "¿Me podría responder a más tardar el viernes?"
+   ]
+  },
+  {
+   "n": 241,
+   "t": "Quedo a su disposición para cualquier duda.",
+   "r": "",
+   "alt": [
+    "Quedo a su disposición para cualquier consulta.",
+    "Estoy a su disposición para cualquier duda."
+   ]
+  },
+  {
+   "n": 242,
+   "t": "El precio es un poco más alto de lo que esperaba.",
+   "r": "",
+   "alt": [
+    "El precio está un poco por encima de lo que esperaba.",
+    "El precio es algo más alto de lo que esperaba."
+   ]
+  },
+  {
+   "n": 243,
+   "t": "Si compro dos, ¿me hace un descuento?",
+   "r": "",
+   "alt": [
+    "Si compro dos, ¿me haces un descuento?",
+    "Si compro dos, ¿me da un descuento?"
+   ]
+  },
+  {
+   "n": 244,
+   "t": "Prefiero pensarlo con calma antes de firmar.",
+   "r": "",
+   "alt": [
+    "Prefiero pensar con calma antes de firmar."
+   ]
+  },
+  {
+   "n": 245,
+   "t": "Creo que llegamos a un acuerdo justo para los dos.",
+   "r": "",
+   "alt": [
+    "Creo que hemos llegado a un acuerdo justo para los dos.",
+    "Creo que llegamos a un acuerdo justo para ambos."
+   ]
+  },
+  {
+   "n": 246,
+   "t": "Imagina que la memoria es como un sendero en el bosque.",
+   "r": "",
+   "alt": [
+    "Imagina que la memoria es como un camino en el bosque.",
+    "Imagine que la memoria es como un sendero en el bosque."
+   ]
+  },
+  {
+   "n": 247,
+   "t": "Cuanto más lo recorres, más fácil se vuelve.",
+   "r": "",
+   "alt": [
+    "Cuanto más pasas por él, más fácil se vuelve el camino.",
+    "Mientras más lo recorres, más fácil se vuelve."
+   ]
+  },
+  {
+   "n": 248,
+   "t": "En otras palabras, repetir refuerza lo que aprendiste.",
+   "r": "",
+   "alt": [
+    "En otras palabras, repetir refuerza lo que has aprendido.",
+    "Es decir, repetir refuerza lo que aprendiste."
+   ]
+  },
+  {
+   "n": 249,
+   "t": "Por eso, repasar un poco cada día funciona mejor.",
+   "r": "",
+   "alt": [
+    "Por eso, repasar un poco todos los días funciona mejor.",
+    "Por eso, repasar un poco al día funciona mejor."
+   ]
+  },
+  {
+   "n": 250,
+   "t": "El producto que recibí no es el que pedí.",
+   "r": "",
+   "alt": [
+    "El producto que recibí no es lo que pedí.",
+    "El producto que he recibido no es el que pedí."
+   ]
+  },
+  {
+   "n": 251,
+   "t": "Ya me comuniqué dos veces, pero nadie respondió.",
+   "r": "",
+   "alt": [
+    "Ya me he puesto en contacto dos veces, pero nadie ha respondido.",
+    "Ya escribí dos veces, pero nadie respondió."
+   ]
+  },
+  {
+   "n": 252,
+   "t": "Me gustaría cambiarlo o que me devuelvan el dinero.",
+   "r": "",
+   "alt": [
+    "Me gustaría cambiar el producto o que me devuelvan el dinero.",
+    "Quisiera cambiarlo o que me devuelvan el dinero."
+   ]
+  },
+  {
+   "n": 253,
+   "t": "Le agradecería que lo resolviera hoy mismo.",
+   "r": "",
+   "alt": [
+    "Le agradecería que lo solucionara hoy mismo.",
+    "Agradecería que lo resolviera hoy mismo."
+   ]
+  },
+  {
+   "n": 254,
+   "t": "Tu presentación fue muy clara.",
+   "r": "",
+   "alt": [
+    "Tu presentación ha sido muy clara.",
+    "Su presentación fue muy clara."
+   ]
+  },
+  {
+   "n": 255,
+   "t": "¡Gracias! Al principio tenía muchos nervios.",
+   "r": "",
+   "alt": [
+    "¡Gracias! Al principio estaba nervioso.",
+    "¡Gracias! Al principio estaba nerviosa."
+   ]
+  },
+  {
+   "n": 256,
+   "t": "No se notó. ¿Cómo te preparaste?",
+   "r": "",
+   "alt": [
+    "No se notaba. ¿Cómo te preparaste?",
+    "No se notó nada. ¿Cómo te preparaste?"
+   ]
+  },
+  {
+   "n": 257,
+   "t": "Practiqué en voz alta varias veces.",
+   "r": "",
+   "alt": [
+    "Practiqué varias veces en voz alta.",
+    "Ensayé en voz alta varias veces."
+   ]
+  },
+  {
+   "n": 258,
+   "t": "¿Me puedes ayudar con la mía?",
+   "r": "",
+   "alt": [
+    "¿Puedes ayudarme con la mía?",
+    "¿Me ayudas con la mía?"
+   ]
+  },
+  {
+   "n": 259,
+   "t": "Claro, practiquemos juntos mañana.",
+   "r": "",
+   "alt": [
+    "Claro, mañana practicamos juntos.",
+    "Claro, vamos a practicar juntos mañana."
+   ]
+  },
+  {
+   "n": 260,
+   "t": "pollo",
+   "r": "",
+   "alt": [
+    "el pollo"
+   ]
+  },
+  {
+   "n": 261,
+   "t": "arroz",
+   "r": "",
+   "alt": [
+    "el arroz"
+   ]
+  },
+  {
+   "n": 262,
+   "t": "Tengo hambre",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 263,
+   "t": "Sin azúcar, por favor",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 264,
+   "t": "El menú, por favor",
+   "r": "",
+   "alt": [
+    "La carta, por favor"
+   ]
+  },
+  {
+   "n": 265,
+   "t": "a la derecha",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 266,
+   "t": "a la izquierda",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 267,
+   "t": "todo recto",
+   "r": "",
+   "alt": [
+    "recto",
+    "derecho",
+    "todo derecho"
+   ]
+  },
+  {
+   "n": 268,
+   "t": "¿Está lejos?",
+   "r": "",
+   "alt": [
+    "¿Queda lejos?",
+    "¿Es lejos?"
+   ]
+  },
+  {
+   "n": 269,
+   "t": "Pare aquí, por favor",
+   "r": "",
+   "alt": [
+    "Deténgase aquí, por favor",
+    "Para aquí, por favor"
+   ]
+  },
+  {
+   "n": 270,
+   "t": "lunes",
+   "r": "",
+   "alt": [
+    "el lunes"
+   ]
+  },
+  {
+   "n": 271,
+   "t": "viernes",
+   "r": "",
+   "alt": [
+    "el viernes"
+   ]
+  },
+  {
+   "n": 272,
+   "t": "sábado",
+   "r": "",
+   "alt": [
+    "el sábado"
+   ]
+  },
+  {
+   "n": 273,
+   "t": "domingo",
+   "r": "",
+   "alt": [
+    "el domingo"
+   ]
+  },
+  {
+   "n": 274,
+   "t": "¿Qué día es hoy?",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 275,
+   "t": "la llave",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 276,
+   "t": "la habitación",
+   "r": "",
+   "alt": [
+    "el cuarto"
+   ]
+  },
+  {
+   "n": 277,
+   "t": "¿Tiene wifi?",
+   "r": "",
+   "alt": [
+    "¿Hay wifi?",
+    "¿Tienen wifi?",
+    "¿Tienes wifi?"
+   ]
+  },
+  {
+   "n": 278,
+   "t": "Una noche, por favor",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 279,
+   "t": "La ducha no funciona",
+   "r": "",
+   "alt": [
+    "La regadera no funciona"
+   ]
+  },
+  {
+   "n": 280,
+   "t": "vaca",
+   "r": "",
+   "alt": [
+    "la vaca"
+   ]
+  },
+  {
+   "n": 281,
+   "t": "caballo",
+   "r": "",
+   "alt": [
+    "el caballo"
+   ]
+  },
+  {
+   "n": 282,
+   "t": "cerdo",
+   "r": "",
+   "alt": [
+    "el cerdo",
+    "chancho",
+    "puerco"
+   ]
+  },
+  {
+   "n": 283,
+   "t": "gallina",
+   "r": "",
+   "alt": [
+    "la gallina"
+   ]
+  },
+  {
+   "n": 284,
+   "t": "pato",
+   "r": "",
+   "alt": [
+    "el pato"
+   ]
+  },
+  {
+   "n": 285,
+   "t": "camisa",
+   "r": "",
+   "alt": [
+    "la camisa",
+    "camiseta"
+   ]
+  },
+  {
+   "n": 286,
+   "t": "pantalón",
+   "r": "",
+   "alt": [
+    "pantalones",
+    "el pantalón",
+    "los pantalones"
+   ]
+  },
+  {
+   "n": 287,
+   "t": "zapato",
+   "r": "",
+   "alt": [
+    "el zapato"
+   ]
+  },
+  {
+   "n": 288,
+   "t": "sombrero",
+   "r": "",
+   "alt": [
+    "el sombrero"
+   ]
+  },
+  {
+   "n": 289,
+   "t": "calcetín",
+   "r": "",
+   "alt": [
+    "el calcetín",
+    "media"
+   ]
+  },
+  {
+   "n": 290,
+   "t": "¿Dónde facturo la maleta?",
+   "r": "",
+   "alt": [
+    "¿Dónde puedo facturar la maleta?",
+    "¿Dónde despacho la maleta?",
+    "¿Dónde documento la maleta?"
+   ]
+  },
+  {
+   "n": 291,
+   "t": "Mi vuelo está retrasado.",
+   "r": "",
+   "alt": [
+    "Mi vuelo está atrasado.",
+    "Mi vuelo tiene retraso."
+   ]
+  },
+  {
+   "n": 292,
+   "t": "Perdí mi pasaporte.",
+   "r": "",
+   "alt": [
+    "He perdido mi pasaporte.",
+    "Perdí el pasaporte.",
+    "He perdido el pasaporte."
+   ]
+  },
+  {
+   "n": 293,
+   "t": "¿Este asiento está ocupado?",
+   "r": "",
+   "alt": [
+    "¿Está ocupado este asiento?"
+   ]
+  },
+  {
+   "n": 294,
+   "t": "Vivo en un apartamento pequeño.",
+   "r": "",
+   "alt": [
+    "Vivo en un piso pequeño.",
+    "Vivo en un departamento pequeño."
+   ]
+  },
+  {
+   "n": 295,
+   "t": "Mi vecino hace mucho ruido.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 296,
+   "t": "Tengo que lavar los platos.",
+   "r": "",
+   "alt": [
+    "Necesito lavar los platos.",
+    "Tengo que fregar los platos.",
+    "Debo lavar los platos."
+   ]
+  },
+  {
+   "n": 297,
+   "t": "Anoche se fue la luz.",
+   "r": "",
+   "alt": [
+    "Se fue la luz anoche.",
+    "Ayer por la noche se fue la luz."
+   ]
+  },
+  {
+   "n": 298,
+   "t": "Hoy hace mucho frío.",
+   "r": "",
+   "alt": [
+    "Hace mucho frío hoy."
+   ]
+  },
+  {
+   "n": 299,
+   "t": "Creo que va a llover.",
+   "r": "",
+   "alt": [
+    "Creo que lloverá."
+   ]
+  },
+  {
+   "n": 300,
+   "t": "No olvides el paraguas.",
+   "r": "",
+   "alt": [
+    "No te olvides del paraguas.",
+    "No te olvides el paraguas.",
+    "No olvide el paraguas."
+   ]
+  },
+  {
+   "n": 301,
+   "t": "Prefiero el verano.",
+   "r": "",
+   "alt": [
+    "Yo prefiero el verano."
+   ]
+  },
+  {
+   "n": 302,
+   "t": "¿Puedo hablar con María?",
+   "r": "",
+   "alt": [
+    "¿Podría hablar con María?"
+   ]
+  },
+  {
+   "n": 303,
+   "t": "No está en este momento.",
+   "r": "",
+   "alt": [
+    "Ella no está en este momento.",
+    "Ahora no está.",
+    "Ahora mismo no está."
+   ]
+  },
+  {
+   "n": 304,
+   "t": "¿Puedes hablar más despacio?",
+   "r": "",
+   "alt": [
+    "¿Puede hablar más despacio?",
+    "¿Puedes hablar más lento?",
+    "¿Podrías hablar más despacio?"
+   ]
+  },
+  {
+   "n": 305,
+   "t": "La conexión es mala.",
+   "r": "",
+   "alt": [
+    "La llamada se oye mal.",
+    "Se oye mal.",
+    "La llamada está mal."
+   ]
+  },
+  {
+   "n": 306,
+   "t": "Corta la cebolla en trozos pequeños.",
+   "r": "",
+   "alt": [
+    "Corte la cebolla en trozos pequeños.",
+    "Corta la cebolla en pedazos pequeños."
+   ]
+  },
+  {
+   "n": 307,
+   "t": "Le falta un poco de sal.",
+   "r": "",
+   "alt": [
+    "Falta un poco de sal."
+   ]
+  },
+  {
+   "n": 308,
+   "t": "Deja cocinar durante diez minutos.",
+   "r": "",
+   "alt": [
+    "Déjalo cocinar durante diez minutos.",
+    "Deje cocinar durante diez minutos.",
+    "Déjalo cocer diez minutos.",
+    "Deja cocinar por diez minutos."
+   ]
+  },
+  {
+   "n": 309,
+   "t": "La cena está lista.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 310,
+   "t": "Ella es mayor que yo.",
+   "r": "",
+   "alt": [
+    "Es mayor que yo."
+   ]
+  },
+  {
+   "n": 311,
+   "t": "Él tiene el pelo corto.",
+   "r": "",
+   "alt": [
+    "Tiene el pelo corto.",
+    "Él tiene el cabello corto.",
+    "Tiene el cabello corto."
+   ]
+  },
+  {
+   "n": 312,
+   "t": "Se conocieron en la universidad.",
+   "r": "",
+   "alt": [
+    "Ellos se conocieron en la universidad."
+   ]
+  },
+  {
+   "n": 313,
+   "t": "Somos amigos desde hace mucho tiempo.",
+   "r": "",
+   "alt": [
+    "Hace mucho tiempo que somos amigos.",
+    "Somos amigos hace mucho tiempo."
+   ]
+  },
+  {
+   "n": 314,
+   "t": "El sol está caliente.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 315,
+   "t": "Corro muy rápido.",
+   "r": "",
+   "alt": [
+    "Yo corro muy rápido."
+   ]
+  },
+  {
+   "n": 316,
+   "t": "¡Mira, una mariposa!",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 317,
+   "t": "Quiero un helado.",
+   "r": "",
+   "alt": [
+    "Yo quiero un helado."
+   ]
+  },
+  {
+   "n": 318,
+   "t": "Tengo sueño.",
+   "r": "",
+   "alt": [
+    "Yo tengo sueño."
+   ]
+  },
+  {
+   "n": 319,
+   "t": "Me cepillo los dientes.",
+   "r": "",
+   "alt": [
+    "Me lavo los dientes.",
+    "Yo me cepillo los dientes."
+   ]
+  },
+  {
+   "n": 320,
+   "t": "¿Me lees un cuento?",
+   "r": "",
+   "alt": [
+    "¿Puedes leerme un cuento?",
+    "¿Me puedes leer un cuento?"
+   ]
+  },
+  {
+   "n": 321,
+   "t": "Buenas noches, mamá.",
+   "r": "",
+   "alt": [
+    "Buenas noches, mami."
+   ]
+  },
+  {
+   "n": 322,
+   "t": "Trabajar desde casa me da libertad, pero también me aísla.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 323,
+   "t": "Al principio, respondía mensajes hasta tarde por la noche.",
+   "r": "",
+   "alt": [
+    "Al principio, contestaba mensajes hasta tarde por la noche.",
+    "Al principio respondía mensajes hasta la noche."
+   ]
+  },
+  {
+   "n": 324,
+   "t": "Después, empecé a apagar la computadora a las seis.",
+   "r": "",
+   "alt": [
+    "Después, empecé a apagar el ordenador a las seis.",
+    "Luego empecé a apagar la computadora a las seis.",
+    "Luego empecé a apagar el ordenador a las seis."
+   ]
+  },
+  {
+   "n": 325,
+   "t": "Desde entonces, duermo mejor y trabajo mejor.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 326,
+   "t": "Compré un libro para el cumpleaños de mi hermana.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 327,
+   "t": "Cuando lo abrió, me di cuenta de que le había regalado el mismo libro el año pasado.",
+   "r": "",
+   "alt": [
+    "Cuando lo abrió, me di cuenta de que ya le había regalado el mismo libro el año pasado.",
+    "Cuando lo abrió, me di cuenta de que le había dado el mismo libro el año pasado."
+   ]
+  },
+  {
+   "n": 328,
+   "t": "Ella se rio y dijo que ahora podíamos leerlo juntos.",
+   "r": "",
+   "alt": [
+    "Se rio y dijo que ahora podíamos leerlo juntos.",
+    "Ella se rio y dijo que ahora podíamos leer juntos."
+   ]
+  },
+  {
+   "n": 329,
+   "t": "Así empezó nuestro club de lectura.",
+   "r": "",
+   "alt": [
+    "Así comenzó nuestro club de lectura.",
+    "Fue así como empezó nuestro club de lectura."
+   ]
+  },
+  {
+   "n": 330,
+   "t": "Por la noche oí un ruido extraño.",
+   "r": "",
+   "alt": [
+    "Por la noche escuché un ruido extraño.",
+    "De noche oí un ruido extraño.",
+    "Por la noche oí un ruido raro."
+   ]
+  },
+  {
+   "n": 331,
+   "t": "Tomé la linterna y caminé muy despacio.",
+   "r": "",
+   "alt": [
+    "Cogí la linterna y caminé muy despacio.",
+    "Agarré la linterna y caminé muy despacio."
+   ]
+  },
+  {
+   "n": 332,
+   "t": "Era solo el perro comiendo galletas.",
+   "r": "",
+   "alt": [
+    "Solo era el perro comiendo galletas."
+   ]
+  },
+  {
+   "n": 333,
+   "t": "Nos reímos y volvimos a la cama.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 334,
+   "t": "Mi cometa se quedó atrapada en un árbol.",
+   "r": "",
+   "alt": [
+    "Mi cometa se quedó enganchada en un árbol.",
+    "Mi cometa quedó atrapada en un árbol.",
+    "Mi cometa se atascó en un árbol."
+   ]
+  },
+  {
+   "n": 335,
+   "t": "Tiré del hilo, pero no bajó.",
+   "r": "",
+   "alt": [
+    "Jalé el hilo, pero no bajó.",
+    "Tiré del hilo, pero ella no bajó."
+   ]
+  },
+  {
+   "n": 336,
+   "t": "Un vecino trajo una escalera.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 337,
+   "t": "Ahora juego lejos de los árboles.",
+   "r": "",
+   "alt": [
+    "Ahora yo juego lejos de los árboles."
+   ]
+  },
+  {
+   "n": 338,
+   "t": "¡Hola! ¿A dónde va?",
+   "r": "",
+   "alt": [
+    "¡Hola! ¿Adónde va?",
+    "¡Hola! ¿A dónde vas?",
+    "¡Hola! ¿Adónde vas?"
+   ]
+  },
+  {
+   "n": 339,
+   "t": "Al centro, por favor.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 340,
+   "t": "¿Solo ida o ida y vuelta?",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 341,
+   "t": "Ida y vuelta, por favor.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 342,
+   "t": "El autobús sale a las nueve.",
+   "r": "",
+   "alt": [
+    "El bus sale a las nueve."
+   ]
+  },
+  {
+   "n": 343,
+   "t": "¡Muchas gracias!",
+   "r": "",
+   "alt": [
+    "¡Muchísimas gracias!"
+   ]
+  },
+  {
+   "n": 344,
+   "t": "Buenas tardes, ¿en qué puedo ayudarle?",
+   "r": "",
+   "alt": [
+    "Buenas tardes, ¿en qué puedo ayudar?",
+    "Buenas tardes, ¿cómo puedo ayudarle?",
+    "Buenas tardes, ¿en qué le puedo ayudar?"
+   ]
+  },
+  {
+   "n": 345,
+   "t": "Tengo tos desde hace tres días.",
+   "r": "",
+   "alt": [
+    "Hace tres días que tengo tos.",
+    "Llevo tres días con tos."
+   ]
+  },
+  {
+   "n": 346,
+   "t": "¿Tiene fiebre?",
+   "r": "",
+   "alt": [
+    "¿Tienes fiebre?"
+   ]
+  },
+  {
+   "n": 347,
+   "t": "No, solo dolor de garganta.",
+   "r": "",
+   "alt": [
+    "No, solo me duele la garganta."
+   ]
+  },
+  {
+   "n": 348,
+   "t": "Tome este jarabe dos veces al día.",
+   "r": "",
+   "alt": [
+    "Tome este jarabe dos veces por día.",
+    "Toma este jarabe dos veces al día."
+   ]
+  },
+  {
+   "n": 349,
+   "t": "Gracias. ¿Cuánto cuesta?",
+   "r": "",
+   "alt": [
+    "Gracias. ¿Cuánto es?"
+   ]
+  },
+  {
+   "n": 350,
+   "t": "¿Cuál es el problema con el aparato?",
+   "r": "",
+   "alt": [
+    "¿Qué problema tiene el aparato?"
+   ]
+  },
+  {
+   "n": 351,
+   "t": "Deja de funcionar después de unos minutos.",
+   "r": "",
+   "alt": [
+    "Deja de funcionar a los pocos minutos.",
+    "Deja de funcionar después de algunos minutos."
+   ]
+  },
+  {
+   "n": 352,
+   "t": "¿Todavía tiene el recibo?",
+   "r": "",
+   "alt": [
+    "¿Todavía tiene la factura?",
+    "¿Todavía tienes el recibo?",
+    "¿Aún tiene el recibo?",
+    "¿Todavía tiene el ticket?"
+   ]
+  },
+  {
+   "n": 353,
+   "t": "Sí, lo compré la semana pasada.",
+   "r": "",
+   "alt": [
+    "Sí, lo tengo. Lo compré la semana pasada."
+   ]
+  },
+  {
+   "n": 354,
+   "t": "Puedo cambiarlo por uno nuevo o devolverle el dinero.",
+   "r": "",
+   "alt": [
+    "Se lo puedo cambiar por uno nuevo o devolverle el dinero."
+   ]
+  },
+  {
+   "n": 355,
+   "t": "Prefiero cambiarlo, si tiene otro igual.",
+   "r": "",
+   "alt": [
+    "Prefiero cambiarlo si hay otro igual.",
+    "Prefiero cambiarlo, si tienes otro igual."
+   ]
+  },
+  {
+   "n": 356,
+   "t": "No",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 357,
+   "t": "Tal vez",
+   "r": "",
+   "alt": [
+    "Quizás",
+    "Quizá",
+    "A lo mejor"
+   ]
+  },
+  {
+   "n": 358,
+   "t": "No sé",
+   "r": "",
+   "alt": [
+    "Yo no sé",
+    "No lo sé"
+   ]
+  },
+  {
+   "n": 359,
+   "t": "Me da igual",
+   "r": "",
+   "alt": [
+    "Da igual",
+    "Me da lo mismo",
+    "Da lo mismo"
+   ]
+  },
+  {
+   "n": 360,
+   "t": "Tienes razón",
+   "r": "",
+   "alt": [
+    "Tú tienes razón",
+    "Tiene razón",
+    "Usted tiene razón"
+   ]
+  },
+  {
+   "n": 361,
+   "t": "¿Puede repetir?",
+   "r": "",
+   "alt": [
+    "¿Puedes repetir?",
+    "¿Puede repetirlo?",
+    "¿Me lo puede repetir?",
+    "¿Puedes repetirlo?",
+    "¿Me lo puedes repetir?"
+   ]
+  },
+  {
+   "n": 362,
+   "t": "¿Cómo se dice esto?",
+   "r": "",
+   "alt": [
+    "¿Esto cómo se dice?"
+   ]
+  },
+  {
+   "n": 363,
+   "t": "Escríbalo aquí, por favor",
+   "r": "",
+   "alt": [
+    "Escriba aquí, por favor",
+    "Escríbelo aquí, por favor",
+    "Escribe aquí, por favor"
+   ]
+  },
+  {
+   "n": 364,
+   "t": "Hablo un poco",
+   "r": "",
+   "alt": [
+    "Yo hablo un poco",
+    "Hablo un poquito"
+   ]
+  },
+  {
+   "n": 365,
+   "t": "Ahora entiendo",
+   "r": "",
+   "alt": [
+    "Ahora sí entiendo",
+    "Ahora lo entiendo",
+    "Ya entiendo",
+    "Ya entendí",
+    "Ahora entendí"
+   ]
+  },
+  {
+   "n": 366,
+   "t": "¿Qué es esto?",
+   "r": "",
+   "alt": [
+    "¿Esto qué es?"
+   ]
+  },
+  {
+   "n": 367,
+   "t": "Es un regalo",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 368,
+   "t": "Es para ti",
+   "r": "",
+   "alt": [
+    "Es para usted",
+    "Es para vos"
+   ]
+  },
+  {
+   "n": 369,
+   "t": "¿Puedo abrirlo?",
+   "r": "",
+   "alt": [
+    "¿Lo puedo abrir?",
+    "¿Lo abro?"
+   ]
+  },
+  {
+   "n": 370,
+   "t": "¡Qué bonito!",
+   "r": "",
+   "alt": [
+    "¡Qué lindo!",
+    "¡Qué bonita!",
+    "¡Qué linda!",
+    "¡Qué hermoso!"
+   ]
+  },
+  {
+   "n": 371,
+   "t": "Tengo que irme",
+   "r": "",
+   "alt": [
+    "Me tengo que ir",
+    "Necesito irme",
+    "Debo irme"
+   ]
+  },
+  {
+   "n": 372,
+   "t": "Hasta mañana",
+   "r": "",
+   "alt": [
+    "Nos vemos mañana"
+   ]
+  },
+  {
+   "n": 373,
+   "t": "Buen viaje",
+   "r": "",
+   "alt": [
+    "Que tengas buen viaje",
+    "Feliz viaje"
+   ]
+  },
+  {
+   "n": 374,
+   "t": "Buena suerte",
+   "r": "",
+   "alt": [
+    "Suerte",
+    "Mucha suerte"
+   ]
+  },
+  {
+   "n": 375,
+   "t": "Que duermas bien",
+   "r": "",
+   "alt": [
+    "Duerme bien",
+    "Que descanses",
+    "Que duerma bien",
+    "Que descanse"
+   ]
+  },
+  {
+   "n": 376,
+   "t": "once",
+   "r": "",
+   "alt": [
+    "11"
+   ]
+  },
+  {
+   "n": 377,
+   "t": "quince",
+   "r": "",
+   "alt": [
+    "15"
+   ]
+  },
+  {
+   "n": 378,
+   "t": "veinte",
+   "r": "",
+   "alt": [
+    "20"
+   ]
+  },
+  {
+   "n": 379,
+   "t": "cincuenta",
+   "r": "",
+   "alt": [
+    "50"
+   ]
+  },
+  {
+   "n": 380,
+   "t": "cien",
+   "r": "",
+   "alt": [
+    "100"
+   ]
+  },
+  {
+   "n": 381,
+   "t": "¿Cuántos años tienes?",
+   "r": "",
+   "alt": [
+    "¿Cuántos años tiene?",
+    "¿Cuántos años tiene usted?",
+    "¿Qué edad tienes?",
+    "¿Qué edad tiene?"
+   ]
+  },
+  {
+   "n": 382,
+   "t": "Tengo treinta años",
+   "r": "",
+   "alt": [
+    "Tengo 30 años",
+    "Yo tengo treinta años",
+    "Yo tengo 30 años"
+   ]
+  },
+  {
+   "n": 383,
+   "t": "¿Cuándo es tu cumpleaños?",
+   "r": "",
+   "alt": [
+    "¿Cuándo es su cumpleaños?",
+    "¿Cuándo cumples años?",
+    "¿Cuándo cumple años?"
+   ]
+  },
+  {
+   "n": 384,
+   "t": "Es en mayo",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 385,
+   "t": "Feliz cumpleaños",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 386,
+   "t": "martes",
+   "r": "",
+   "alt": [
+    "el martes"
+   ]
+  },
+  {
+   "n": 387,
+   "t": "miércoles",
+   "r": "",
+   "alt": [
+    "el miércoles"
+   ]
+  },
+  {
+   "n": 388,
+   "t": "jueves",
+   "r": "",
+   "alt": [
+    "el jueves"
+   ]
+  },
+  {
+   "n": 389,
+   "t": "Hasta el lunes",
+   "r": "",
+   "alt": [
+    "Nos vemos el lunes"
+   ]
+  },
+  {
+   "n": 390,
+   "t": "Buen fin de semana",
+   "r": "",
+   "alt": [
+    "Feliz fin de semana",
+    "Que tengas un buen fin de semana",
+    "Que tengas buen fin de semana"
+   ]
+  },
+  {
+   "n": 391,
+   "t": "por la mañana",
+   "r": "",
+   "alt": [
+    "en la mañana",
+    "a la mañana",
+    "de mañana"
+   ]
+  },
+  {
+   "n": 392,
+   "t": "al mediodía",
+   "r": "",
+   "alt": [
+    "a mediodía"
+   ]
+  },
+  {
+   "n": 393,
+   "t": "por la tarde",
+   "r": "",
+   "alt": [
+    "en la tarde",
+    "a la tarde"
+   ]
+  },
+  {
+   "n": 394,
+   "t": "por la noche",
+   "r": "",
+   "alt": [
+    "en la noche",
+    "a la noche",
+    "de noche"
+   ]
+  },
+  {
+   "n": 395,
+   "t": "Son las siete y media",
+   "r": "",
+   "alt": [
+    "Son las 7:30",
+    "Son las 7 y media",
+    "Son las siete y treinta"
+   ]
+  },
+  {
+   "n": 396,
+   "t": "siempre",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 397,
+   "t": "a veces",
+   "r": "",
+   "alt": [
+    "algunas veces",
+    "de vez en cuando"
+   ]
+  },
+  {
+   "n": 398,
+   "t": "nunca",
+   "r": "",
+   "alt": [
+    "jamás"
+   ]
+  },
+  {
+   "n": 399,
+   "t": "todos los días",
+   "r": "",
+   "alt": [
+    "cada día"
+   ]
+  },
+  {
+   "n": 400,
+   "t": "una vez por semana",
+   "r": "",
+   "alt": [
+    "una vez a la semana",
+    "1 vez por semana",
+    "1 vez a la semana"
+   ]
+  },
+  {
+   "n": 401,
+   "t": "¿Qué desayunas?",
+   "r": "",
+   "alt": [
+    "¿Qué comes por la mañana?",
+    "¿Qué comes en la mañana?",
+    "¿Qué desayuna?",
+    "¿Qué desayunas por la mañana?",
+    "¿Qué comes en el desayuno?"
+   ]
+  },
+  {
+   "n": 402,
+   "t": "Como pan con huevo",
+   "r": "",
+   "alt": [
+    "Yo como pan con huevo",
+    "Desayuno pan con huevo",
+    "Como pan con huevos"
+   ]
+  },
+  {
+   "n": 403,
+   "t": "Tomo té",
+   "r": "",
+   "alt": [
+    "Bebo té",
+    "Yo tomo té",
+    "Yo bebo té"
+   ]
+  },
+  {
+   "n": 404,
+   "t": "un poco de leche",
+   "r": "",
+   "alt": [
+    "un poquito de leche"
+   ]
+  },
+  {
+   "n": 405,
+   "t": "Tengo sed",
+   "r": "",
+   "alt": [
+    "Yo tengo sed"
+   ]
+  },
+  {
+   "n": 406,
+   "t": "¿En qué trabajas?",
+   "r": "",
+   "alt": [
+    "¿En qué trabaja?",
+    "¿A qué te dedicas?",
+    "¿A qué se dedica?",
+    "¿De qué trabajas?"
+   ]
+  },
+  {
+   "n": 407,
+   "t": "Trabajo en un hospital",
+   "r": "",
+   "alt": [
+    "Yo trabajo en un hospital"
+   ]
+  },
+  {
+   "n": 408,
+   "t": "Soy estudiante",
+   "r": "",
+   "alt": [
+    "Yo soy estudiante"
+   ]
+  },
+  {
+   "n": 409,
+   "t": "Mi jefa es simpática",
+   "r": "",
+   "alt": [
+    "Mi jefa es amable",
+    "Mi jefa es genial",
+    "Mi jefa es buena onda",
+    "Mi jefa es maja"
+   ]
+  },
+  {
+   "n": 410,
+   "t": "Hoy es mi día libre",
+   "r": "",
+   "alt": [
+    "Hoy tengo el día libre",
+    "Hoy tengo libre",
+    "Hoy es mi día de descanso"
+   ]
+  },
+  {
+   "n": 411,
+   "t": "Voy en bicicleta",
+   "r": "",
+   "alt": [
+    "Voy en bici",
+    "Yo voy en bicicleta",
+    "Yo voy en bici"
+   ]
+  },
+  {
+   "n": 412,
+   "t": "Vuelvo en metro",
+   "r": "",
+   "alt": [
+    "Yo vuelvo en metro",
+    "Regreso en metro",
+    "Yo regreso en metro"
+   ]
+  },
+  {
+   "n": 413,
+   "t": "¿Este autobús va al centro?",
+   "r": "",
+   "alt": [
+    "¿Este bus va al centro?",
+    "¿Va al centro este autobús?"
+   ]
+  },
+  {
+   "n": 414,
+   "t": "Me bajo aquí",
+   "r": "",
+   "alt": [
+    "Yo me bajo aquí",
+    "Aquí me bajo",
+    "Bajo aquí"
+   ]
+  },
+  {
+   "n": 415,
+   "t": "Vamos a pie",
+   "r": "",
+   "alt": [
+    "Vamos caminando",
+    "Vamos andando"
+   ]
+  },
+  {
+   "n": 416,
+   "t": "Mi padre se despierta temprano",
+   "r": "",
+   "alt": [
+    "Mi papá se despierta temprano",
+    "Mi padre se levanta temprano",
+    "Mi papá se levanta temprano"
+   ]
+  },
+  {
+   "n": 417,
+   "t": "Mi abuela baila mucho",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 418,
+   "t": "Mi amigo habla demasiado",
+   "r": "",
+   "alt": [
+    "Mi amigo habla de más"
+   ]
+  },
+  {
+   "n": 419,
+   "t": "Él es gracioso",
+   "r": "",
+   "alt": [
+    "Es gracioso",
+    "Él es divertido",
+    "Es divertido",
+    "Es chistoso",
+    "Él es chistoso"
+   ]
+  },
+  {
+   "n": 420,
+   "t": "Ella vive lejos",
+   "r": "",
+   "alt": [
+    "Vive lejos"
+   ]
+  },
+  {
+   "n": 421,
+   "t": "¿Dónde están mis gafas?",
+   "r": "",
+   "alt": [
+    "¿Dónde están mis lentes?",
+    "¿Dónde están mis anteojos?"
+   ]
+  },
+  {
+   "n": 422,
+   "t": "en la mesa",
+   "r": "",
+   "alt": [
+    "sobre la mesa",
+    "encima de la mesa"
+   ]
+  },
+  {
+   "n": 423,
+   "t": "en el bolso",
+   "r": "",
+   "alt": [
+    "en la bolsa",
+    "en la cartera",
+    "en mi bolso"
+   ]
+  },
+  {
+   "n": 424,
+   "t": "debajo de la cama",
+   "r": "",
+   "alt": [
+    "bajo la cama"
+   ]
+  },
+  {
+   "n": 425,
+   "t": "Las encontré",
+   "r": "",
+   "alt": [
+    "Ya las encontré",
+    "Los encontré",
+    "Las he encontrado",
+    "Lo encontré"
+   ]
+  },
+  {
+   "n": 426,
+   "t": "Adelante",
+   "r": "",
+   "alt": [
+    "Pasa",
+    "Pase",
+    "Puedes pasar",
+    "Puedes entrar",
+    "Puede entrar"
+   ]
+  },
+  {
+   "n": 427,
+   "t": "Siéntate, por favor",
+   "r": "",
+   "alt": [
+    "Siéntese, por favor",
+    "Toma asiento, por favor",
+    "Tome asiento, por favor"
+   ]
+  },
+  {
+   "n": 428,
+   "t": "¿Quieres tomar algo?",
+   "r": "",
+   "alt": [
+    "¿Quieres beber algo?",
+    "¿Quiere tomar algo?",
+    "¿Quiere beber algo?",
+    "¿Te apetece beber algo?"
+   ]
+  },
+  {
+   "n": 429,
+   "t": "La cocina está allí",
+   "r": "",
+   "alt": [
+    "La cocina está ahí",
+    "La cocina está allá",
+    "La cocina queda allí",
+    "Ahí está la cocina"
+   ]
+  },
+  {
+   "n": 430,
+   "t": "Estás en tu casa",
+   "r": "",
+   "alt": [
+    "Está en su casa",
+    "Siéntete como en casa",
+    "Siéntete como en tu casa",
+    "Ponte cómodo",
+    "Ponte cómoda"
+   ]
+  },
+  {
+   "n": 431,
+   "t": "dos kilos de papas",
+   "r": "",
+   "alt": [
+    "dos kilos de patatas",
+    "2 kilos de papas",
+    "2 kilos de patatas"
+   ]
+  },
+  {
+   "n": 432,
+   "t": "seis huevos",
+   "r": "",
+   "alt": [
+    "6 huevos"
+   ]
+  },
+  {
+   "n": 433,
+   "t": "¿Está fresco?",
+   "r": "",
+   "alt": [
+    "¿Está fresca?",
+    "¿Es fresco?",
+    "¿Es fresca?"
+   ]
+  },
+  {
+   "n": 434,
+   "t": "Uno más, por favor",
+   "r": "",
+   "alt": [
+    "Una más, por favor",
+    "Otro, por favor",
+    "Otra, por favor"
+   ]
+  },
+  {
+   "n": 435,
+   "t": "Eso es todo",
+   "r": "",
+   "alt": [
+    "Nada más",
+    "Es todo",
+    "Solo eso",
+    "Nada más, gracias"
+   ]
+  },
+  {
+   "n": 436,
+   "t": "una camisa blanca",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 437,
+   "t": "zapatos negros",
+   "r": "",
+   "alt": [
+    "unos zapatos negros"
+   ]
+  },
+  {
+   "n": 438,
+   "t": "un abrigo rojo",
+   "r": "",
+   "alt": [
+    "una chaqueta roja",
+    "una chamarra roja",
+    "una campera roja"
+   ]
+  },
+  {
+   "n": 439,
+   "t": "Es muy pequeño",
+   "r": "",
+   "alt": [
+    "Es demasiado pequeño",
+    "Es muy pequeña",
+    "Es muy chico",
+    "Es muy chica",
+    "Es demasiado pequeña"
+   ]
+  },
+  {
+   "n": 440,
+   "t": "¿Lo tiene en otro color?",
+   "r": "",
+   "alt": [
+    "¿Tiene otro color?",
+    "¿Hay otro color?",
+    "¿La tiene en otro color?",
+    "¿Tienen otro color?",
+    "¿Lo tienes en otro color?"
+   ]
+  },
+  {
+   "n": 441,
+   "t": "Sé cocinar",
+   "r": "",
+   "alt": [
+    "Yo sé cocinar"
+   ]
+  },
+  {
+   "n": 442,
+   "t": "No sé conducir",
+   "r": "",
+   "alt": [
+    "No sé manejar",
+    "Yo no sé conducir",
+    "Yo no sé manejar"
+   ]
+  },
+  {
+   "n": 443,
+   "t": "¿Sabes nadar?",
+   "r": "",
+   "alt": [
+    "¿Sabe nadar?",
+    "¿Tú sabes nadar?",
+    "¿Usted sabe nadar?"
+   ]
+  },
+  {
+   "n": 444,
+   "t": "¿Me enseñas?",
+   "r": "",
+   "alt": [
+    "¿Me enseña?",
+    "¿Me puedes enseñar?",
+    "¿Puedes enseñarme?"
+   ]
+  },
+  {
+   "n": 445,
+   "t": "Puedo hacerlo",
+   "r": "",
+   "alt": [
+    "Yo puedo",
+    "Puedo",
+    "Sí puedo",
+    "Lo puedo hacer"
+   ]
+  },
+  {
+   "n": 446,
+   "t": "¿Puedo sentarme aquí?",
+   "r": "",
+   "alt": [
+    "¿Me puedo sentar aquí?"
+   ]
+  },
+  {
+   "n": 447,
+   "t": "¿Puedo tomar una foto?",
+   "r": "",
+   "alt": [
+    "¿Puedo sacar una foto?",
+    "¿Puedo hacer una foto?"
+   ]
+  },
+  {
+   "n": 448,
+   "t": "Claro que sí",
+   "r": "",
+   "alt": [
+    "Por supuesto",
+    "Por supuesto que sí",
+    "Claro"
+   ]
+  },
+  {
+   "n": 449,
+   "t": "Lo siento, no se puede",
+   "r": "",
+   "alt": [
+    "Perdón, no se puede",
+    "Disculpe, no se puede",
+    "Lo siento, no puede",
+    "Lo siento, no está permitido"
+   ]
+  },
+  {
+   "n": 450,
+   "t": "Un momento",
+   "r": "",
+   "alt": [
+    "Solo un momento",
+    "Un momentito",
+    "Un segundo"
+   ]
+  },
+  {
+   "n": 451,
+   "t": "Me duele aquí",
+   "r": "",
+   "alt": [
+    "Aquí me duele",
+    "Duele aquí"
+   ]
+  },
+  {
+   "n": 452,
+   "t": "la cabeza",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 453,
+   "t": "la barriga",
+   "r": "",
+   "alt": [
+    "el estómago",
+    "la panza",
+    "la tripa"
+   ]
+  },
+  {
+   "n": 454,
+   "t": "la espalda",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 455,
+   "t": "Necesito un médico",
+   "r": "",
+   "alt": [
+    "Necesito un doctor",
+    "Necesito una médica",
+    "Necesito una doctora"
+   ]
+  },
+  {
+   "n": 456,
+   "t": "No tengo batería",
+   "r": "",
+   "alt": [
+    "Estoy sin batería",
+    "Me quedé sin batería",
+    "Me he quedado sin batería",
+    "Se me acabó la batería"
+   ]
+  },
+  {
+   "n": 457,
+   "t": "¿Cuál es la contraseña?",
+   "r": "",
+   "alt": [
+    "¿Cuál es la clave?"
+   ]
+  },
+  {
+   "n": 458,
+   "t": "Internet está lento",
+   "r": "",
+   "alt": [
+    "El internet está lento",
+    "Internet va lento",
+    "La internet está lenta",
+    "Internet está lenta"
+   ]
+  },
+  {
+   "n": 459,
+   "t": "Este es mi número",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 460,
+   "t": "Mándame un mensaje",
+   "r": "",
+   "alt": [
+    "Envíame un mensaje",
+    "Mándeme un mensaje",
+    "Envíeme un mensaje"
+   ]
+  },
+  {
+   "n": 461,
+   "t": "¿Comemos juntos?",
+   "r": "",
+   "alt": [
+    "¿Vamos a comer juntos?",
+    "¿Comemos juntas?",
+    "¿Vamos a comer juntas?"
+   ]
+  },
+  {
+   "n": 462,
+   "t": "Te espero aquí",
+   "r": "",
+   "alt": [
+    "Yo te espero aquí",
+    "Aquí te espero",
+    "Lo espero aquí",
+    "La espero aquí"
+   ]
+  },
+  {
+   "n": 463,
+   "t": "Estoy llegando",
+   "r": "",
+   "alt": [
+    "Ya estoy llegando",
+    "Ya llego",
+    "Ya casi llego"
+   ]
+  },
+  {
+   "n": 464,
+   "t": "Perdón por el retraso",
+   "r": "",
+   "alt": [
+    "Perdón por la demora",
+    "Perdón por llegar tarde",
+    "Siento llegar tarde",
+    "Disculpa el retraso",
+    "Disculpe el retraso"
+   ]
+  },
+  {
+   "n": 465,
+   "t": "Me alegro de verte",
+   "r": "",
+   "alt": [
+    "Me alegra verte",
+    "Qué bueno verte",
+    "Qué gusto verte",
+    "Qué alegría verte"
+   ]
+  },
+  {
+   "n": 466,
+   "t": "La tarjeta no pasa.",
+   "r": "",
+   "alt": [
+    "La tarjeta no funciona.",
+    "Mi tarjeta no pasa.",
+    "No pasa la tarjeta.",
+    "La tarjeta no está pasando."
+   ]
+  },
+  {
+   "n": 467,
+   "t": "Necesito sacar dinero.",
+   "r": "",
+   "alt": [
+    "Tengo que sacar dinero.",
+    "Necesito retirar dinero."
+   ]
+  },
+  {
+   "n": 468,
+   "t": "¿Dónde hay un cajero automático?",
+   "r": "",
+   "alt": [
+    "¿Dónde hay un cajero?"
+   ]
+  },
+  {
+   "n": 469,
+   "t": "¿Tiene cambio?",
+   "r": "",
+   "alt": [
+    "¿Tienes cambio?",
+    "¿Tiene suelto?",
+    "¿Tienes suelto?"
+   ]
+  },
+  {
+   "n": 470,
+   "t": "Solo quiero cortarme las puntas.",
+   "r": "",
+   "alt": [
+    "Quiero cortarme solo las puntas.",
+    "Quiero cortar solo las puntas.",
+    "Solo quiero cortar las puntas."
+   ]
+  },
+  {
+   "n": 471,
+   "t": "La última vez me quedó demasiado corto.",
+   "r": "",
+   "alt": [
+    "La última vez quedó demasiado corto.",
+    "La última vez me quedó muy corto.",
+    "La última vez me lo dejaron demasiado corto."
+   ]
+  },
+  {
+   "n": 472,
+   "t": "¿Cuánto va a tardar?",
+   "r": "",
+   "alt": [
+    "¿Cuánto tiempo va a tardar?",
+    "¿Cuánto tarda?",
+    "¿Cuánto tardará?",
+    "¿Cuánto va a demorar?"
+   ]
+  },
+  {
+   "n": 473,
+   "t": "¡Me encanta, es justo lo que quería!",
+   "r": "",
+   "alt": [
+    "¡Me encantó, era justo lo que quería!",
+    "¡Me encanta, era lo que quería!",
+    "¡Me encanta, es lo que quería!"
+   ]
+  },
+  {
+   "n": 474,
+   "t": "El grifo está goteando.",
+   "r": "",
+   "alt": [
+    "El grifo gotea.",
+    "La llave está goteando.",
+    "La llave gotea.",
+    "La canilla gotea."
+   ]
+  },
+  {
+   "n": 475,
+   "t": "La puerta del baño no cierra.",
+   "r": "",
+   "alt": [
+    "La puerta del baño no se cierra."
+   ]
+  },
+  {
+   "n": 476,
+   "t": "¿Conoces a alguien que arregle esto?",
+   "r": "",
+   "alt": [
+    "¿Conoce a alguien que arregle esto?",
+    "¿Conoces a alguien que pueda arreglar esto?",
+    "¿Conoces a alguien que repare esto?"
+   ]
+  },
+  {
+   "n": 477,
+   "t": "El técnico viene mañana por la mañana.",
+   "r": "",
+   "alt": [
+    "El técnico viene mañana en la mañana.",
+    "El técnico va a venir mañana por la mañana.",
+    "El técnico vendrá mañana por la mañana."
+   ]
+  },
+  {
+   "n": 478,
+   "t": "Dejé mi mochila en el autobús.",
+   "r": "",
+   "alt": [
+    "Dejé la mochila en el autobús.",
+    "Me dejé la mochila en el autobús.",
+    "Olvidé mi mochila en el autobús.",
+    "Dejé mi mochila en el bus."
+   ]
+  },
+  {
+   "n": 479,
+   "t": "Es negra y tiene un bolsillo grande.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 480,
+   "t": "Todos mis documentos estaban dentro.",
+   "r": "",
+   "alt": [
+    "Todos mis documentos estaban adentro.",
+    "Dentro estaban todos mis documentos.",
+    "Todos mis papeles estaban dentro."
+   ]
+  },
+  {
+   "n": 481,
+   "t": "¿Me avisa si alguien la encuentra?",
+   "r": "",
+   "alt": [
+    "¿Me avisas si alguien la encuentra?",
+    "¿Me puede avisar si alguien la encuentra?",
+    "¿Puede avisarme si alguien la encuentra?"
+   ]
+  },
+  {
+   "n": 482,
+   "t": "Cuando era niño, me daba miedo la oscuridad.",
+   "r": "",
+   "alt": [
+    "Cuando era niña, me daba miedo la oscuridad.",
+    "Cuando era niño, le tenía miedo a la oscuridad.",
+    "Cuando era niña, le tenía miedo a la oscuridad.",
+    "Cuando era niño, tenía miedo de la oscuridad.",
+    "Cuando era niña, tenía miedo de la oscuridad."
+   ]
+  },
+  {
+   "n": 483,
+   "t": "Jugaba en la calle hasta tarde.",
+   "r": "",
+   "alt": [
+    "Yo jugaba en la calle hasta tarde."
+   ]
+  },
+  {
+   "n": 484,
+   "t": "Mi abuela siempre nos hacía sopa.",
+   "r": "",
+   "alt": [
+    "Mi abuela siempre nos preparaba sopa.",
+    "Mi abuela siempre hacía sopa para nosotros."
+   ]
+  },
+  {
+   "n": 485,
+   "t": "Quería ser astronauta.",
+   "r": "",
+   "alt": [
+    "Yo quería ser astronauta."
+   ]
+  },
+  {
+   "n": 486,
+   "t": "En las vacaciones, fuimos a la playa.",
+   "r": "",
+   "alt": [
+    "En vacaciones, fuimos a la playa.",
+    "Durante las vacaciones, fuimos a la playa.",
+    "Fuimos a la playa en las vacaciones."
+   ]
+  },
+  {
+   "n": 487,
+   "t": "Comí pescado todos los días.",
+   "r": "",
+   "alt": [
+    "Yo comí pescado todos los días."
+   ]
+  },
+  {
+   "n": 488,
+   "t": "Tomé más de doscientas fotos.",
+   "r": "",
+   "alt": [
+    "Saqué más de doscientas fotos.",
+    "Hice más de doscientas fotos.",
+    "Tomé más de 200 fotos.",
+    "Saqué más de 200 fotos."
+   ]
+  },
+  {
+   "n": 489,
+   "t": "No quería volver a casa.",
+   "r": "",
+   "alt": [
+    "Yo no quería volver a casa.",
+    "No quería regresar a casa."
+   ]
+  },
+  {
+   "n": 490,
+   "t": "No sonó el despertador.",
+   "r": "",
+   "alt": [
+    "El despertador no sonó.",
+    "No me sonó el despertador.",
+    "La alarma no sonó.",
+    "No sonó la alarma."
+   ]
+  },
+  {
+   "n": 491,
+   "t": "Tomé el autobús equivocado.",
+   "r": "",
+   "alt": [
+    "Tomé el bus equivocado.",
+    "Me equivoqué de autobús.",
+    "Me subí al autobús equivocado."
+   ]
+  },
+  {
+   "n": 492,
+   "t": "Llegué con media hora de retraso.",
+   "r": "",
+   "alt": [
+    "Llegué media hora tarde.",
+    "Llegué con treinta minutos de retraso.",
+    "Llegué con 30 minutos de retraso."
+   ]
+  },
+  {
+   "n": 493,
+   "t": "Mañana voy a salir más temprano.",
+   "r": "",
+   "alt": [
+    "Mañana saldré más temprano.",
+    "Mañana salgo más temprano.",
+    "Mañana voy a salir antes."
+   ]
+  },
+  {
+   "n": 494,
+   "t": "Nunca había probado esto.",
+   "r": "",
+   "alt": [
+    "Nunca he probado esto.",
+    "Nunca probé esto antes.",
+    "Nunca lo había probado.",
+    "Nunca había probado esto antes."
+   ]
+  },
+  {
+   "n": 495,
+   "t": "¿Es dulce o picante?",
+   "r": "",
+   "alt": [
+    "¿Es dulce o picoso?"
+   ]
+  },
+  {
+   "n": 496,
+   "t": "Pensé que no me iba a gustar.",
+   "r": "",
+   "alt": [
+    "Pensaba que no me iba a gustar.",
+    "Creí que no me iba a gustar.",
+    "Pensé que no me gustaría."
+   ]
+  },
+  {
+   "n": 497,
+   "t": "Quiero aprender a hacerlo.",
+   "r": "",
+   "alt": [
+    "Quiero aprender a hacer esto.",
+    "Quiero aprender a prepararlo."
+   ]
+  },
+  {
+   "n": 498,
+   "t": "Este barrio es más tranquilo que el mío.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 499,
+   "t": "El tren es más rápido, pero cuesta más.",
+   "r": "",
+   "alt": [
+    "El tren es más rápido, pero es más caro."
+   ]
+  },
+  {
+   "n": 500,
+   "t": "Esta es la mejor panadería de la ciudad.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 501,
+   "t": "Los dos son casi iguales.",
+   "r": "",
+   "alt": [
+    "Las dos son casi iguales.",
+    "Ambos son casi iguales."
+   ]
+  },
+  {
+   "n": 502,
+   "t": "El principio es lento, pero después mejora mucho.",
+   "r": "",
+   "alt": [
+    "El comienzo es lento, pero después mejora mucho.",
+    "El principio es lento, pero luego mejora mucho.",
+    "Al principio es lenta, pero después mejora mucho."
+   ]
+  },
+  {
+   "n": 503,
+   "t": "¿Cuál es tu personaje favorito?",
+   "r": "",
+   "alt": [
+    "¿Quién es tu personaje favorito?",
+    "¿Cuál es su personaje favorito?",
+    "¿Cuál es tu personaje preferido?"
+   ]
+  },
+  {
+   "n": 504,
+   "t": "¡No me cuentes el final!",
+   "r": "",
+   "alt": [
+    "¡No me digas el final!",
+    "¡No me cuente el final!"
+   ]
+  },
+  {
+   "n": 505,
+   "t": "El domingo la voy a ver otra vez.",
+   "r": "",
+   "alt": [
+    "Voy a verla otra vez el domingo.",
+    "El domingo voy a verla otra vez.",
+    "El domingo voy a volver a verla.",
+    "Voy a verla de nuevo el domingo."
+   ]
+  },
+  {
+   "n": 506,
+   "t": "Mi gato me despierta a las cinco de la mañana.",
+   "r": "",
+   "alt": [
+    "Mi gato me despierta a las 5 de la mañana.",
+    "Mi gata me despierta a las cinco de la mañana."
+   ]
+  },
+  {
+   "n": 507,
+   "t": "A mi perro le dan miedo los truenos.",
+   "r": "",
+   "alt": [
+    "Mi perro les tiene miedo a los truenos.",
+    "Mi perro le tiene miedo a los truenos.",
+    "Mi perro tiene miedo de los truenos."
+   ]
+  },
+  {
+   "n": 508,
+   "t": "Come más que yo.",
+   "r": "",
+   "alt": [
+    "Él come más que yo."
+   ]
+  },
+  {
+   "n": 509,
+   "t": "¿Quién los va a cuidar en las vacaciones?",
+   "r": "",
+   "alt": [
+    "¿Quién va a cuidarlos en las vacaciones?",
+    "¿Quién los cuidará en las vacaciones?",
+    "¿Quién los va a cuidar en vacaciones?"
+   ]
+  },
+  {
+   "n": 510,
+   "t": "Mañana va a hacer sol.",
+   "r": "",
+   "alt": [
+    "Mañana hará sol.",
+    "Mañana va a estar soleado."
+   ]
+  },
+  {
+   "n": 511,
+   "t": "¿Hacemos un picnic en el parque?",
+   "r": "",
+   "alt": [
+    "¿Vamos a hacer un picnic en el parque?",
+    "¿Vamos de picnic al parque?"
+   ]
+  },
+  {
+   "n": 512,
+   "t": "Yo llevo la fruta y el jugo.",
+   "r": "",
+   "alt": [
+    "Yo llevo la fruta y el zumo.",
+    "Yo llevo las frutas y el jugo.",
+    "Llevo la fruta y el jugo.",
+    "Yo llevo las frutas y el zumo."
+   ]
+  },
+  {
+   "n": 513,
+   "t": "También podemos invitar a Julia.",
+   "r": "",
+   "alt": [
+    "Podemos invitar a Julia también.",
+    "Podemos invitar también a Julia."
+   ]
+  },
+  {
+   "n": 514,
+   "t": "Yo barro la sala y tú limpias el baño.",
+   "r": "",
+   "alt": [
+    "Yo barro el salón y tú limpias el baño."
+   ]
+  },
+  {
+   "n": 515,
+   "t": "Ya saqué la basura.",
+   "r": "",
+   "alt": [
+    "Yo ya saqué la basura.",
+    "Ya he sacado la basura.",
+    "Ya tiré la basura."
+   ]
+  },
+  {
+   "n": 516,
+   "t": "Todavía falta doblar la ropa.",
+   "r": "",
+   "alt": [
+    "Aún falta doblar la ropa."
+   ]
+  },
+  {
+   "n": 517,
+   "t": "¿Quién dejó los calcetines en el sofá?",
+   "r": "",
+   "alt": [
+    "¿Quién ha dejado los calcetines en el sofá?",
+    "¿Quién dejó las medias en el sofá?"
+   ]
+  },
+  {
+   "n": 518,
+   "t": "Este mes gasté demasiado.",
+   "r": "",
+   "alt": [
+    "Este mes he gastado demasiado.",
+    "Gasté demasiado este mes."
+   ]
+  },
+  {
+   "n": 519,
+   "t": "La factura de la luz vino muy alta.",
+   "r": "",
+   "alt": [
+    "La cuenta de la luz vino muy alta.",
+    "El recibo de la luz vino muy alto.",
+    "La factura de la luz llegó muy alta.",
+    "La cuenta de luz vino muy alta."
+   ]
+  },
+  {
+   "n": 520,
+   "t": "Es más barato cocinar en casa.",
+   "r": "",
+   "alt": [
+    "Sale más barato cocinar en casa.",
+    "Cocinar en casa es más barato."
+   ]
+  },
+  {
+   "n": 521,
+   "t": "Voy a anotar todo lo que compro.",
+   "r": "",
+   "alt": [
+    "Voy a apuntar todo lo que compro.",
+    "Voy a anotar todo lo que compre.",
+    "Anotaré todo lo que compre."
+   ]
+  },
+  {
+   "n": 522,
+   "t": "Deberías descansar un poco.",
+   "r": "",
+   "alt": [
+    "Debería descansar un poco.",
+    "Tendrías que descansar un poco."
+   ]
+  },
+  {
+   "n": 523,
+   "t": "Intenta acostarte más temprano.",
+   "r": "",
+   "alt": [
+    "Trata de acostarte más temprano.",
+    "Intenta dormirte más temprano.",
+    "Intenta dormir más temprano.",
+    "Trata de dormir más temprano."
+   ]
+  },
+  {
+   "n": 524,
+   "t": "¿Por qué no hablas con ella?",
+   "r": "",
+   "alt": [
+    "¿Por qué no habla con ella?"
+   ]
+  },
+  {
+   "n": 525,
+   "t": "Es mejor no responder ahora.",
+   "r": "",
+   "alt": [
+    "Mejor no respondas ahora.",
+    "Es mejor no contestar ahora.",
+    "Mejor no contestes ahora."
+   ]
+  },
+  {
+   "n": 526,
+   "t": "Extraño mi casa.",
+   "r": "",
+   "alt": [
+    "Echo de menos mi casa."
+   ]
+  },
+  {
+   "n": 527,
+   "t": "Me dio miedo equivocarme.",
+   "r": "",
+   "alt": [
+    "Tuve miedo de equivocarme.",
+    "Me daba miedo equivocarme.",
+    "Tenía miedo de equivocarme."
+   ]
+  },
+  {
+   "n": 528,
+   "t": "Estoy muy orgulloso de ti.",
+   "r": "",
+   "alt": [
+    "Estoy muy orgullosa de ti.",
+    "Me siento muy orgulloso de ti.",
+    "Me siento muy orgullosa de ti."
+   ]
+  },
+  {
+   "n": 529,
+   "t": "No te preocupes, todo va a salir bien.",
+   "r": "",
+   "alt": [
+    "No te preocupes, todo saldrá bien.",
+    "No se preocupe, todo va a salir bien.",
+    "No te preocupes, va a salir todo bien."
+   ]
+  },
+  {
+   "n": 530,
+   "t": "Tengo un examen la semana que viene.",
+   "r": "",
+   "alt": [
+    "Tengo un examen la próxima semana.",
+    "La semana que viene tengo un examen.",
+    "Tengo una prueba la semana que viene."
+   ]
+  },
+  {
+   "n": 531,
+   "t": "La última parte es la más difícil.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 532,
+   "t": "¿Estudiamos juntos en la biblioteca?",
+   "r": "",
+   "alt": [
+    "¿Vamos a estudiar juntos a la biblioteca?",
+    "¿Vamos a estudiar juntos en la biblioteca?",
+    "¿Estudiamos juntas en la biblioteca?"
+   ]
+  },
+  {
+   "n": 533,
+   "t": "¡Aprobé el examen!",
+   "r": "",
+   "alt": [
+    "¡Pasé el examen!",
+    "¡He aprobado el examen!"
+   ]
+  },
+  {
+   "n": 534,
+   "t": "Empecé a correr hace un mes.",
+   "r": "",
+   "alt": [
+    "Hace un mes empecé a correr.",
+    "Hace un mes que empecé a correr.",
+    "Comencé a correr hace un mes."
+   ]
+  },
+  {
+   "n": 535,
+   "t": "El primer día corrí solo cinco minutos.",
+   "r": "",
+   "alt": [
+    "El primer día solo corrí cinco minutos.",
+    "El primer día corrí solo 5 minutos.",
+    "El primer día solo corrí 5 minutos."
+   ]
+  },
+  {
+   "n": 536,
+   "t": "Hoy me duele todo el cuerpo.",
+   "r": "",
+   "alt": [
+    "Me duele todo el cuerpo hoy.",
+    "Hoy me duele el cuerpo entero."
+   ]
+  },
+  {
+   "n": 537,
+   "t": "Quiero participar en una carrera en octubre.",
+   "r": "",
+   "alt": [
+    "En octubre quiero participar en una carrera.",
+    "Quiero correr una carrera en octubre."
+   ]
+  },
+  {
+   "n": 538,
+   "t": "Mi computadora está muy lenta.",
+   "r": "",
+   "alt": [
+    "Mi ordenador está muy lento.",
+    "Mi ordenador va muy lento.",
+    "Mi computador está muy lento."
+   ]
+  },
+  {
+   "n": 539,
+   "t": "¿Ya intentaste reiniciarla?",
+   "r": "",
+   "alt": [
+    "¿Ya intentaste reiniciarlo?",
+    "¿Has intentado reiniciarlo?",
+    "¿Has intentado reiniciarla?",
+    "¿Has probado a reiniciarlo?"
+   ]
+  },
+  {
+   "n": 540,
+   "t": "Olvidé mi contraseña otra vez.",
+   "r": "",
+   "alt": [
+    "Olvidé mi contraseña de nuevo.",
+    "Otra vez olvidé mi contraseña.",
+    "Se me olvidó la contraseña otra vez."
+   ]
+  },
+  {
+   "n": 541,
+   "t": "¡Ahora sí funciona!",
+   "r": "",
+   "alt": [
+    "¡Ahora funciona!",
+    "¡Ya funciona!",
+    "¡Ahora está funcionando!"
+   ]
+  },
+  {
+   "n": 542,
+   "t": "¿De dónde conoces a Julia?",
+   "r": "",
+   "alt": [
+    "¿De qué conoces a Julia?",
+    "¿De dónde conoce a Julia?"
+   ]
+  },
+  {
+   "n": 543,
+   "t": "Fuimos a la misma escuela.",
+   "r": "",
+   "alt": [
+    "Estudiamos en la misma escuela.",
+    "Fuimos al mismo colegio.",
+    "Estudiamos en el mismo colegio."
+   ]
+  },
+  {
+   "n": 544,
+   "t": "Me han hablado mucho de ti.",
+   "r": "",
+   "alt": [
+    "He oído hablar mucho de ti.",
+    "Ya he oído hablar mucho de ti.",
+    "Me han hablado mucho de usted."
+   ]
+  },
+  {
+   "n": 545,
+   "t": "Tenemos que vernos más a menudo.",
+   "r": "",
+   "alt": [
+    "Tenemos que vernos más seguido.",
+    "Tenemos que vernos más veces.",
+    "Deberíamos vernos más a menudo."
+   ]
+  },
+  {
+   "n": 546,
+   "t": "Vamos a hacerle una fiesta sorpresa a Alex.",
+   "r": "",
+   "alt": [
+    "Le vamos a hacer una fiesta sorpresa a Alex.",
+    "Vamos a hacer una fiesta sorpresa para Alex."
+   ]
+  },
+  {
+   "n": 547,
+   "t": "No le digas nada.",
+   "r": "",
+   "alt": [
+    "No le cuentes nada.",
+    "No le diga nada."
+   ]
+  },
+  {
+   "n": 548,
+   "t": "Yo compro el pastel y tú traes los globos.",
+   "r": "",
+   "alt": [
+    "Yo compro la tarta y tú traes los globos.",
+    "Yo compro la torta y tú traes los globos."
+   ]
+  },
+  {
+   "n": 549,
+   "t": "¡Silencio, ya viene!",
+   "r": "",
+   "alt": [
+    "¡Silencio, está llegando!",
+    "¡Silencio, ya está llegando!",
+    "¡Silencio, ya llega!"
+   ]
+  },
+  {
+   "n": 550,
+   "t": "El año que viene voy a cambiar de trabajo.",
+   "r": "",
+   "alt": [
+    "El próximo año voy a cambiar de trabajo.",
+    "El año que viene cambiaré de trabajo.",
+    "El año que viene voy a cambiar de empleo."
+   ]
+  },
+  {
+   "n": 551,
+   "t": "Estoy ahorrando para viajar.",
+   "r": "",
+   "alt": [
+    "Estoy ahorrando dinero para viajar.",
+    "Estoy juntando dinero para viajar."
+   ]
+  },
+  {
+   "n": 552,
+   "t": "Algún día quiero vivir cerca del mar.",
+   "r": "",
+   "alt": [
+    "Un día quiero vivir cerca del mar.",
+    "Quiero vivir cerca del mar algún día."
+   ]
+  },
+  {
+   "n": 553,
+   "t": "Dentro de cinco años quiero tener mi propia casa.",
+   "r": "",
+   "alt": [
+    "En cinco años quiero tener mi propia casa.",
+    "De aquí a cinco años quiero tener mi propia casa.",
+    "Dentro de 5 años quiero tener mi propia casa."
+   ]
+  },
+  {
+   "n": 554,
+   "t": "Ayer intenté hacer un pastel.",
+   "r": "",
+   "alt": [
+    "Ayer intenté hacer una tarta.",
+    "Ayer intenté hacer una torta.",
+    "Ayer traté de hacer un pastel."
+   ]
+  },
+  {
+   "n": 555,
+   "t": "Sonó el teléfono y me olvidé del horno.",
+   "r": "",
+   "alt": [
+    "Sonó el teléfono y olvidé el horno.",
+    "Sonó el teléfono y se me olvidó el horno.",
+    "El teléfono sonó y me olvidé del horno."
+   ]
+  },
+  {
+   "n": 556,
+   "t": "El pastel quedó todo negro.",
+   "r": "",
+   "alt": [
+    "El pastel quedó completamente negro.",
+    "La tarta quedó toda negra.",
+    "La torta quedó toda negra."
+   ]
+  },
+  {
+   "n": 557,
+   "t": "Comimos helado y nadie se quejó.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 558,
+   "t": "Pedí una ensalada, pero me trajeron una sopa.",
+   "r": "",
+   "alt": [
+    "Pedí una ensalada, pero llegó una sopa.",
+    "Pedí una ensalada, pero vino una sopa."
+   ]
+  },
+  {
+   "n": 559,
+   "t": "Iba a quejarme, pero olía muy bien.",
+   "r": "",
+   "alt": [
+    "Me iba a quejar, pero olía muy bien.",
+    "Iba a quejarme, pero olía delicioso.",
+    "Iba a reclamar, pero olía muy bien.",
+    "Iba a quejarme, pero el olor era muy bueno."
+   ]
+  },
+  {
+   "n": 560,
+   "t": "La probé y me encantó.",
+   "r": "",
+   "alt": [
+    "Probé y me encantó.",
+    "Probé la sopa y me encantó."
+   ]
+  },
+  {
+   "n": 561,
+   "t": "Ahora siempre pido esa sopa.",
+   "r": "",
+   "alt": [
+    "Ahora siempre pido aquella sopa.",
+    "Ahora yo siempre pido esa sopa."
+   ]
+  },
+  {
+   "n": 562,
+   "t": "Llovía mucho cuando salí del café.",
+   "r": "",
+   "alt": [
+    "Estaba lloviendo mucho cuando salí del café.",
+    "Cuando salí del café, llovía mucho.",
+    "Llovía mucho cuando salí de la cafetería."
+   ]
+  },
+  {
+   "n": 563,
+   "t": "Tomé un paraguas negro y me fui.",
+   "r": "",
+   "alt": [
+    "Agarré un paraguas negro y me fui."
+   ]
+  },
+  {
+   "n": 564,
+   "t": "En casa, vi que no era el mío.",
+   "r": "",
+   "alt": [
+    "En casa, vi que no era mío.",
+    "En casa, me di cuenta de que no era el mío.",
+    "En casa, me di cuenta de que no era mío."
+   ]
+  },
+  {
+   "n": 565,
+   "t": "Al día siguiente, lo devolví y pedí perdón.",
+   "r": "",
+   "alt": [
+    "Al día siguiente, lo devolví y pedí disculpas.",
+    "Al día siguiente, lo devolví y me disculpé."
+   ]
+  },
+  {
+   "n": 566,
+   "t": "Me llamó un hombre preguntando por Marta.",
+   "r": "",
+   "alt": [
+    "Un hombre me llamó preguntando por Marta.",
+    "Me llamó un hombre buscando a Marta.",
+    "Un hombre me llamó buscando a Marta.",
+    "Me llamó un señor preguntando por Marta."
+   ]
+  },
+  {
+   "n": 567,
+   "t": "Le dije que se había equivocado de número.",
+   "r": "",
+   "alt": [
+    "Le dije que era un número equivocado.",
+    "Le dije que era el número equivocado.",
+    "Le dije que tenía el número equivocado."
+   ]
+  },
+  {
+   "n": 568,
+   "t": "Pidió perdón y volvió a llamar.",
+   "r": "",
+   "alt": [
+    "Pidió disculpas y volvió a llamar.",
+    "Se disculpó y volvió a llamar.",
+    "Pidió perdón y llamó otra vez.",
+    "Pidió disculpas y llamó de nuevo."
+   ]
+  },
+  {
+   "n": 569,
+   "t": "La tercera vez, los dos nos reímos.",
+   "r": "",
+   "alt": [
+    "La tercera vez, nos reímos los dos.",
+    "A la tercera vez, los dos nos reímos.",
+    "A la tercera, nos reímos los dos."
+   ]
+  },
+  {
+   "n": 570,
+   "t": "Mi vecina toca el piano todas las noches.",
+   "r": "",
+   "alt": [
+    "Mi vecina toca el piano cada noche."
+   ]
+  },
+  {
+   "n": 571,
+   "t": "Al principio, el sonido me molestaba.",
+   "r": "",
+   "alt": [
+    "Al principio, me molestaba el sonido.",
+    "Al principio, el ruido me molestaba.",
+    "Al principio, me molestaba el ruido."
+   ]
+  },
+  {
+   "n": 572,
+   "t": "Ahora abro la ventana para escucharla.",
+   "r": "",
+   "alt": [
+    "Ahora abro la ventana para oírla.",
+    "Ahora abro la ventana para escuchar.",
+    "Ahora abro la ventana para escucharlo."
+   ]
+  },
+  {
+   "n": 573,
+   "t": "Cuando se va de viaje, la extraño.",
+   "r": "",
+   "alt": [
+    "Cuando viaja, la extraño.",
+    "Cuando ella viaja, la extraño.",
+    "Cuando viaja, lo extraño.",
+    "Cuando se va de viaje, la echo de menos.",
+    "Cuando viaja, la echo de menos."
+   ]
+  },
+  {
+   "n": 574,
+   "t": "Ayer nos quedamos sin internet.",
+   "r": "",
+   "alt": [
+    "Ayer estuvimos sin internet."
+   ]
+  },
+  {
+   "n": 575,
+   "t": "Los niños se quejaron durante una hora.",
+   "r": "",
+   "alt": [
+    "Los niños se quejaron por una hora.",
+    "Los niños se quejaron una hora."
+   ]
+  },
+  {
+   "n": 576,
+   "t": "Después jugamos a las cartas y nos reímos mucho.",
+   "r": "",
+   "alt": [
+    "Después jugamos cartas y nos reímos mucho.",
+    "Luego jugamos a las cartas y nos reímos mucho."
+   ]
+  },
+  {
+   "n": 577,
+   "t": "Hoy me pidieron jugar otra vez.",
+   "r": "",
+   "alt": [
+    "Hoy pidieron jugar otra vez.",
+    "Hoy pidieron jugar de nuevo.",
+    "Hoy me pidieron jugar de nuevo.",
+    "Hoy me han pedido jugar otra vez."
+   ]
+  },
+  {
+   "n": 578,
+   "t": "Un perro me siguió hasta mi casa.",
+   "r": "",
+   "alt": [
+    "Un perro me siguió hasta casa.",
+    "Un perro me siguió hasta la casa.",
+    "Me siguió un perro hasta mi casa."
+   ]
+  },
+  {
+   "n": 579,
+   "t": "En el collar había un número de teléfono.",
+   "r": "",
+   "alt": [
+    "En su collar había un número de teléfono.",
+    "El collar tenía un número de teléfono."
+   ]
+  },
+  {
+   "n": 580,
+   "t": "Llamé y el dueño llegó en diez minutos.",
+   "r": "",
+   "alt": [
+    "Llamé y el dueño llegó en 10 minutos.",
+    "Llamé y el dueño llegó a los diez minutos."
+   ]
+  },
+  {
+   "n": 581,
+   "t": "El perro saltó de alegría.",
+   "r": "",
+   "alt": [
+    "El perro saltaba de alegría.",
+    "El perro brincó de alegría."
+   ]
+  },
+  {
+   "n": 582,
+   "t": "Olvidé mi celular en el taxi.",
+   "r": "",
+   "alt": [
+    "Dejé mi celular en el taxi.",
+    "Olvidé mi móvil en el taxi.",
+    "Me dejé el móvil en el taxi.",
+    "Dejé el celular en el taxi."
+   ]
+  },
+  {
+   "n": 583,
+   "t": "Llamé a mi número y contestó el taxista.",
+   "r": "",
+   "alt": [
+    "Llamé a mi número y el taxista contestó.",
+    "Llamé a mi número y contestó el conductor.",
+    "Llamé a mi número y respondió el taxista.",
+    "Llamé a mi número y el conductor contestó."
+   ]
+  },
+  {
+   "n": 584,
+   "t": "Volvió solo para devolvérmelo.",
+   "r": "",
+   "alt": [
+    "Él volvió solo para devolvérmelo.",
+    "Regresó solo para devolvérmelo.",
+    "Volvió solo para devolverme el celular.",
+    "Volvió solo para devolverme el teléfono.",
+    "Volvió solo para devolverme el móvil."
+   ]
+  },
+  {
+   "n": 585,
+   "t": "Quise pagarle, pero no aceptó.",
+   "r": "",
+   "alt": [
+    "Quise pagarle, pero él no aceptó.",
+    "Le quise pagar, pero no aceptó.",
+    "Quise pagarle, pero no quiso."
+   ]
+  },
+  {
+   "n": 586,
+   "t": "Mi amiga me llevó a una clase de baile.",
+   "r": "",
+   "alt": [
+    "Una amiga me llevó a una clase de baile.",
+    "Mi amiga me llevó a una clase de danza."
+   ]
+  },
+  {
+   "n": 587,
+   "t": "Le pisé el pie al profesor tres veces.",
+   "r": "",
+   "alt": [
+    "Le pisé el pie al profesor 3 veces.",
+    "Pisé el pie del profesor tres veces.",
+    "Le pisé los pies al profesor tres veces."
+   ]
+  },
+  {
+   "n": 588,
+   "t": "Se rio y dijo que era normal.",
+   "r": "",
+   "alt": [
+    "Él se rio y dijo que era normal.",
+    "Se rio y me dijo que era normal."
+   ]
+  },
+  {
+   "n": 589,
+   "t": "La semana que viene voy a volver.",
+   "r": "",
+   "alt": [
+    "La próxima semana voy a volver.",
+    "La semana que viene vuelvo.",
+    "La semana que viene volveré.",
+    "Voy a volver la semana que viene."
+   ]
+  },
+  {
+   "n": 590,
+   "t": "El primer día de trabajo llegué demasiado temprano.",
+   "r": "",
+   "alt": [
+    "En mi primer día de trabajo llegué demasiado temprano.",
+    "El primer día de trabajo llegué demasiado pronto.",
+    "Mi primer día de trabajo llegué demasiado temprano."
+   ]
+  },
+  {
+   "n": 591,
+   "t": "La puerta todavía estaba cerrada.",
+   "r": "",
+   "alt": [
+    "La puerta aún estaba cerrada.",
+    "Todavía estaba cerrada la puerta."
+   ]
+  },
+  {
+   "n": 592,
+   "t": "El guardia me ofreció un té.",
+   "r": "",
+   "alt": [
+    "El guardia de seguridad me ofreció un té.",
+    "El vigilante me ofreció un té."
+   ]
+  },
+  {
+   "n": 593,
+   "t": "Hoy él es mi mejor amigo allí.",
+   "r": "",
+   "alt": [
+    "Hoy es mi mejor amigo allí.",
+    "Ahora él es mi mejor amigo allí.",
+    "Hoy él es mi mejor amigo ahí.",
+    "Hoy él es mi mejor amigo en el trabajo."
+   ]
+  },
+  {
+   "n": 594,
+   "t": "El reloj de la cocina está diez minutos adelantado.",
+   "r": "",
+   "alt": [
+    "El reloj de la cocina está adelantado diez minutos.",
+    "El reloj de la cocina va diez minutos adelantado.",
+    "El reloj de la cocina está 10 minutos adelantado."
+   ]
+  },
+  {
+   "n": 595,
+   "t": "Mi padre lo hizo a propósito.",
+   "r": "",
+   "alt": [
+    "Mi papá lo hizo a propósito.",
+    "Mi padre lo hizo adrede.",
+    "Mi padre hizo eso a propósito."
+   ]
+  },
+  {
+   "n": 596,
+   "t": "Dice que así nadie llega tarde.",
+   "r": "",
+   "alt": [
+    "Él dice que así nadie llega tarde.",
+    "Dice que así nadie se retrasa.",
+    "Dice que así nadie se atrasa."
+   ]
+  },
+  {
+   "n": 597,
+   "t": "Todo el mundo lo sabe, pero sigue funcionando.",
+   "r": "",
+   "alt": [
+    "Todos lo saben, pero sigue funcionando.",
+    "Todo el mundo lo sabe, pero todavía funciona.",
+    "Todos lo sabemos, pero sigue funcionando."
+   ]
+  },
+  {
+   "n": 598,
+   "t": "En la librería del barrio vive un gato.",
+   "r": "",
+   "alt": [
+    "Un gato vive en la librería del barrio.",
+    "Hay un gato que vive en la librería del barrio."
+   ]
+  },
+  {
+   "n": 599,
+   "t": "Duerme encima de los libros más caros.",
+   "r": "",
+   "alt": [
+    "Él duerme encima de los libros más caros.",
+    "Duerme sobre los libros más caros."
+   ]
+  },
+  {
+   "n": 600,
+   "t": "Mucha gente entra solo para ver al gato.",
+   "r": "",
+   "alt": [
+    "Mucha gente entra solo para ver el gato.",
+    "Mucha gente entra solo para verlo."
+   ]
+  },
+  {
+   "n": 601,
+   "t": "Casi todos salen con un libro.",
+   "r": "",
+   "alt": [
+    "Casi todos se van con un libro.",
+    "Casi todo el mundo sale con un libro."
+   ]
+  },
+  {
+   "n": 602,
+   "t": "El sábado vamos a acampar cerca del lago.",
+   "r": "",
+   "alt": [
+    "El sábado acamparemos cerca del lago.",
+    "El sábado vamos a acampar junto al lago."
+   ]
+  },
+  {
+   "n": 603,
+   "t": "Si hace sol, vamos a nadar mucho.",
+   "r": "",
+   "alt": [
+    "Si hace sol, nadaremos mucho.",
+    "Si hay sol, vamos a nadar mucho."
+   ]
+  },
+  {
+   "n": 604,
+   "t": "Si llueve, vamos a dormir en casa de un amigo.",
+   "r": "",
+   "alt": [
+    "Si llueve, dormiremos en casa de un amigo.",
+    "Si llueve, vamos a dormir en la casa de un amigo.",
+    "Si llueve, dormimos en casa de un amigo."
+   ]
+  },
+  {
+   "n": 605,
+   "t": "De todas formas, va a ser divertido.",
+   "r": "",
+   "alt": [
+    "De todos modos, va a ser divertido.",
+    "De todas maneras, va a ser divertido.",
+    "De cualquier manera, va a ser divertido.",
+    "De todas formas, será divertido."
+   ]
+  },
+  {
+   "n": 606,
+   "t": "El médico me dijo que tenía que caminar más.",
+   "r": "",
+   "alt": [
+    "El médico dijo que tenía que caminar más.",
+    "El médico me dijo que necesitaba caminar más.",
+    "El médico me dijo que tenía que andar más."
+   ]
+  },
+  {
+   "n": 607,
+   "t": "Así que dejé de usar el ascensor.",
+   "r": "",
+   "alt": [
+    "Entonces dejé de usar el ascensor.",
+    "Así que dejé de usar el elevador.",
+    "Entonces dejé de usar el elevador."
+   ]
+  },
+  {
+   "n": 608,
+   "t": "La primera semana fue horrible.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 609,
+   "t": "Hoy subo cinco pisos sin parar.",
+   "r": "",
+   "alt": [
+    "Hoy subo 5 pisos sin parar.",
+    "Hoy subo cinco pisos sin detenerme."
+   ]
+  },
+  {
+   "n": 610,
+   "t": "Publiqué una foto de mi calle en internet.",
+   "r": "",
+   "alt": [
+    "Subí una foto de mi calle a internet.",
+    "Puse una foto de mi calle en internet."
+   ]
+  },
+  {
+   "n": 611,
+   "t": "Una mujer de otro país dejó un comentario.",
+   "r": "",
+   "alt": [
+    "Una mujer de otro país comentó.",
+    "Una mujer de otro país la comentó.",
+    "Una mujer de otro país hizo un comentario."
+   ]
+  },
+  {
+   "n": 612,
+   "t": "Me contó que vivió aquí cuando era niña.",
+   "r": "",
+   "alt": [
+    "Contó que vivió aquí cuando era niña.",
+    "Me contó que había vivido aquí cuando era niña.",
+    "Me contó que vivió aquí de niña."
+   ]
+  },
+  {
+   "n": 613,
+   "t": "Ahora nos escribimos todas las semanas.",
+   "r": "",
+   "alt": [
+    "Ahora nos mandamos mensajes todas las semanas.",
+    "Ahora nos escribimos cada semana.",
+    "Ahora intercambiamos mensajes todas las semanas."
+   ]
+  },
+  {
+   "n": 614,
+   "t": "Ordenando el armario, encontré una carta antigua.",
+   "r": "",
+   "alt": [
+    "Ordenando el armario, encontré una carta vieja.",
+    "Mientras ordenaba el armario, encontré una carta antigua.",
+    "Ordenando el clóset, encontré una carta antigua."
+   ]
+  },
+  {
+   "n": 615,
+   "t": "Era de mi abuelo para mi abuela.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 616,
+   "t": "Decía que volvería antes del invierno.",
+   "r": "",
+   "alt": [
+    "Él decía que volvería antes del invierno.",
+    "Decía que regresaría antes del invierno.",
+    "Decía que iba a volver antes del invierno."
+   ]
+  },
+  {
+   "n": 617,
+   "t": "Mi abuela la leyó y sonrió en silencio.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 618,
+   "t": "Mi madre aprendió a nadar a los sesenta años.",
+   "r": "",
+   "alt": [
+    "Mi mamá aprendió a nadar a los sesenta años.",
+    "Mi madre aprendió a nadar a los 60 años.",
+    "Mi mamá aprendió a nadar a los 60 años.",
+    "Mi madre aprendió a nadar a los sesenta."
+   ]
+  },
+  {
+   "n": 619,
+   "t": "Mucha gente dijo que era demasiado tarde.",
+   "r": "",
+   "alt": [
+    "Mucha gente le dijo que era demasiado tarde.",
+    "Muchos dijeron que era demasiado tarde.",
+    "Mucha gente decía que era demasiado tarde."
+   ]
+  },
+  {
+   "n": 620,
+   "t": "Entrenó tres veces por semana.",
+   "r": "",
+   "alt": [
+    "Ella entrenó tres veces por semana.",
+    "Entrenó tres veces a la semana.",
+    "Entrenaba tres veces por semana.",
+    "Entrenó 3 veces por semana."
+   ]
+  },
+  {
+   "n": 621,
+   "t": "En verano nadó conmigo en el mar.",
+   "r": "",
+   "alt": [
+    "En el verano nadó conmigo en el mar.",
+    "En verano nadó en el mar conmigo.",
+    "En el verano, ella nadó en el mar conmigo.",
+    "Ese verano nadó en el mar conmigo."
+   ]
+  },
+  {
+   "n": 622,
+   "t": "Me vestí con prisa para una entrevista.",
+   "r": "",
+   "alt": [
+    "Me vestí deprisa para una entrevista.",
+    "Me vestí a toda prisa para una entrevista.",
+    "Me vestí rápido para una entrevista."
+   ]
+  },
+  {
+   "n": 623,
+   "t": "Al final, vi que llevaba la camisa al revés.",
+   "r": "",
+   "alt": [
+    "Al final, vi que tenía la camisa al revés.",
+    "Al final, me di cuenta de que llevaba la camisa al revés.",
+    "Al final, vi que mi camisa estaba al revés.",
+    "Al final, vi que llevaba la camisa del revés."
+   ]
+  },
+  {
+   "n": 624,
+   "t": "La entrevistadora sonrió y no dijo nada.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 625,
+   "t": "Aun así, ¡conseguí el trabajo!",
+   "r": "",
+   "alt": [
+    "Aun así, ¡conseguí el empleo!",
+    "Aun así, ¡me dieron el trabajo!"
+   ]
+  },
+  {
+   "n": 626,
+   "t": "Le envié al cliente un informe con un número equivocado.",
+   "r": "",
+   "alt": [
+    "Envié al cliente un informe con un número equivocado.",
+    "Le mandé al cliente un informe con un número equivocado.",
+    "Le envié un informe al cliente con un número equivocado.",
+    "Le envié al cliente un informe con un número incorrecto."
+   ]
+  },
+  {
+   "n": 627,
+   "t": "Pensé en no decir nada, pero decidí llamar de inmediato.",
+   "r": "",
+   "alt": [
+    "Pensé en quedarme callado, pero decidí llamar de inmediato.",
+    "Pensé en quedarme callada, pero decidí llamar de inmediato.",
+    "Pensé en no decir nada, pero decidí llamar enseguida.",
+    "Pensé en guardar silencio, pero decidí llamar enseguida."
+   ]
+  },
+  {
+   "n": 628,
+   "t": "El cliente me lo agradeció y dijo que todos nos equivocamos.",
+   "r": "",
+   "alt": [
+    "El cliente me dio las gracias y dijo que todos nos equivocamos.",
+    "El cliente me lo agradeció y dijo que todo el mundo se equivoca.",
+    "El cliente me lo agradeció y dijo que todos cometemos errores."
+   ]
+  },
+  {
+   "n": 629,
+   "t": "Desde ese día, siempre le pido a alguien que revise lo que escribo.",
+   "r": "",
+   "alt": [
+    "Desde aquel día, siempre le pido a alguien que revise lo que escribo.",
+    "Desde ese día, siempre pido que alguien revise lo que escribo."
+   ]
+  },
+  {
+   "n": 630,
+   "t": "Antes de criticar, empiezo por lo que funcionó bien.",
+   "r": "",
+   "alt": [
+    "Antes de criticar, empiezo por lo que salió bien.",
+    "Antes de criticar, comienzo por lo que funcionó bien.",
+    "Antes de criticar, empiezo con lo que funcionó bien."
+   ]
+  },
+  {
+   "n": 631,
+   "t": "Después hablo de un solo problema, con un ejemplo claro.",
+   "r": "",
+   "alt": [
+    "Luego hablo de un solo problema, con un ejemplo claro.",
+    "Después hablo de un único problema, con un ejemplo claro."
+   ]
+  },
+  {
+   "n": 632,
+   "t": "En vez de decir que está mal, propongo un camino.",
+   "r": "",
+   "alt": [
+    "En lugar de decir que está mal, propongo un camino.",
+    "En vez de decir que está mal, sugiero un camino.",
+    "En lugar de decir que está mal, sugiero un camino.",
+    "En vez de decir que está mal, propongo una solución."
+   ]
+  },
+  {
+   "n": 633,
+   "t": "Así, la persona se va con ganas de mejorar.",
+   "r": "",
+   "alt": [
+    "Así, la persona sale con ganas de mejorar.",
+    "De ese modo, la persona se va con ganas de mejorar."
+   ]
+  },
+  {
+   "n": 634,
+   "t": "Hace dos años que tengo el mismo sueldo.",
+   "r": "",
+   "alt": [
+    "Hace dos años que mi sueldo es el mismo.",
+    "Hace dos años que mi salario es el mismo.",
+    "Llevo dos años con el mismo sueldo.",
+    "Hace 2 años que tengo el mismo sueldo."
+   ]
+  },
+  {
+   "n": 635,
+   "t": "En ese tiempo, pasé a encargarme de tres proyectos en vez de uno.",
+   "r": "",
+   "alt": [
+    "En ese tiempo, pasé a encargarme de tres proyectos en lugar de uno.",
+    "En ese tiempo, empecé a encargarme de tres proyectos en vez de uno.",
+    "En ese tiempo, pasé a llevar tres proyectos en vez de uno."
+   ]
+  },
+  {
+   "n": 636,
+   "t": "Mi jefa prometió que iba a hablar con la dirección.",
+   "r": "",
+   "alt": [
+    "Mi jefa me prometió que iba a hablar con la dirección.",
+    "Mi jefa prometió que hablaría con la dirección.",
+    "Mi jefa prometió que iba a hablar con la gerencia."
+   ]
+  },
+  {
+   "n": 637,
+   "t": "Si la respuesta es no, voy a preguntar qué me falta todavía.",
+   "r": "",
+   "alt": [
+    "Si la respuesta es no, preguntaré qué me falta todavía.",
+    "Si la respuesta es no, voy a preguntar qué falta todavía.",
+    "Si la respuesta es no, voy a preguntar qué me falta aún."
+   ]
+  },
+  {
+   "n": 638,
+   "t": "Mi compañero lo planea todo, y a mí me gusta improvisar.",
+   "r": "",
+   "alt": [
+    "Mi compañera lo planea todo, y a mí me gusta improvisar.",
+    "Mi compañero planea todo, y a mí me gusta improvisar.",
+    "Mi colega lo planea todo, y a mí me gusta improvisar.",
+    "Mi compañero lo planifica todo, y a mí me gusta improvisar."
+   ]
+  },
+  {
+   "n": 639,
+   "t": "En el primer proyecto, discutimos casi todos los días.",
+   "r": "",
+   "alt": [
+    "En el primer proyecto, discutíamos casi todos los días.",
+    "En el primer proyecto, discutimos casi a diario."
+   ]
+  },
+  {
+   "n": 640,
+   "t": "Con el tiempo, vimos que cada uno corregía los fallos del otro.",
+   "r": "",
+   "alt": [
+    "Con el tiempo, nos dimos cuenta de que uno corregía los fallos del otro.",
+    "Con el tiempo, vimos que uno corregía los errores del otro.",
+    "Con el tiempo, notamos que uno corregía las fallas del otro.",
+    "Con el tiempo, nos dimos cuenta de que uno corregía los errores del otro."
+   ]
+  },
+  {
+   "n": 641,
+   "t": "Si pensáramos igual, habríamos cometido los mismos errores.",
+   "r": "",
+   "alt": [
+    "Si pensásemos igual, habríamos cometido los mismos errores.",
+    "Si pensáramos igual, hubiéramos cometido los mismos errores."
+   ]
+  },
+  {
+   "n": 642,
+   "t": "En el tren, un señor me preguntó qué libro estaba leyendo.",
+   "r": "",
+   "alt": [
+    "En el tren, un señor me preguntó qué libro leía.",
+    "Un señor me preguntó en el tren qué libro estaba leyendo."
+   ]
+  },
+  {
+   "n": 643,
+   "t": "Era su libro favorito, pero se le había olvidado el final.",
+   "r": "",
+   "alt": [
+    "Era su libro favorito, pero había olvidado el final.",
+    "Era su libro preferido, pero se le había olvidado el final."
+   ]
+  },
+  {
+   "n": 644,
+   "t": "Le leí las últimas páginas en voz alta hasta su estación.",
+   "r": "",
+   "alt": [
+    "Leí las últimas páginas en voz alta hasta su estación.",
+    "Le leí en voz alta las últimas páginas hasta su estación."
+   ]
+  },
+  {
+   "n": 645,
+   "t": "Nunca supe su nombre, pero nunca olvidé aquel viaje.",
+   "r": "",
+   "alt": [
+    "Nunca supe su nombre, pero nunca olvidé ese viaje.",
+    "Nunca supe cómo se llamaba, pero nunca olvidé aquel viaje.",
+    "Nunca supe su nombre, pero nunca he olvidado aquel viaje."
+   ]
+  },
+  {
+   "n": 646,
+   "t": "Mi abuela nunca escribió la receta de su salsa.",
+   "r": "",
+   "alt": [
+    "Mi abuela nunca anotó la receta de su salsa."
+   ]
+  },
+  {
+   "n": 647,
+   "t": "Cuando le preguntaba, decía que bastaba con prestar atención.",
+   "r": "",
+   "alt": [
+    "Cuando yo le preguntaba, ella decía que bastaba con prestar atención.",
+    "Cuando le preguntaba, me decía que bastaba con prestar atención.",
+    "Cuando le preguntaba, decía que solo había que prestar atención."
+   ]
+  },
+  {
+   "n": 648,
+   "t": "Pasé años intentándolo, pero siempre faltaba algo.",
+   "r": "",
+   "alt": [
+    "Lo intenté durante años, pero siempre faltaba algo.",
+    "Pasé años intentándolo, pero siempre le faltaba algo."
+   ]
+  },
+  {
+   "n": 649,
+   "t": "Un día entendí que el secreto era cocinar sin prisa.",
+   "r": "",
+   "alt": [
+    "Un día me di cuenta de que el secreto era cocinar sin prisa.",
+    "Un día comprendí que el secreto era cocinar sin prisa.",
+    "Un día entendí que el secreto era cocinar sin prisas."
+   ]
+  },
+  {
+   "n": 650,
+   "t": "Pasé todo el fin de semana con el celular en un cajón.",
+   "r": "",
+   "alt": [
+    "Pasé todo el fin de semana con el celular en el cajón.",
+    "Pasé el fin de semana entero con el celular en un cajón.",
+    "Pasé todo el fin de semana con el móvil en un cajón.",
+    "Pasé todo el fin de semana con el móvil en el cajón."
+   ]
+  },
+  {
+   "n": 651,
+   "t": "Las primeras horas, pensaba en él cada cinco minutos.",
+   "r": "",
+   "alt": [
+    "En las primeras horas, pensaba en él cada cinco minutos.",
+    "Durante las primeras horas, pensaba en él cada cinco minutos.",
+    "Las primeras horas, pensaba en él cada 5 minutos."
+   ]
+  },
+  {
+   "n": 652,
+   "t": "El domingo ya había leído un libro entero.",
+   "r": "",
+   "alt": [
+    "El domingo ya me había leído un libro entero.",
+    "El domingo ya había leído un libro completo."
+   ]
+  },
+  {
+   "n": 653,
+   "t": "No me convertí en otra persona, pero ahora lo hago todos los meses.",
+   "r": "",
+   "alt": [
+    "No me convertí en otra persona, pero ahora lo hago cada mes.",
+    "No me volví otra persona, pero ahora lo hago todos los meses.",
+    "No me convertí en otra persona, pero ahora hago esto todos los meses."
+   ]
+  },
+  {
+   "n": 654,
+   "t": "Todas las noches, mi vecino salía con una maleta enorme.",
+   "r": "",
+   "alt": [
+    "Cada noche, mi vecino salía con una maleta enorme.",
+    "Mi vecino salía todas las noches con una maleta enorme.",
+    "Todas las noches, mi vecino salía con una valija enorme."
+   ]
+  },
+  {
+   "n": 655,
+   "t": "Mi imaginación inventó las historias más absurdas.",
+   "r": "",
+   "alt": [
+    "Mi imaginación creó las historias más absurdas."
+   ]
+  },
+  {
+   "n": 656,
+   "t": "Un día me armé de valor y le pregunté qué llevaba ahí.",
+   "r": "",
+   "alt": [
+    "Un día me armé de valor y le pregunté qué llevaba allí.",
+    "Un día tomé valor y le pregunté qué llevaba ahí.",
+    "Un día me atreví y le pregunté qué llevaba ahí."
+   ]
+  },
+  {
+   "n": 657,
+   "t": "Abrió la maleta, sonrió y me mostró un acordeón.",
+   "r": "",
+   "alt": [
+    "Él abrió la maleta, sonrió y me mostró un acordeón.",
+    "Abrió la maleta, sonrió y me enseñó un acordeón.",
+    "Abrió la valija, sonrió y me mostró un acordeón."
+   ]
+  },
+  {
+   "n": 658,
+   "t": "Antes de comprar cualquier cosa, espero una semana.",
+   "r": "",
+   "alt": [
+    "Antes de comprar algo, espero una semana.",
+    "Antes de comprar cualquier cosa, yo espero una semana."
+   ]
+  },
+  {
+   "n": 659,
+   "t": "La mayoría de las veces, las ganas se me pasan solas.",
+   "r": "",
+   "alt": [
+    "La mayoría de las veces, las ganas se pasan solas.",
+    "La mayoría de las veces, las ganas desaparecen solas.",
+    "La mayoría de las veces, el deseo desaparece solo.",
+    "La mayoría de las veces, se me pasan las ganas."
+   ]
+  },
+  {
+   "n": 660,
+   "t": "No es que esté en contra de gastar dinero.",
+   "r": "",
+   "alt": [
+    "No es que yo esté en contra de gastar dinero.",
+    "No es que esté en contra de gastar."
+   ]
+  },
+  {
+   "n": 661,
+   "t": "Solo quiero que cada cosa de mi casa tenga un motivo.",
+   "r": "",
+   "alt": [
+    "Solo quiero que cada cosa de la casa tenga un motivo.",
+    "Solo quiero que cada cosa en casa tenga un motivo.",
+    "Solo quiero que cada cosa de mi casa tenga una razón."
+   ]
+  },
+  {
+   "n": 662,
+   "t": "Una noche de mucho calor, se fue la luz en todo el edificio.",
+   "r": "",
+   "alt": [
+    "En una noche de mucho calor, se fue la luz en todo el edificio.",
+    "Una noche de mucho calor, se fue la luz en el edificio entero."
+   ]
+  },
+  {
+   "n": 663,
+   "t": "Los vecinos, que apenas se hablaban, bajaron al patio.",
+   "r": "",
+   "alt": [
+    "Los vecinos, que casi no se hablaban, bajaron al patio."
+   ]
+  },
+  {
+   "n": 664,
+   "t": "Alguien trajo helado, porque se iba a derretir de todas formas.",
+   "r": "",
+   "alt": [
+    "Alguien trajo helado, porque se iba a derretir de todos modos.",
+    "Alguien trajo helado, porque iba a derretirse de todas formas.",
+    "Alguien trajo helado, porque de todas formas se iba a derretir."
+   ]
+  },
+  {
+   "n": 665,
+   "t": "Cuando volvió la luz, nadie quería subir a su casa.",
+   "r": "",
+   "alt": [
+    "Cuando volvió la luz, nadie quería subir a casa.",
+    "Cuando la luz volvió, nadie quería subir a su casa.",
+    "Cuando regresó la luz, nadie quería subir a su casa."
+   ]
+  },
+  {
+   "n": 666,
+   "t": "Mi mejor amiga y yo no estamos de acuerdo en casi nada.",
+   "r": "",
+   "alt": [
+    "Mi mejor amiga y yo discrepamos en casi todo.",
+    "Mi mejor amiga y yo estamos en desacuerdo en casi todo."
+   ]
+  },
+  {
+   "n": 667,
+   "t": "Antes, cualquier conversación terminaba en una pelea sin ganador.",
+   "r": "",
+   "alt": [
+    "Antes, cualquier conversación se convertía en una pelea sin ganador.",
+    "Antes, cualquier conversación se volvía una pelea sin ganador.",
+    "Antes, cualquier conversación acababa en una pelea sin ganador."
+   ]
+  },
+  {
+   "n": 668,
+   "t": "Hoy repetimos la idea de la otra persona antes de responder.",
+   "r": "",
+   "alt": [
+    "Hoy cada persona repite la idea de la otra antes de responder.",
+    "Hoy cada una repite la idea de la otra antes de responder.",
+    "Hoy cada uno repite la idea del otro antes de responder."
+   ]
+  },
+  {
+   "n": 669,
+   "t": "Seguimos sin estar de acuerdo, pero al menos nos entendemos.",
+   "r": "",
+   "alt": [
+    "Seguimos sin estar de acuerdo, pero por lo menos nos entendemos.",
+    "Seguimos en desacuerdo, pero al menos nos entendemos.",
+    "Seguimos discrepando, pero al menos nos entendemos."
+   ]
+  },
+  {
+   "n": 670,
+   "t": "Uso inteligencia artificial para escribir el primer borrador.",
+   "r": "",
+   "alt": [
+    "Yo uso inteligencia artificial para escribir el primer borrador.",
+    "Uso la inteligencia artificial para escribir el primer borrador."
+   ]
+  },
+  {
+   "n": 671,
+   "t": "Es rápida, pero a veces inventa cosas con mucha seguridad.",
+   "r": "",
+   "alt": [
+    "Es rápida, pero a veces se inventa cosas con mucha seguridad.",
+    "Es rápida, pero a veces inventa cosas con mucha confianza."
+   ]
+  },
+  {
+   "n": 672,
+   "t": "Por eso, reviso cada dato antes de enviar un texto.",
+   "r": "",
+   "alt": [
+    "Por eso, verifico cada dato antes de enviar un texto.",
+    "Por eso, compruebo cada dato antes de enviar un texto.",
+    "Por eso, verifico cada información antes de enviar un texto."
+   ]
+  },
+  {
+   "n": 673,
+   "t": "La máquina ayuda, pero la responsabilidad sigue siendo mía.",
+   "r": "",
+   "alt": [
+    "La máquina ayuda, pero la responsabilidad continúa siendo mía."
+   ]
+  },
+  {
+   "n": 674,
+   "t": "Cuando abrimos la panadería, todos dijeron que era una locura.",
+   "r": "",
+   "alt": [
+    "Cuando abrimos la panadería, todo el mundo dijo que era una locura.",
+    "Cuando abrimos la panadería, todos decían que era una locura."
+   ]
+  },
+  {
+   "n": 675,
+   "t": "El primer mes, sobraba más pan del que vendíamos.",
+   "r": "",
+   "alt": [
+    "En el primer mes, sobraba más pan del que vendíamos.",
+    "El primer mes, nos sobraba más pan del que vendíamos."
+   ]
+  },
+  {
+   "n": 676,
+   "t": "Entonces empezamos a regalarles a los vecinos el pan que sobraba.",
+   "r": "",
+   "alt": [
+    "Entonces empezamos a darles a los vecinos el pan que sobraba.",
+    "Entonces empezamos a regalar el pan que sobraba a los vecinos.",
+    "Así que empezamos a regalarles a los vecinos el pan que sobraba."
+   ]
+  },
+  {
+   "n": 677,
+   "t": "Les gustó, volvieron para comprar y hoy hay fila en la puerta.",
+   "r": "",
+   "alt": [
+    "Les gustó, volvieron para comprar y hoy hay cola en la puerta.",
+    "Les gustó, regresaron para comprar y hoy hay fila en la puerta."
+   ]
+  },
+  {
+   "n": 678,
+   "t": "Fui al médico porque me dolía mucho la espalda.",
+   "r": "",
+   "alt": [
+    "Fui al médico porque tenía mucho dolor de espalda.",
+    "Fui a la médica porque me dolía mucho la espalda."
+   ]
+  },
+  {
+   "n": 679,
+   "t": "Quiso saber cuántas veces me había reído esa semana.",
+   "r": "",
+   "alt": [
+    "Él quiso saber cuántas veces me había reído esa semana.",
+    "Quiso saber cuántas veces me había reído aquella semana."
+   ]
+  },
+  {
+   "n": 680,
+   "t": "La pregunta me pareció extraña, pero no supe responder.",
+   "r": "",
+   "alt": [
+    "La pregunta me pareció rara, pero no supe responder.",
+    "La pregunta me pareció extraña, pero no pude responder.",
+    "Me pareció una pregunta extraña, pero no supe responder."
+   ]
+  },
+  {
+   "n": 681,
+   "t": "Salí de allí con un medicamento y la orden de ver a mis amigos.",
+   "r": "",
+   "alt": [
+    "Salí de ahí con un medicamento y la orden de ver a mis amigos.",
+    "Salí de allí con una medicina y la orden de ver a mis amigos."
+   ]
+  },
+  {
+   "n": 682,
+   "t": "Imagina que en el centro de la ciudad no hubiera coches.",
+   "r": "",
+   "alt": [
+    "Imagina que no hubiera coches en el centro de la ciudad.",
+    "Imagina si no hubiera coches en el centro de la ciudad.",
+    "Imagina que en el centro de la ciudad no hubiera carros.",
+    "Imagina que en el centro de la ciudad no hubiera autos."
+   ]
+  },
+  {
+   "n": 683,
+   "t": "Habría menos ruido y los niños podrían jugar en la calle.",
+   "r": "",
+   "alt": [
+    "Habría menos ruido, y los niños podrían jugar en la calle."
+   ]
+  },
+  {
+   "n": 684,
+   "t": "Es verdad que algunas tiendas tendrían miedo de perder clientes.",
+   "r": "",
+   "alt": [
+    "Es cierto que algunas tiendas tendrían miedo de perder clientes.",
+    "Es verdad que algunas tiendas temerían perder clientes."
+   ]
+  },
+  {
+   "n": 685,
+   "t": "Aun así, creo que valdría la pena probarlo durante un mes.",
+   "r": "",
+   "alt": [
+    "Aun así, creo que valdría la pena probarlo por un mes.",
+    "Aun así, creo que valdría la pena probar durante un mes.",
+    "Aun así, creo que merecería la pena probarlo durante un mes."
+   ]
+  },
+  {
+   "n": 686,
+   "t": "El río de mi ciudad estaba tan sucio que nadie se acercaba.",
+   "r": "",
+   "alt": [
+    "El río de mi ciudad era tan sucio que nadie se acercaba.",
+    "El río de mi ciudad estaba tan contaminado que nadie se acercaba."
+   ]
+  },
+  {
+   "n": 687,
+   "t": "Un grupo de vecinos empezó a limpiar las orillas los sábados.",
+   "r": "",
+   "alt": [
+    "Un grupo de vecinos comenzó a limpiar las orillas los sábados.",
+    "Los sábados, un grupo de vecinos empezó a limpiar las orillas."
+   ]
+  },
+  {
+   "n": 688,
+   "t": "Diez años después, volvieron los peces, y también los visitantes.",
+   "r": "",
+   "alt": [
+    "Diez años después, los peces volvieron, y los visitantes también.",
+    "10 años después, volvieron los peces, y también los visitantes."
+   ]
+  },
+  {
+   "n": 689,
+   "t": "Quien crea que una persona no cambia nada debería conocer ese río.",
+   "r": "",
+   "alt": [
+    "Quien cree que una persona no cambia nada debería conocer ese río.",
+    "Quien piense que una persona no cambia nada debería conocer ese río.",
+    "El que crea que una persona no cambia nada debería conocer ese río."
+   ]
+  },
+  {
+   "n": 690,
+   "t": "Esperé tres meses el concierto de mi banda favorita.",
+   "r": "",
+   "alt": [
+    "Esperé tres meses para el concierto de mi banda favorita.",
+    "Esperé tres meses el concierto de mi grupo favorito.",
+    "Esperé 3 meses el concierto de mi banda favorita.",
+    "Esperé tres meses el show de mi banda favorita."
+   ]
+  },
+  {
+   "n": 691,
+   "t": "Ese día llovió tanto que el sonido dejó de funcionar.",
+   "r": "",
+   "alt": [
+    "El día del concierto llovió tanto que el sonido dejó de funcionar.",
+    "Aquel día llovió tanto que el sonido dejó de funcionar."
+   ]
+  },
+  {
+   "n": 692,
+   "t": "Entonces el cantante bajó del escenario y cantó en medio del público.",
+   "r": "",
+   "alt": [
+    "Entonces el cantante se bajó del escenario y cantó en medio del público.",
+    "Entonces el cantante bajó del escenario y cantó entre el público."
+   ]
+  },
+  {
+   "n": 693,
+   "t": "Incluso sin micrófono, fue el mejor concierto que he visto.",
+   "r": "",
+   "alt": [
+    "Aun sin micrófono, fue el mejor concierto que he visto.",
+    "Incluso sin micrófono, fue el mejor concierto que he visto en mi vida.",
+    "Incluso sin micrófono, fue el mejor concierto de mi vida.",
+    "Incluso sin micrófono, fue el mejor show que he visto."
+   ]
+  },
+  {
+   "n": 694,
+   "t": "Tenía claro que nunca iba a tener un gato.",
+   "r": "",
+   "alt": [
+    "Estaba seguro de que nunca tendría un gato.",
+    "Estaba segura de que nunca tendría un gato.",
+    "Tenía claro que nunca tendría un gato.",
+    "Tenía la certeza de que nunca tendría un gato."
+   ]
+  },
+  {
+   "n": 695,
+   "t": "Entonces una amiga me pidió que cuidara a su gato una semana.",
+   "r": "",
+   "alt": [
+    "Entonces una amiga me pidió que cuidara a su gato por una semana.",
+    "Entonces una amiga me pidió que cuidara de su gato durante una semana.",
+    "Entonces una amiga me pidió que le cuidara el gato una semana."
+   ]
+  },
+  {
+   "n": 696,
+   "t": "Eso fue hace tres años, y ahora mismo lo tengo en el regazo.",
+   "r": "",
+   "alt": [
+    "Eso fue hace tres años, y ahora está en mi regazo.",
+    "Eso fue hace tres años, y ahora mismo está en mi regazo.",
+    "Eso fue hace 3 años, y ahora mismo lo tengo en el regazo."
+   ]
+  },
+  {
+   "n": 697,
+   "t": "Cambiar de opinión no es debilidad, es señal de que aprendiste algo.",
+   "r": "",
+   "alt": [
+    "Cambiar de opinión no es debilidad, es señal de que has aprendido algo.",
+    "Cambiar de idea no es debilidad, es señal de que aprendiste algo.",
+    "Cambiar de opinión no es una debilidad, es una señal de que aprendiste algo."
+   ]
+  },
+  {
+   "n": 698,
+   "t": "Durante años, dije que sí a todo lo que me pedían.",
+   "r": "",
+   "alt": [
+    "Durante años, le dije que sí a todo lo que me pedían.",
+    "Durante años, dije sí a todo lo que me pedían."
+   ]
+  },
+  {
+   "n": 699,
+   "t": "Tenía miedo de que la gente se molestara conmigo.",
+   "r": "",
+   "alt": [
+    "Me daba miedo que la gente se molestara conmigo.",
+    "Tenía miedo de que la gente se enojara conmigo.",
+    "Tenía miedo de que la gente se enfadara conmigo."
+   ]
+  },
+  {
+   "n": 700,
+   "t": "Cuando por fin dije que no, mi compañero respondió que lo entendía.",
+   "r": "",
+   "alt": [
+    "Cuando finalmente dije que no, mi compañero respondió que lo entendía.",
+    "Cuando por fin dije que no, mi colega respondió que lo entendía.",
+    "Cuando por fin dije que no, mi compañera respondió que lo entendía."
+   ]
+  },
+  {
+   "n": 701,
+   "t": "Si hubiera sabido que era tan fácil, habría empezado antes.",
+   "r": "",
+   "alt": [
+    "Si hubiera sabido que era tan sencillo, habría empezado antes.",
+    "Si hubiera sabido que era tan simple, habría empezado antes.",
+    "Si hubiera sabido que era tan fácil, hubiera empezado antes.",
+    "Si hubiese sabido que era tan fácil, habría empezado antes."
+   ]
+  },
+  {
+   "n": 702,
+   "t": "Si pudiera hablar con mi yo de veinte años, le pediría calma.",
+   "r": "",
+   "alt": [
+    "Si pudiera hablar conmigo a los veinte años, me pediría calma.",
+    "Si pudiera hablar con mi yo de 20 años, le pediría calma.",
+    "Si pudiese hablar con mi yo de veinte años, le pediría calma."
+   ]
+  },
+  {
+   "n": 703,
+   "t": "Creía que tenía que decidir toda mi vida de una sola vez.",
+   "r": "",
+   "alt": [
+    "Pensaba que tenía que decidir toda mi vida de una sola vez.",
+    "Creía que tenía que decidir toda la vida de una vez.",
+    "Yo creía que necesitaba decidir la vida entera de una vez."
+   ]
+  },
+  {
+   "n": 704,
+   "t": "Cambié de carrera dos veces y no pasó nada terrible.",
+   "r": "",
+   "alt": [
+    "Cambié de carrera dos veces, y nada terrible sucedió.",
+    "Cambié de profesión dos veces y no pasó nada terrible.",
+    "Cambié de carrera 2 veces y no pasó nada terrible."
+   ]
+  },
+  {
+   "n": 705,
+   "t": "Si no me hubiera equivocado, hoy no sabría lo que me gusta.",
+   "r": "",
+   "alt": [
+    "Si no me hubiese equivocado, hoy no sabría lo que me gusta.",
+    "Si no me hubiera equivocado, no sabría lo que me gusta hoy.",
+    "Si no me hubiera equivocado, hoy no sabría qué me gusta."
+   ]
+  },
+  {
+   "n": 706,
+   "t": "Escribí una carta para abrirla dentro de diez años.",
+   "r": "",
+   "alt": [
+    "Escribí una carta para abrir dentro de diez años.",
+    "Escribí una carta para abrirla en diez años.",
+    "Escribí una carta para abrirla dentro de 10 años."
+   ]
+  },
+  {
+   "n": 707,
+   "t": "Conté lo que hoy me preocupa y lo que me hace reír.",
+   "r": "",
+   "alt": [
+    "Conté lo que me preocupa hoy y lo que me hace reír.",
+    "Conté qué me preocupa hoy y qué me hace reír."
+   ]
+  },
+  {
+   "n": 708,
+   "t": "Espero que, para entonces, la mitad de los problemas ya me parezcan pequeños.",
+   "r": "",
+   "alt": [
+    "Espero que, para entonces, la mitad de los problemas ya parezcan pequeños.",
+    "Espero que, para entonces, la mitad de los problemas ya me parezca pequeña."
+   ]
+  },
+  {
+   "n": 709,
+   "t": "Y, si he olvidado mis sueños, la carta me los va a recordar.",
+   "r": "",
+   "alt": [
+    "Y, si he olvidado mis sueños, la carta me los recordará.",
+    "Y, si olvidé mis sueños, la carta me los va a recordar.",
+    "Y, si se me han olvidado mis sueños, la carta me los va a recordar."
+   ]
+  },
+  {
+   "n": 710,
+   "t": "Cuando empecé, apenas podía decir mi nombre en este idioma.",
+   "r": "",
+   "alt": [
+    "Cuando comencé, apenas podía decir mi nombre en este idioma.",
+    "Cuando empecé, apenas podía decir mi nombre en esta lengua.",
+    "Cuando empecé, casi no podía decir mi nombre en este idioma."
+   ]
+  },
+  {
+   "n": 711,
+   "t": "Hoy puedo contar una historia, decir que no estoy de acuerdo y hasta hacer una broma.",
+   "r": "",
+   "alt": [
+    "Hoy puedo contar una historia, mostrar mi desacuerdo y hasta hacer una broma.",
+    "Hoy puedo contar una historia, discrepar y hasta hacer una broma.",
+    "Hoy puedo contar una historia, llevar la contraria y hasta hacer una broma."
+   ]
+  },
+  {
+   "n": 712,
+   "t": "Todavía busco algunas palabras, pero perdí el miedo a hablar.",
+   "r": "",
+   "alt": [
+    "Aún busco algunas palabras, pero perdí el miedo a hablar.",
+    "Todavía busco algunas palabras, pero he perdido el miedo a hablar.",
+    "Todavía busco algunas palabras, pero ya perdí el miedo de hablar."
+   ]
+  },
+  {
+   "n": 713,
+   "t": "Si alguien me preguntara el secreto, le diría: un poco cada día.",
+   "r": "",
+   "alt": [
+    "Si alguien me preguntara el secreto, le diría: un poco todos los días.",
+    "Si alguien me preguntase el secreto, le diría: un poco cada día.",
+    "Si alguien me preguntara el secreto, diría: un poco cada día."
+   ]
+  },
+  {
+   "n": 714,
+   "t": "cama",
+   "r": "",
+   "alt": [
+    "la cama"
+   ]
+  },
+  {
+   "n": 715,
+   "t": "puerta",
+   "r": "",
+   "alt": [
+    "la puerta"
+   ]
+  },
+  {
+   "n": 716,
+   "t": "sofá",
+   "r": "",
+   "alt": [
+    "el sofá",
+    "sillón"
+   ]
+  },
+  {
+   "n": 717,
+   "t": "televisión",
+   "r": "",
+   "alt": [
+    "la televisión",
+    "tele",
+    "la tele",
+    "televisor"
+   ]
+  },
+  {
+   "n": 718,
+   "t": "reloj",
+   "r": "",
+   "alt": [
+    "el reloj"
+   ]
+  },
+  {
+   "n": 719,
+   "t": "agua",
+   "r": "",
+   "alt": [
+    "el agua"
+   ]
+  },
+  {
+   "n": 720,
+   "t": "jabón",
+   "r": "",
+   "alt": [
+    "el jabón"
+   ]
+  },
+  {
+   "n": 721,
+   "t": "ducha",
+   "r": "",
+   "alt": [
+    "la ducha",
+    "regadera",
+    "la regadera"
+   ]
+  },
+  {
+   "n": 722,
+   "t": "diente",
+   "r": "",
+   "alt": [
+    "el diente"
+   ]
+  },
+  {
+   "n": 723,
+   "t": "baño",
+   "r": "",
+   "alt": [
+    "el baño"
+   ]
+  },
+  {
+   "n": 724,
+   "t": "escuela",
+   "r": "",
+   "alt": [
+    "la escuela",
+    "colegio",
+    "cole"
+   ]
+  },
+  {
+   "n": 725,
+   "t": "maestra",
+   "r": "",
+   "alt": [
+    "la maestra",
+    "profesora",
+    "profe",
+    "la profesora",
+    "la profe"
+   ]
+  },
+  {
+   "n": 726,
+   "t": "mochila",
+   "r": "",
+   "alt": [
+    "la mochila"
+   ]
+  },
+  {
+   "n": 727,
+   "t": "lápiz",
+   "r": "",
+   "alt": [
+    "el lápiz"
+   ]
+  },
+  {
+   "n": 728,
+   "t": "tijeras",
+   "r": "",
+   "alt": [
+    "las tijeras",
+    "tijera"
+   ]
+  },
+  {
+   "n": 729,
+   "t": "seis",
+   "r": "",
+   "alt": [
+    "6"
+   ]
+  },
+  {
+   "n": 730,
+   "t": "siete",
+   "r": "",
+   "alt": [
+    "7"
+   ]
+  },
+  {
+   "n": 731,
+   "t": "ocho",
+   "r": "",
+   "alt": [
+    "8"
+   ]
+  },
+  {
+   "n": 732,
+   "t": "nueve",
+   "r": "",
+   "alt": [
+    "9"
+   ]
+  },
+  {
+   "n": 733,
+   "t": "diez",
+   "r": "",
+   "alt": [
+    "10"
+   ]
+  },
+  {
+   "n": 734,
+   "t": "arroz",
+   "r": "",
+   "alt": [
+    "el arroz"
+   ]
+  },
+  {
+   "n": 735,
+   "t": "pizza",
+   "r": "",
+   "alt": [
+    "la pizza"
+   ]
+  },
+  {
+   "n": 736,
+   "t": "queso",
+   "r": "",
+   "alt": [
+    "el queso"
+   ]
+  },
+  {
+   "n": 737,
+   "t": "zanahoria",
+   "r": "",
+   "alt": [
+    "la zanahoria"
+   ]
+  },
+  {
+   "n": 738,
+   "t": "fresa",
+   "r": "",
+   "alt": [
+    "la fresa",
+    "frutilla",
+    "la frutilla"
+   ]
+  },
+  {
+   "n": 739,
+   "t": "correr",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 740,
+   "t": "nadar",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 741,
+   "t": "bailar",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 742,
+   "t": "cantar",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 743,
+   "t": "pintar",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 744,
+   "t": "feliz",
+   "r": "",
+   "alt": [
+    "contento",
+    "contenta"
+   ]
+  },
+  {
+   "n": 745,
+   "t": "triste",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 746,
+   "t": "enojado",
+   "r": "",
+   "alt": [
+    "enojada",
+    "enfadado",
+    "enfadada"
+   ]
+  },
+  {
+   "n": 747,
+   "t": "con sueño",
+   "r": "",
+   "alt": [
+    "tengo sueño"
+   ]
+  },
+  {
+   "n": 748,
+   "t": "enfermo",
+   "r": "",
+   "alt": [
+    "enferma",
+    "malito",
+    "malita"
+   ]
+  },
+  {
+   "n": 749,
+   "t": "fiesta",
+   "r": "",
+   "alt": [
+    "la fiesta"
+   ]
+  },
+  {
+   "n": 750,
+   "t": "pastel",
+   "r": "",
+   "alt": [
+    "el pastel",
+    "tarta",
+    "torta",
+    "la tarta",
+    "la torta"
+   ]
+  },
+  {
+   "n": 751,
+   "t": "vela",
+   "r": "",
+   "alt": [
+    "la vela"
+   ]
+  },
+  {
+   "n": 752,
+   "t": "regalo",
+   "r": "",
+   "alt": [
+    "el regalo"
+   ]
+  },
+  {
+   "n": 753,
+   "t": "helado",
+   "r": "",
+   "alt": [
+    "el helado"
+   ]
+  },
+  {
+   "n": 754,
+   "t": "mariposa",
+   "r": "",
+   "alt": [
+    "la mariposa"
+   ]
+  },
+  {
+   "n": 755,
+   "t": "oruga",
+   "r": "",
+   "alt": [
+    "la oruga"
+   ]
+  },
+  {
+   "n": 756,
+   "t": "hormiga",
+   "r": "",
+   "alt": [
+    "la hormiga"
+   ]
+  },
+  {
+   "n": 757,
+   "t": "caracol",
+   "r": "",
+   "alt": [
+    "el caracol"
+   ]
+  },
+  {
+   "n": 758,
+   "t": "sapo",
+   "r": "",
+   "alt": [
+    "el sapo",
+    "rana",
+    "la rana"
+   ]
+  },
+  {
+   "n": 759,
+   "t": "nube",
+   "r": "",
+   "alt": [
+    "la nube"
+   ]
+  },
+  {
+   "n": 760,
+   "t": "viento",
+   "r": "",
+   "alt": [
+    "el viento"
+   ]
+  },
+  {
+   "n": 761,
+   "t": "arcoíris",
+   "r": "",
+   "alt": [
+    "el arcoíris",
+    "arco iris"
+   ]
+  },
+  {
+   "n": 762,
+   "t": "rayo",
+   "r": "",
+   "alt": [
+    "el rayo",
+    "relámpago"
+   ]
+  },
+  {
+   "n": 763,
+   "t": "paraguas",
+   "r": "",
+   "alt": [
+    "el paraguas"
+   ]
+  },
+  {
+   "n": 764,
+   "t": "autobús",
+   "r": "",
+   "alt": [
+    "el autobús",
+    "bus"
+   ]
+  },
+  {
+   "n": 765,
+   "t": "avión",
+   "r": "",
+   "alt": [
+    "el avión"
+   ]
+  },
+  {
+   "n": 766,
+   "t": "tren",
+   "r": "",
+   "alt": [
+    "el tren"
+   ]
+  },
+  {
+   "n": 767,
+   "t": "barco",
+   "r": "",
+   "alt": [
+    "el barco"
+   ]
+  },
+  {
+   "n": 768,
+   "t": "camión",
+   "r": "",
+   "alt": [
+    "el camión"
+   ]
+  },
+  {
+   "n": 769,
+   "t": "ciudad",
+   "r": "",
+   "alt": [
+    "la ciudad"
+   ]
+  },
+  {
+   "n": 770,
+   "t": "tienda",
+   "r": "",
+   "alt": [
+    "la tienda"
+   ]
+  },
+  {
+   "n": 771,
+   "t": "castillo",
+   "r": "",
+   "alt": [
+    "el castillo"
+   ]
+  },
+  {
+   "n": 772,
+   "t": "puente",
+   "r": "",
+   "alt": [
+    "el puente"
+   ]
+  },
+  {
+   "n": 773,
+   "t": "montaña",
+   "r": "",
+   "alt": [
+    "la montaña"
+   ]
+  },
+  {
+   "n": 774,
+   "t": "mar",
+   "r": "",
+   "alt": [
+    "el mar"
+   ]
+  },
+  {
+   "n": 775,
+   "t": "playa",
+   "r": "",
+   "alt": [
+    "la playa"
+   ]
+  },
+  {
+   "n": 776,
+   "t": "ballena",
+   "r": "",
+   "alt": [
+    "la ballena"
+   ]
+  },
+  {
+   "n": 777,
+   "t": "pulpo",
+   "r": "",
+   "alt": [
+    "el pulpo"
+   ]
+  },
+  {
+   "n": 778,
+   "t": "tortuga",
+   "r": "",
+   "alt": [
+    "la tortuga"
+   ]
+  },
+  {
+   "n": 779,
+   "t": "león",
+   "r": "",
+   "alt": [
+    "el león"
+   ]
+  },
+  {
+   "n": 780,
+   "t": "mono",
+   "r": "",
+   "alt": [
+    "el mono"
+   ]
+  },
+  {
+   "n": 781,
+   "t": "elefante",
+   "r": "",
+   "alt": [
+    "el elefante"
+   ]
+  },
+  {
+   "n": 782,
+   "t": "jirafa",
+   "r": "",
+   "alt": [
+    "la jirafa"
+   ]
+  },
+  {
+   "n": 783,
+   "t": "cebra",
+   "r": "",
+   "alt": [
+    "la cebra"
+   ]
+  },
+  {
+   "n": 784,
+   "t": "dinosaurio",
+   "r": "",
+   "alt": [
+    "el dinosaurio"
+   ]
+  },
+  {
+   "n": 785,
+   "t": "volcán",
+   "r": "",
+   "alt": [
+    "el volcán"
+   ]
+  },
+  {
+   "n": 786,
+   "t": "fuego",
+   "r": "",
+   "alt": [
+    "el fuego"
+   ]
+  },
+  {
+   "n": 787,
+   "t": "hueso",
+   "r": "",
+   "alt": [
+    "el hueso"
+   ]
+  },
+  {
+   "n": 788,
+   "t": "hoja",
+   "r": "",
+   "alt": [
+    "la hoja"
+   ]
+  },
+  {
+   "n": 789,
+   "t": "cohete",
+   "r": "",
+   "alt": [
+    "el cohete"
+   ]
+  },
+  {
+   "n": 790,
+   "t": "estrella",
+   "r": "",
+   "alt": [
+    "la estrella"
+   ]
+  },
+  {
+   "n": 791,
+   "t": "planeta",
+   "r": "",
+   "alt": [
+    "el planeta"
+   ]
+  },
+  {
+   "n": 792,
+   "t": "astronauta",
+   "r": "",
+   "alt": [
+    "el astronauta",
+    "la astronauta"
+   ]
+  },
+  {
+   "n": 793,
+   "t": "extraterrestre",
+   "r": "",
+   "alt": [
+    "el extraterrestre",
+    "marciano"
+   ]
+  },
+  {
+   "n": 794,
+   "t": "música",
+   "r": "",
+   "alt": [
+    "la música"
+   ]
+  },
+  {
+   "n": 795,
+   "t": "guitarra",
+   "r": "",
+   "alt": [
+    "la guitarra",
+    "guitarra eléctrica",
+    "la guitarra eléctrica"
+   ]
+  },
+  {
+   "n": 796,
+   "t": "piano",
+   "r": "",
+   "alt": [
+    "el piano"
+   ]
+  },
+  {
+   "n": 797,
+   "t": "tambor",
+   "r": "",
+   "alt": [
+    "el tambor"
+   ]
+  },
+  {
+   "n": 798,
+   "t": "trompeta",
+   "r": "",
+   "alt": [
+    "la trompeta"
+   ]
+  },
+  {
+   "n": 799,
+   "t": "Mi amigo está triste.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 800,
+   "t": "Le voy a dar un abrazo.",
+   "r": "",
+   "alt": [
+    "Voy a darle un abrazo.",
+    "Lo voy a abrazar.",
+    "Voy a abrazarlo."
+   ]
+  },
+  {
+   "n": 801,
+   "t": "¡Ahora está feliz!",
+   "r": "",
+   "alt": [
+    "¡Ahora él está feliz!",
+    "¡Ya está feliz!",
+    "¡Ahora está contento!"
+   ]
+  },
+  {
+   "n": 802,
+   "t": "Extraño a mi abuela.",
+   "r": "",
+   "alt": [
+    "Extraño a la abuela.",
+    "Extraño a mi abuelita.",
+    "Echo de menos a mi abuela.",
+    "Echo de menos a la abuela."
+   ]
+  },
+  {
+   "n": 803,
+   "t": "Me duele la barriga.",
+   "r": "",
+   "alt": [
+    "Me duele la panza.",
+    "Me duele la tripa.",
+    "Me duele el estómago."
+   ]
+  },
+  {
+   "n": 804,
+   "t": "¿Puedo tomar agua?",
+   "r": "",
+   "alt": [
+    "¿Puedo beber agua?"
+   ]
+  },
+  {
+   "n": 805,
+   "t": "Tengo que lavarme las manos.",
+   "r": "",
+   "alt": [
+    "Me tengo que lavar las manos.",
+    "Necesito lavarme las manos."
+   ]
+  },
+  {
+   "n": 806,
+   "t": "¡Me caí, pero estoy bien!",
+   "r": "",
+   "alt": [
+    "¡Me he caído, pero estoy bien!"
+   ]
+  },
+  {
+   "n": 807,
+   "t": "Me voy a poner la camisa amarilla.",
+   "r": "",
+   "alt": [
+    "Voy a ponerme la camisa amarilla.",
+    "Voy a usar la camisa amarilla.",
+    "Me voy a poner la camiseta amarilla."
+   ]
+  },
+  {
+   "n": 808,
+   "t": "¡Perdí un calcetín!",
+   "r": "",
+   "alt": [
+    "¡Se me perdió un calcetín!",
+    "¡He perdido un calcetín!",
+    "¡Perdí una media!"
+   ]
+  },
+  {
+   "n": 809,
+   "t": "Me aprieta el zapato.",
+   "r": "",
+   "alt": [
+    "El zapato me aprieta.",
+    "Mi zapato me aprieta.",
+    "Me aprietan los zapatos.",
+    "Mi zapato está apretado."
+   ]
+  },
+  {
+   "n": 810,
+   "t": "¡Ese sombrero es gracioso!",
+   "r": "",
+   "alt": [
+    "¡Ese sombrero es divertido!",
+    "¡Este sombrero es gracioso!",
+    "¡Qué sombrero tan gracioso!",
+    "¡Ese sombrero es chistoso!"
+   ]
+  },
+  {
+   "n": 811,
+   "t": "¿Quieres sentarte conmigo?",
+   "r": "",
+   "alt": [
+    "¿Te quieres sentar conmigo?",
+    "¿Te sientas conmigo?"
+   ]
+  },
+  {
+   "n": 812,
+   "t": "Puedes usar mi lápiz.",
+   "r": "",
+   "alt": [
+    "Usa mi lápiz."
+   ]
+  },
+  {
+   "n": 813,
+   "t": "Perdón, fue sin querer.",
+   "r": "",
+   "alt": [
+    "Perdona, fue sin querer.",
+    "Lo siento, fue sin querer.",
+    "Perdón, ha sido sin querer."
+   ]
+  },
+  {
+   "n": 814,
+   "t": "Me gusta jugar contigo.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 815,
+   "t": "Yo hago mi cama.",
+   "r": "",
+   "alt": [
+    "Hago mi cama.",
+    "Yo tiendo mi cama.",
+    "Tiendo mi cama.",
+    "Yo hago la cama."
+   ]
+  },
+  {
+   "n": 816,
+   "t": "¿Dónde guardo los juguetes?",
+   "r": "",
+   "alt": [
+    "¿Dónde pongo los juguetes?"
+   ]
+  },
+  {
+   "n": 817,
+   "t": "¿Puedo ayudar en la cocina?",
+   "r": "",
+   "alt": [
+    "¿Puedo ayudarte en la cocina?"
+   ]
+  },
+  {
+   "n": 818,
+   "t": "¡El perro también quiere ayudar!",
+   "r": "",
+   "alt": [
+    "¡El perro quiere ayudar también!"
+   ]
+  },
+  {
+   "n": 819,
+   "t": "Yo toco el tambor.",
+   "r": "",
+   "alt": [
+    "Toco el tambor."
+   ]
+  },
+  {
+   "n": 820,
+   "t": "¡Cantas muy bien!",
+   "r": "",
+   "alt": [
+    "¡Tú cantas muy bien!"
+   ]
+  },
+  {
+   "n": 821,
+   "t": "¡Me encanta esta canción!",
+   "r": "",
+   "alt": [
+    "¡Me encanta esa canción!"
+   ]
+  },
+  {
+   "n": 822,
+   "t": "¡Otra vez, por favor!",
+   "r": "",
+   "alt": [
+    "¡Una vez más, por favor!"
+   ]
+  },
+  {
+   "n": 823,
+   "t": "¡Feliz cumpleaños!",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 824,
+   "t": "Este regalo es para ti.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 825,
+   "t": "¡Vamos a soplar las velas!",
+   "r": "",
+   "alt": [
+    "¡A soplar las velas!",
+    "¡Soplemos las velas!"
+   ]
+  },
+  {
+   "n": 826,
+   "t": "Quiero otro trozo de pastel.",
+   "r": "",
+   "alt": [
+    "Quiero otro pedazo de pastel.",
+    "Quiero un trozo más de pastel.",
+    "Quiero otro trozo de tarta.",
+    "Quiero otro pedazo de torta."
+   ]
+  },
+  {
+   "n": 827,
+   "t": "¡Está lloviendo mucho!",
+   "r": "",
+   "alt": [
+    "¡Llueve mucho!"
+   ]
+  },
+  {
+   "n": 828,
+   "t": "Toma el paraguas.",
+   "r": "",
+   "alt": [
+    "Agarra el paraguas."
+   ]
+  },
+  {
+   "n": 829,
+   "t": "¡El viento se llevó mi sombrero!",
+   "r": "",
+   "alt": [
+    "¡El viento me llevó el sombrero!",
+    "¡Se me voló el sombrero!"
+   ]
+  },
+  {
+   "n": 830,
+   "t": "¡Qué arcoíris tan bonito!",
+   "r": "",
+   "alt": [
+    "¡Qué arcoíris más bonito!",
+    "¡Qué arcoíris tan lindo!",
+    "¡Qué lindo arcoíris!",
+    "¡Qué bonito arcoíris!"
+   ]
+  },
+  {
+   "n": 831,
+   "t": "Vamos en tren.",
+   "r": "",
+   "alt": [
+    "Nosotros vamos en tren."
+   ]
+  },
+  {
+   "n": 832,
+   "t": "Quiero sentarme junto a la ventana.",
+   "r": "",
+   "alt": [
+    "Me quiero sentar junto a la ventana.",
+    "Quiero sentarme al lado de la ventana.",
+    "Quiero sentarme en la ventana.",
+    "Quiero sentarme junto a la ventanilla."
+   ]
+  },
+  {
+   "n": 833,
+   "t": "¿Falta mucho para llegar?",
+   "r": "",
+   "alt": [
+    "¿Falta mucho?"
+   ]
+  },
+  {
+   "n": 834,
+   "t": "¡Hay un avión allá arriba!",
+   "r": "",
+   "alt": [
+    "¡Hay un avión allí arriba!",
+    "¡Hay un avión ahí arriba!"
+   ]
+  },
+  {
+   "n": 835,
+   "t": "¿Qué animal es más grande?",
+   "r": "",
+   "alt": [
+    "¿Cuál animal es más grande?",
+    "¿Cuál es más grande?"
+   ]
+  },
+  {
+   "n": 836,
+   "t": "El elefante es más grande que el león.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 837,
+   "t": "¡La hormiga es tan pequeña!",
+   "r": "",
+   "alt": [
+    "¡La hormiga es muy pequeña!",
+    "¡Qué pequeña es la hormiga!",
+    "¡La hormiga es tan chiquita!"
+   ]
+  },
+  {
+   "n": 838,
+   "t": "El caracol camina muy despacio.",
+   "r": "",
+   "alt": [
+    "El caracol anda muy despacio.",
+    "El caracol va muy despacio.",
+    "El caracol camina muy lento."
+   ]
+  },
+  {
+   "n": 839,
+   "t": "Hice un castillo de arena.",
+   "r": "",
+   "alt": [
+    "Yo hice un castillo de arena."
+   ]
+  },
+  {
+   "n": 840,
+   "t": "¡El agua está helada!",
+   "r": "",
+   "alt": [
+    "¡El agua está muy fría!",
+    "¡El agua está congelada!"
+   ]
+  },
+  {
+   "n": 841,
+   "t": "Vi una tortuga en el mar.",
+   "r": "",
+   "alt": [
+    "Yo vi una tortuga en el mar.",
+    "He visto una tortuga en el mar."
+   ]
+  },
+  {
+   "n": 842,
+   "t": "¡Tengo arena en el zapato!",
+   "r": "",
+   "alt": [
+    "¡Hay arena en mi zapato!",
+    "¡Mi zapato tiene arena!",
+    "¡Tengo arena en los zapatos!"
+   ]
+  },
+  {
+   "n": 843,
+   "t": "Me desperté tarde y me vestí muy rápido.",
+   "r": "",
+   "alt": [
+    "Me levanté tarde y me vestí muy rápido.",
+    "Yo me desperté tarde y me vestí muy rápido.",
+    "Me desperté tarde y me vestí rapidísimo."
+   ]
+  },
+  {
+   "n": 844,
+   "t": "En la escuela, todos me miraron los pies.",
+   "r": "",
+   "alt": [
+    "En la escuela, todos me miraban los pies.",
+    "En la escuela, todo el mundo me miró los pies.",
+    "En la escuela, todos miraron mis pies.",
+    "En el colegio, todos me miraron los pies."
+   ]
+  },
+  {
+   "n": 845,
+   "t": "Llevaba un calcetín azul y otro amarillo.",
+   "r": "",
+   "alt": [
+    "Yo llevaba un calcetín azul y otro amarillo.",
+    "Tenía un calcetín azul y otro amarillo.",
+    "Llevaba una media azul y otra amarilla."
+   ]
+  },
+  {
+   "n": 846,
+   "t": "¡Al día siguiente, mis amigos hicieron lo mismo!",
+   "r": "",
+   "alt": [
+    "¡Al otro día, mis amigos hicieron lo mismo!"
+   ]
+  },
+  {
+   "n": 847,
+   "t": "Quise ayudar a mi papá a lavar los platos.",
+   "r": "",
+   "alt": [
+    "Yo quise ayudar a mi papá a lavar los platos.",
+    "Quise ayudar a mi padre a lavar los platos.",
+    "Quise ayudar a mi papá a fregar los platos."
+   ]
+  },
+  {
+   "n": 848,
+   "t": "Puse demasiado jabón y la espuma creció.",
+   "r": "",
+   "alt": [
+    "Le puse demasiado jabón y la espuma creció.",
+    "Eché demasiado jabón y la espuma creció."
+   ]
+  },
+  {
+   "n": 849,
+   "t": "Pronto había burbujas por toda la cocina.",
+   "r": "",
+   "alt": [
+    "Enseguida había burbujas por toda la cocina.",
+    "Pronto hubo burbujas por toda la cocina."
+   ]
+  },
+  {
+   "n": 850,
+   "t": "¡Mi papá se hizo una barba blanca con la espuma!",
+   "r": "",
+   "alt": [
+    "¡Mi papá se hizo una barba blanca de espuma!",
+    "¡Mi padre se hizo una barba blanca con la espuma!"
+   ]
+  },
+  {
+   "n": 851,
+   "t": "Un niño nuevo llegó a mi escuela.",
+   "r": "",
+   "alt": [
+    "Llegó un niño nuevo a mi escuela.",
+    "Un niño nuevo llegó a mi colegio.",
+    "Un chico nuevo llegó a mi escuela."
+   ]
+  },
+  {
+   "n": 852,
+   "t": "En el recreo, no tenía con quién jugar.",
+   "r": "",
+   "alt": [
+    "En el recreo, él no tenía con quién jugar.",
+    "En el recreo, no tenía a nadie con quien jugar."
+   ]
+  },
+  {
+   "n": 853,
+   "t": "Le di la mitad de mi sándwich.",
+   "r": "",
+   "alt": [
+    "Yo le di la mitad de mi sándwich.",
+    "Le di la mitad de mi bocadillo."
+   ]
+  },
+  {
+   "n": 854,
+   "t": "Ahora jugamos juntos todos los días.",
+   "r": "",
+   "alt": [
+    "Ahora nosotros jugamos juntos todos los días."
+   ]
+  },
+  {
+   "n": 855,
+   "t": "Hicimos una carrera de caracoles en el jardín.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 856,
+   "t": "Mi caracol se llamaba Cohete.",
+   "r": "",
+   "alt": [
+    "El mío se llamaba Cohete."
+   ]
+  },
+  {
+   "n": 857,
+   "t": "A mitad del camino, se detuvo a comer una hoja.",
+   "r": "",
+   "alt": [
+    "A mitad de camino, se detuvo a comer una hoja.",
+    "A mitad del camino, paró para comer una hoja.",
+    "A mitad del camino, se paró a comer una hoja."
+   ]
+  },
+  {
+   "n": 858,
+   "t": "Nadie ganó, pero todos los caracoles almorzaron.",
+   "r": "",
+   "alt": [
+    "No ganó nadie, pero todos los caracoles almorzaron."
+   ]
+  },
+  {
+   "n": 859,
+   "t": "En las vacaciones, visité la granja de mi tío.",
+   "r": "",
+   "alt": [
+    "En vacaciones, visité la granja de mi tío.",
+    "En las vacaciones, fui a la granja de mi tío.",
+    "En las vacaciones, visité la finca de mi tío."
+   ]
+  },
+  {
+   "n": 860,
+   "t": "Una vaca se comió mi sombrero nuevo.",
+   "r": "",
+   "alt": [
+    "Una vaca comió mi sombrero nuevo."
+   ]
+  },
+  {
+   "n": 861,
+   "t": "Mi tío me prestó su sombrero.",
+   "r": "",
+   "alt": [
+    "Mi tío me prestó el suyo."
+   ]
+  },
+  {
+   "n": 862,
+   "t": "¡Por la tarde, la vaca se comió ese también!",
+   "r": "",
+   "alt": [
+    "¡Por la tarde, la vaca también se comió ese!",
+    "¡En la tarde, la vaca se comió ese también!"
+   ]
+  },
+  {
+   "n": 863,
+   "t": "El viento se llevó el paraguas de mi mamá.",
+   "r": "",
+   "alt": [
+    "El viento se llevó el paraguas de mi madre."
+   ]
+  },
+  {
+   "n": 864,
+   "t": "Corrimos detrás de él por todo el parque.",
+   "r": "",
+   "alt": [
+    "Nosotros corrimos detrás de él por todo el parque.",
+    "Corrimos tras él por todo el parque.",
+    "Lo perseguimos por todo el parque."
+   ]
+  },
+  {
+   "n": 865,
+   "t": "Cayó abierto en medio del lago.",
+   "r": "",
+   "alt": [
+    "Se cayó abierto en medio del lago.",
+    "Cayó abierto en el medio del lago."
+   ]
+  },
+  {
+   "n": 866,
+   "t": "¡Un pato se subió y salió navegando!",
+   "r": "",
+   "alt": [
+    "¡Un pato se subió a él y salió navegando!",
+    "¡Un pato se subió al paraguas y salió navegando!"
+   ]
+  },
+  {
+   "n": 867,
+   "t": "Llevé mi dinosaurio de juguete al museo.",
+   "r": "",
+   "alt": [
+    "Yo llevé mi dinosaurio de juguete al museo."
+   ]
+  },
+  {
+   "n": 868,
+   "t": "Allí había un dinosaurio más grande que un autobús.",
+   "r": "",
+   "alt": [
+    "Ahí había un dinosaurio más grande que un autobús.",
+    "Allí había un dinosaurio más grande que un bus."
+   ]
+  },
+  {
+   "n": 869,
+   "t": "Les tomé una foto a los dos, uno al lado del otro.",
+   "r": "",
+   "alt": [
+    "Les saqué una foto a los dos, uno al lado del otro.",
+    "Tomé una foto de los dos, uno al lado del otro.",
+    "Les hice una foto a los dos, uno al lado del otro.",
+    "Les tomé una foto a los dos juntos."
+   ]
+  },
+  {
+   "n": 870,
+   "t": "¡Parecía una foto de un nieto con su abuelo!",
+   "r": "",
+   "alt": [
+    "¡Parecía una foto del nieto con el abuelo!",
+    "¡Parecía la foto de un nieto con su abuelo!"
+   ]
+  },
+  {
+   "n": 871,
+   "t": "Queríamos una banda, pero no teníamos tambores.",
+   "r": "",
+   "alt": [
+    "Nosotros queríamos una banda, pero no teníamos tambores.",
+    "Queríamos tener una banda, pero no teníamos tambores."
+   ]
+  },
+  {
+   "n": 872,
+   "t": "Entonces usamos las ollas de la cocina.",
+   "r": "",
+   "alt": [
+    "Así que usamos las ollas de la cocina.",
+    "Entonces usamos las cacerolas de la cocina."
+   ]
+  },
+  {
+   "n": 873,
+   "t": "Mi hermana cantó, y el perro cantó también.",
+   "r": "",
+   "alt": [
+    "Mi hermana cantó, y el perro también cantó.",
+    "Mi hermana cantó, y el perro también."
+   ]
+  },
+  {
+   "n": 874,
+   "t": "Los vecinos abrieron las ventanas y bailaron.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 875,
+   "t": "Hice un robot para ordenar mi cuarto.",
+   "r": "",
+   "alt": [
+    "Yo hice un robot para ordenar mi cuarto.",
+    "Hice un robot para ordenar mi habitación.",
+    "Hice un robot para arreglar mi cuarto.",
+    "Hice un robot para recoger mi cuarto."
+   ]
+  },
+  {
+   "n": 876,
+   "t": "Guardó mis zapatos en la nevera.",
+   "r": "",
+   "alt": [
+    "Él guardó mis zapatos en la nevera.",
+    "Guardó mis zapatos en el refrigerador.",
+    "Guardó mis zapatos en la heladera.",
+    "Guardó mis zapatos en el refri."
+   ]
+  },
+  {
+   "n": 877,
+   "t": "Después puso la leche debajo de la cama.",
+   "r": "",
+   "alt": [
+    "Luego puso la leche debajo de la cama.",
+    "Después puso la leche bajo la cama."
+   ]
+  },
+  {
+   "n": 878,
+   "t": "Al final, ordené todo sin el robot.",
+   "r": "",
+   "alt": [
+    "Al final, lo ordené todo sin el robot.",
+    "Al final, yo ordené todo sin el robot.",
+    "Al final, arreglé todo sin el robot."
+   ]
+  },
+  {
+   "n": 879,
+   "t": "Mi abuelo dibujó un mapa del tesoro.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 880,
+   "t": "Cavamos en la arena de la playa toda la mañana.",
+   "r": "",
+   "alt": [
+    "Nosotros cavamos en la arena de la playa toda la mañana.",
+    "Estuvimos cavando en la arena de la playa toda la mañana.",
+    "Excavamos en la arena de la playa toda la mañana."
+   ]
+  },
+  {
+   "n": 881,
+   "t": "Encontramos una caja con fresas y una nota.",
+   "r": "",
+   "alt": [
+    "Encontramos una caja con frutillas y una nota."
+   ]
+  },
+  {
+   "n": 882,
+   "t": "¡La nota decía que era hora de merendar!",
+   "r": "",
+   "alt": [
+    "¡La nota decía que era la hora de la merienda!",
+    "¡La nota decía que era hora de la merienda!"
+   ]
+  },
+  {
+   "n": 883,
+   "t": "Mi hermano y yo hicimos un cohete con cajas.",
+   "r": "",
+   "alt": [
+    "Mi hermano y yo hicimos un cohete de cajas.",
+    "Mi hermano y yo construimos un cohete con cajas."
+   ]
+  },
+  {
+   "n": 884,
+   "t": "Viajamos a la luna sin salir de casa.",
+   "r": "",
+   "alt": [
+    "Viajamos hasta la luna sin salir de casa.",
+    "Nosotros viajamos a la luna sin salir de casa."
+   ]
+  },
+  {
+   "n": 885,
+   "t": "Allí apareció un extraterrestre que hacía miau.",
+   "r": "",
+   "alt": [
+    "Ahí apareció un extraterrestre que hacía miau.",
+    "Allí apareció un extraterrestre que decía miau."
+   ]
+  },
+  {
+   "n": 886,
+   "t": "¡Era nuestro gato, que también quería viajar!",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 887,
+   "t": "Inventé la historia de un pulpo muy elegante.",
+   "r": "",
+   "alt": [
+    "Yo inventé la historia de un pulpo muy elegante.",
+    "Me inventé la historia de un pulpo muy elegante.",
+    "Inventé un cuento sobre un pulpo muy elegante."
+   ]
+  },
+  {
+   "n": 888,
+   "t": "Tenía ocho zapatos, cada uno de un color.",
+   "r": "",
+   "alt": [
+    "Tenía ocho zapatos, cada uno de un color diferente.",
+    "Tenía ocho zapatos, uno de cada color.",
+    "Tenía 8 zapatos, cada uno de un color."
+   ]
+  },
+  {
+   "n": 889,
+   "t": "Se pasaba el día entero poniéndose los zapatos.",
+   "r": "",
+   "alt": [
+    "Pasaba el día entero poniéndose los zapatos.",
+    "Se pasaba todo el día poniéndose los zapatos.",
+    "Pasaba todo el día poniéndose los zapatos."
+   ]
+  },
+  {
+   "n": 890,
+   "t": "¡Cuando terminaba, ya era hora de dormir!",
+   "r": "",
+   "alt": [
+    "¡Cuando acababa, ya era hora de dormir!"
+   ]
+  },
+  {
+   "n": 891,
+   "t": "¡Hola! ¿Dónde estás?",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 892,
+   "t": "Estoy en el autobús. ¡Perdón por el retraso!",
+   "r": "",
+   "alt": [
+    "Estoy en el bus. ¡Perdón por el retraso!",
+    "Estoy en el autobús. ¡Perdón por la demora!",
+    "Estoy en el autobús. ¡Perdón por llegar tarde!"
+   ]
+  },
+  {
+   "n": 893,
+   "t": "No pasa nada. ¿Vas a tardar mucho?",
+   "r": "",
+   "alt": [
+    "No pasa nada. ¿Vas a tardar?",
+    "Está bien. ¿Vas a tardar?",
+    "Está bien. ¿Te vas a demorar?",
+    "Está bien. ¿Vas a tardar mucho?"
+   ]
+  },
+  {
+   "n": 894,
+   "t": "No, llego en diez minutos.",
+   "r": "",
+   "alt": [
+    "No, llego en 10 minutos.",
+    "No, en diez minutos llego."
+   ]
+  },
+  {
+   "n": 895,
+   "t": "Estoy frente al café.",
+   "r": "",
+   "alt": [
+    "Estoy delante del café.",
+    "Estoy enfrente del café.",
+    "Estoy frente a la cafetería.",
+    "Estoy delante de la cafetería.",
+    "Estoy enfrente de la cafetería."
+   ]
+  },
+  {
+   "n": 896,
+   "t": "¡Ya te veo!",
+   "r": "",
+   "alt": [
+    "¡Te veo!",
+    "¡Te estoy viendo!",
+    "¡Ya te vi!"
+   ]
+  },
+  {
+   "n": 897,
+   "t": "¡Qué cara de sueño! ¿Estás bien?",
+   "r": "",
+   "alt": [
+    "¡Qué cara de sueño tienes! ¿Estás bien?",
+    "¡Qué cara de sueño! ¿Te encuentras bien?"
+   ]
+  },
+  {
+   "n": 898,
+   "t": "Anoche dormí solo cuatro horas.",
+   "r": "",
+   "alt": [
+    "Anoche solo dormí cuatro horas.",
+    "Esta noche he dormido solo cuatro horas.",
+    "Anoche dormí solo 4 horas.",
+    "Anoche solo dormí 4 horas."
+   ]
+  },
+  {
+   "n": 899,
+   "t": "¿Otra vez? ¿Qué pasó?",
+   "r": "",
+   "alt": [
+    "¿De nuevo? ¿Qué pasó?",
+    "¿Otra vez? ¿Qué ha pasado?"
+   ]
+  },
+  {
+   "n": 900,
+   "t": "Me quedé viendo una serie hasta las tres.",
+   "r": "",
+   "alt": [
+    "Estuve viendo una serie hasta las tres.",
+    "Me quedé viendo una serie hasta las 3."
+   ]
+  },
+  {
+   "n": 901,
+   "t": "Deberías dejar el celular en la sala.",
+   "r": "",
+   "alt": [
+    "Deberías dejar el móvil en el salón.",
+    "Deberías dejar el móvil en la sala.",
+    "Deberías dejar el teléfono en la sala."
+   ]
+  },
+  {
+   "n": 902,
+   "t": "Buena idea. Voy a intentarlo esta noche.",
+   "r": "",
+   "alt": [
+    "Buena idea. Lo voy a intentar esta noche.",
+    "Buena idea. Esta noche lo intento.",
+    "Buena idea. Lo intentaré esta noche."
+   ]
+  },
+  {
+   "n": 903,
+   "t": "Este tiene dos habitaciones y un balcón.",
+   "r": "",
+   "alt": [
+    "Este tiene dos dormitorios y un balcón.",
+    "Este tiene dos cuartos y un balcón.",
+    "Este tiene 2 habitaciones y un balcón.",
+    "Este tiene dos habitaciones y una terraza."
+   ]
+  },
+  {
+   "n": 904,
+   "t": "Es más luminoso que el otro. ¿El alquiler es más alto?",
+   "r": "",
+   "alt": [
+    "Es más claro que el otro. ¿El alquiler es más alto?",
+    "Es más luminoso que el otro. ¿El alquiler es más caro?",
+    "Es más luminoso que el otro. ¿Es más alto el alquiler?",
+    "Es más luminoso que el otro. ¿La renta es más alta?"
+   ]
+  },
+  {
+   "n": 905,
+   "t": "Un poco, pero ya incluye internet.",
+   "r": "",
+   "alt": [
+    "Un poco, pero ya incluye el internet.",
+    "Un poco, pero internet ya está incluido."
+   ]
+  },
+  {
+   "n": 906,
+   "t": "¿Y el barrio es tranquilo por la noche?",
+   "r": "",
+   "alt": [
+    "¿Y el barrio es tranquilo de noche?",
+    "¿Y el barrio es tranquilo en la noche?",
+    "¿Y es tranquilo el barrio por la noche?"
+   ]
+  },
+  {
+   "n": 907,
+   "t": "Sí, mucho. Y el metro está a cinco minutos.",
+   "r": "",
+   "alt": [
+    "Sí, lo es. Y el metro está a cinco minutos.",
+    "Sí. Y el metro queda a cinco minutos.",
+    "Sí, mucho. Y el metro está a 5 minutos."
+   ]
+  },
+  {
+   "n": 908,
+   "t": "Me gusta mucho. ¿Puedo volver mañana con mi madre?",
+   "r": "",
+   "alt": [
+    "Me gusta mucho. ¿Puedo volver mañana con mi mamá?",
+    "Me gustó mucho. ¿Puedo volver mañana con mi madre?",
+    "Me gustó mucho. ¿Puedo volver mañana con mi mamá?",
+    "Me ha gustado mucho. ¿Puedo volver mañana con mi madre?"
+   ]
+  },
+  {
+   "n": 909,
+   "t": "¿Por qué sonríes tanto?",
+   "r": "",
+   "alt": [
+    "¿Por qué estás sonriendo tanto?"
+   ]
+  },
+  {
+   "n": 910,
+   "t": "¡Mi madre aprobó el examen de conducir!",
+   "r": "",
+   "alt": [
+    "¡Mi mamá aprobó el examen de conducir!",
+    "¡Mi madre aprobó el examen de manejo!",
+    "¡Mi mamá pasó el examen de manejo!",
+    "¡Mi madre ha aprobado el examen de conducir!"
+   ]
+  },
+  {
+   "n": 911,
+   "t": "¡Qué bien! ¿Fue su primer intento?",
+   "r": "",
+   "alt": [
+    "¡Qué bueno! ¿Fue su primer intento?",
+    "¡Genial! ¿Fue su primer intento?",
+    "¡Qué bien! ¿Era su primer intento?"
+   ]
+  },
+  {
+   "n": 912,
+   "t": "No, fue el quinto. Nunca se rindió.",
+   "r": "",
+   "alt": [
+    "No, fue el quinto. Ella nunca se rindió.",
+    "No, el quinto. Nunca se rindió.",
+    "No, fue el quinto. Nunca se dio por vencida."
+   ]
+  },
+  {
+   "n": 913,
+   "t": "¿Y a dónde quiere ir primero?",
+   "r": "",
+   "alt": [
+    "¿Y adónde quiere ir primero?",
+    "¿Y dónde quiere ir primero?",
+    "¿Y a dónde quiere ir ella primero?"
+   ]
+  },
+  {
+   "n": 914,
+   "t": "Dijo que mañana me va a llevar al trabajo.",
+   "r": "",
+   "alt": [
+    "Ella dijo que mañana me va a llevar al trabajo.",
+    "Dijo que me va a llevar al trabajo mañana.",
+    "Dice que mañana me lleva al trabajo.",
+    "Dijo que mañana me llevará al trabajo."
+   ]
+  },
+  {
+   "n": 915,
+   "t": "Si pudieras vivir en cualquier lugar, ¿dónde sería?",
+   "r": "",
+   "alt": [
+    "Si pudieras vivir en cualquier lugar, ¿dónde vivirías?",
+    "Si pudieras vivir en cualquier sitio, ¿dónde sería?",
+    "Si pudieses vivir en cualquier lugar, ¿dónde sería?"
+   ]
+  },
+  {
+   "n": 916,
+   "t": "Cerca del mar, aunque ganara menos.",
+   "r": "",
+   "alt": [
+    "Cerca del mar, aunque ganase menos.",
+    "Cerca del mar, incluso si ganara menos."
+   ]
+  },
+  {
+   "n": 917,
+   "t": "¿Y qué es lo que más extrañarías?",
+   "r": "",
+   "alt": [
+    "¿Y qué extrañarías más?",
+    "¿Y qué echarías más de menos?",
+    "¿Y qué es lo que más echarías de menos?"
+   ]
+  },
+  {
+   "n": 918,
+   "t": "A mis amigos, pero creo que irían a visitarme.",
+   "r": "",
+   "alt": [
+    "A mis amigos, pero creo que vendrían a visitarme.",
+    "A mis amigos, pero creo que irían a verme.",
+    "A los amigos, pero creo que irían a visitarme."
+   ]
+  },
+  {
+   "n": 919,
+   "t": "Entonces, ¿por qué no te has ido todavía?",
+   "r": "",
+   "alt": [
+    "Entonces, ¿por qué todavía no te has ido?",
+    "Entonces, ¿por qué aún no te has ido?",
+    "Entonces, ¿por qué no te fuiste todavía?"
+   ]
+  },
+  {
+   "n": 920,
+   "t": "Buena pregunta. Creo que estaba esperando que alguien me lo preguntara.",
+   "r": "",
+   "alt": [
+    "Buena pregunta. Creo que estaba esperando a que alguien me lo preguntara.",
+    "Buena pregunta. Creo que esperaba que alguien me lo preguntara.",
+    "Buena pregunta. Creo que estaba esperando que alguien preguntara."
+   ]
+  },
+  {
+   "n": 921,
+   "t": "¡Buenos días! ¿Tienes sueño?",
+   "r": "",
+   "alt": [
+    "¡Buen día! ¿Tienes sueño?"
+   ]
+  },
+  {
+   "n": 922,
+   "t": "Sí, mamá.",
+   "r": "",
+   "alt": [
+    "Sí, mami."
+   ]
+  },
+  {
+   "n": 923,
+   "t": "¿Quieres leche o agua?",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 924,
+   "t": "Leche, por favor.",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 925,
+   "t": "¿Dónde está tu zapato?",
+   "r": "",
+   "alt": []
+  },
+  {
+   "n": 926,
+   "t": "¡En mi pie!",
+   "r": "",
+   "alt": [
+    "¡En el pie!"
+   ]
+  },
+  {
+   "n": 927,
+   "t": "¿Qué animal soy?",
+   "r": "",
+   "alt": [
+    "¿Qué animal soy yo?"
+   ]
+  },
+  {
+   "n": 928,
+   "t": "¿Eres grande?",
+   "r": "",
+   "alt": [
+    "¿Tú eres grande?"
+   ]
+  },
+  {
+   "n": 929,
+   "t": "¡No! Soy pequeño y verde.",
+   "r": "",
+   "alt": [
+    "¡No! Soy verde y pequeño."
+   ]
+  },
+  {
+   "n": 930,
+   "t": "¡Eres un sapo!",
+   "r": "",
+   "alt": [
+    "¡Eres una rana!",
+    "¡Tú eres un sapo!"
+   ]
+  },
+  {
+   "n": 931,
+   "t": "¡Sí! ¡Adivinaste!",
+   "r": "",
+   "alt": [
+    "¡Sí! ¡Acertaste!",
+    "¡Eso! ¡Acertaste!",
+    "¡Eso es! ¡Has acertado!",
+    "¡Muy bien! ¡Adivinaste!"
+   ]
+  },
+  {
+   "n": 932,
+   "t": "¡Yupi! ¡Ahora me toca a mí!",
+   "r": "",
+   "alt": [
+    "¡Bien! ¡Ahora me toca a mí!",
+    "¡Viva! ¡Ahora me toca a mí!",
+    "¡Yupi! ¡Ahora yo!",
+    "¡Yupi! ¡Ahora es mi turno!"
+   ]
+  },
+  {
+   "n": 933,
+   "t": "¡Hola! ¿Quieres jugar en el columpio?",
+   "r": "",
+   "alt": [
+    "¡Hola! ¿Quieres jugar en los columpios?",
+    "¡Hola! ¿Quieres ir al columpio?",
+    "¡Hola! ¿Quieres columpiarte?"
+   ]
+  },
+  {
+   "n": 934,
+   "t": "¡Sí! ¿Me empujas?",
+   "r": "",
+   "alt": [
+    "¡Sí, quiero! ¿Me empujas?",
+    "¡Quiero! ¿Me empujas?"
+   ]
+  },
+  {
+   "n": 935,
+   "t": "¡Claro! ¿Vas muy alto?",
+   "r": "",
+   "alt": [
+    "¡Claro! ¿Está muy alto?",
+    "¡Claro! ¿Vas demasiado alto?",
+    "¡Claro! ¿Está demasiado alto?"
+   ]
+  },
+  {
+   "n": 936,
+   "t": "¡No, es muy divertido!",
+   "r": "",
+   "alt": [
+    "¡No, está muy divertido!",
+    "¡No, es divertidísimo!"
+   ]
+  },
+  {
+   "n": 937,
+   "t": "¿Después me empujas tú?",
+   "r": "",
+   "alt": [
+    "¿Luego me empujas tú?",
+    "¿Después me empujas a mí?",
+    "¿Después me empujas?"
+   ]
+  },
+  {
+   "n": 938,
+   "t": "¡Sí, ahora te toca a ti!",
+   "r": "",
+   "alt": [
+    "¡Sí, ahora es tu turno!",
+    "¡Sí, ahora te toca!"
+   ]
+  },
+  {
+   "n": 939,
+   "t": "¿Hoy me cuentas tú un cuento?",
+   "r": "",
+   "alt": [
+    "¿Hoy me cuentas un cuento?",
+    "¿Hoy me cuentas una historia?",
+    "¿Me cuentas un cuento hoy?"
+   ]
+  },
+  {
+   "n": 940,
+   "t": "¡Sí! Había una vez un león al que le encantaba bailar.",
+   "r": "",
+   "alt": [
+    "¡Sí! Érase una vez un león al que le encantaba bailar.",
+    "¡Sí! Había una vez un león que adoraba bailar.",
+    "¡Claro! Había una vez un león al que le encantaba bailar."
+   ]
+  },
+  {
+   "n": 941,
+   "t": "¿Y con quién bailaba?",
+   "r": "",
+   "alt": [
+    "¿Y él con quién bailaba?"
+   ]
+  },
+  {
+   "n": 942,
+   "t": "Con un mono que tocaba el tambor.",
+   "r": "",
+   "alt": [
+    "Con un mono que tocaba un tambor."
+   ]
+  },
+  {
+   "n": 943,
+   "t": "¡Qué divertido! ¿Y cómo termina el cuento?",
+   "r": "",
+   "alt": [
+    "¡Qué divertido! ¿Y cómo termina la historia?",
+    "¡Qué divertido! ¿Y cómo acaba el cuento?"
+   ]
+  },
+  {
+   "n": 944,
+   "t": "Todos bailan hasta que sale la luna.",
+   "r": "",
+   "alt": [
+    "Todos bailan hasta que aparece la luna."
+   ]
+  }
+ ],
+ "dicas": {
+  "a1-0": "Buenos días vai até a hora do almoço; depois vêm buenas tardes e buenas noches, sempre no plural. Em parte da América Latina também se ouve buen día. O h de hola é mudo.",
+  "a1-1": "Me llamo funciona como \"eu me chamo\". Falso amigo na hora do cadastro: apellido é sobrenome. O nosso apelido se diz apodo.",
+  "a1-2": "Se alguém disser que a comida está exquisita, é elogio: quer dizer deliciosa. Outro falso amigo na mesa: vaso é copo, e copa é taça.",
+  "a1-3": "Com desconhecidos, usted soa mais educado: ¿habla portugués? Com jovens e amigos, use tú: ¿hablas? Disculpe serve para chamar a atenção; para passar, também se diz con permiso ou perdón.",
+  "a1-4": "Antes de um nome, uno vira un ou una: un café, una mesa. Já dos não muda de gênero: dos hijos, dos amigas. Diga tres sem encaixar um i: nada de \"treis\".",
+  "a1-5": "Compare sete e siete, nove e nueve: o e e o o do português muitas vezes viram ie e ue em espanhol. Acontece também em tiempo, bueno e puerta. O ch de ocho soa \"tch\".",
+  "a1-6": "O possessivo vem sem artigo: mi madre, nunca \"la mi madre\". Mi serve para os dois gêneros. Hijos pode incluir filhos e filhas; o h é mudo e o j sai raspando na garganta.",
+  "a1-7": "Mañana é amanhã e também manhã: mañana por la mañana é amanhã de manhã. A pergunta é no singular, ¿qué hora es?, mas a resposta varia: es la una, son las dos.",
+  "a1-8": "Com gustar, a coisa é o sujeito, como em \"me agrada\": me gusta la música, me gustan los gatos. Não se diz \"yo gusto de\". E o artigo é obrigatório: me gusta el café.",
+  "a1-9": "Para como você está, use estar, igual ao português. O adjetivo concorda com quem fala: cansado ou cansada, enfermo ou enferma. Feliz não muda. ¿Qué tal? é um cumprimento informal.",
+  "k1-0": "Pez é o peixe vivo, nadando. No prato ele vira pescado! Em perro, faça a língua tremer como um motorzinho: rrrr.",
+  "k1-1": "Cuidado com a pegadinha: rojo parece roxo, mas é vermelho! O roxo em espanhol se chama morado.",
+  "k1-2": "O h de huevo é mudo, não faz som nenhum. A banana é plátano na Espanha, e em muitos países da América também se chama banana.",
+  "k1-3": "Em mamá, papá e bebé, a força fica no finalzinho: ma-MÁ, pa-PÁ, be-BÉ. O risquinho em cima da letra mostra onde falar mais forte.",
+  "k1-4": "Fale dos e tres bem curtinhos, sem colocar um i escondido: não é \"dois\" nem \"treis\". Conte nos dedos em voz alta!",
+  "k1-5": "O j de ojo e oreja sai lá da garganta, como quando a gente sopra para embaçar o espelho, só que mais forte. E é la mano: mesmo acabando com o, usa la.",
+  "k1-6": "A árvore é menina em português, mas menino em espanhol: el árbol! E lluvia começa com dois L, que juntos fazem um som só.",
+  "k1-7": "Carro é coche na Espanha. Em muitos países da América as crianças falam carro ou auto. O ch de coche faz \"tch\", como em tchau.",
+  "a2-0": "Dia da semana é masculino e vai sem \"em\": el lunes é na segunda-feira, los lunes é toda segunda. Lunes, no singular e no plural, é igual; só o artigo muda.",
+  "a2-1": "Falso amigo: propina é gorjeta, nada ilegal. Amendoim é cacahuete na Espanha, cacahuate no México e maní em boa parte da América do Sul. Mulher diz soy alérgica.",
+  "a2-2": "Na Espanha, coger el autobús é pegar o ônibus. No México e na Argentina, entre outros, coger é vulgar: prefira tomar, que funciona em qualquer país.",
+  "a2-3": "Vi e fui funcionam como em português. Já nunca he estado usa haber + particípio, para experiências de vida até hoje. Na América Latina também se ouve muito nunca estuve.",
+  "a2-4": "Falsos amigos no provador: largo é comprido, e o nosso largo é ancho. Me queda grande é o jeito natural de dizer que a roupa ficou grande.",
+  "a2-5": "Doler funciona como gustar: me duele la cabeza, me duelen los pies. Atenção: embarazada é grávida, não envergonhada. Na Espanha, constipado é resfriado.",
+  "a2-6": "O futuro do dia a dia pede a preposição a: voy a estudiar, vas a hacer. Brasileiro costuma esquecer esse a. O presente também serve: te llamo más tarde.",
+  "a2-7": "Falso amigo no trabalho: oficina é escritório, e a oficina mecânica é taller. Já escritorio costuma ser a mesa de trabalho.",
+  "k2-0": "Em espanhol, a pergunta tem um sinal no fim e outro de cabeça para baixo no começo: ¿Dónde está el conejo? Assim você já sabe que é pergunta antes de ler!",
+  "k2-1": "Em espanhol a gente não está com fome, a gente tem fome: tengo hambre. Com sede é igual: tengo sed. E um montão de bananas pede gustan: me gustan los plátanos.",
+  "k2-2": "Quando a encontra el, os dois se juntam e viram al: ¿Puedo ir al baño? Escola é escuela, e na Espanha as crianças também dizem cole.",
+  "k2-3": "Jugar quer dizer jogar e também brincar. E sabe o que é brincar em espanhol? É pular!",
+  "k2-4": "Mi serve para meu e para minha: mi papá, mi mamá, mi familia. Quiero a mi familia não é querer uma coisa: é amar!",
+  "a3-0": "Palavras em -aje são masculinas em espanhol: el viaje, el mensaje, el paisaje, el equipaje. Por isso, un viaje increíble e nunca \"una viaje\".",
+  "a3-1": "Hipótese: si + tuviera (ou tuviese) + revisaría. Não use condicional depois de si: \"si tendría\" é erro. Antes de que pede subjuntivo: antes de que termine.",
+  "a3-2": "Perceber, no sentido de notar, é darse cuenta de: no me di cuenta. O pronome muda com a pessoa: me doy, te das, se da cuenta. Não esqueça o de antes do que foi notado.",
+  "a3-3": "Sentir falta é extrañar na América Latina e echar de menos na Espanha. Com pessoas, use a: extraño a mis amigos. E extraño como adjetivo é estranho.",
+  "a3-4": "Para \"deveria ter sido\", o auxiliar é haber, não tener: debería haber sido. O mesmo vale em podría haber dicho e tendría que haber avisado.",
+  "a3-5": "Mas tem duas traduções: pero acrescenta uma ressalva; sino corrige uma negação: no es la cantidad, sino la constancia. Costumar é soler: suelo, solía.",
+  "k3-0": "Lo é a palavrinha que fica no lugar do gato: lo busqué quer dizer \"eu procurei ele\". Assim a gente não precisa repetir gato toda hora.",
+  "k3-1": "Almofada do sofá é cojín. Almohada parece almofada, mas é o travesseiro da cama! O bolo pode ser pastel, tarta ou torta, dependendo do país.",
+  "k3-2": "Na Espanha e em vários países da América, quem busca o dente debaixo do travesseiro é um ratinho: o Ratoncito Pérez! Se me cayó quer dizer que caiu de mim.",
+  "k3-3": "Hoja é folha: a da planta e também a do caderno. O h fica quietinho e o j raspa na garganta. Cuando crezca quer dizer \"quando crescer\".",
+  "a3-6": "Na América Latina, fale com o público usando ustedes: si recuerdan. Na Espanha, entre conhecidos, é vosotros: si recordáis. Esta, sozinho, não leva acento.",
+  "a3-7": "Volver atrás é voltar atrás. Ahorrar é economizar. Duda parece dúvida e é mesmo: entiendo tu duda.",
+  "a3-8": "No e-mail formal, use le: le escribo, le adjunto. A más tardar el viernes é no máximo até sexta. Quedo a su disposición fecha bem a mensagem.",
+  "a3-9": "De lo que esperaba é do que eu esperava: não esqueça o lo. Descuento é desconto. Em pensarlo, o lo vem colado no verbo.",
+  "a3-10": "Cuanto más..., más... é o nosso quanto mais..., mais.... Repasar é revisar a matéria. Sendero é trilha.",
+  "a3-11": "Depois de le agradecería que, use o passado do subjuntivo: resolviera. Pedir é também fazer um pedido de compra: el que pedí.",
+  "a1-10": "Pollo é o frango. O ll soa como um “i” forte, ou “j” em muitos lugares. Tengo hambre: em espanhol também se “tem” fome.",
+  "a1-11": "Derecha é direita, mas derecho pode ser “reto” na América Latina. Ouça bem a última vogal antes de virar!",
+  "a1-12": "Os dias não têm “feira”: lunes, martes, miércoles, jueves, viernes. Para dizer “na segunda”, use el lunes, sem preposição.",
+  "a1-13": "Habitación é quarto. Cuarto também existe e aparece muito na América Latina. Ducha é o chuveiro; no México se diz regadera.",
+  "k1-8": "Cerdo é porco. Em alguns países se diz chancho ou puerco. É o mesmo bicho!",
+  "k1-9": "Sombrero vem de sombra. É um chapéu que faz sombra no rosto.",
+  "a2-8": "Na Espanha se diz facturar la maleta; no México, documentar; em outros países, despachar. Retrasado é atrasado, mas use só para voos e trens: para pessoas pode ofender.",
+  "a2-9": "Vaso em espanhol é copo, e plato é prato. Lavar los platos é lavar a louça toda.",
+  "a2-10": "Com o tempo se usa hacer: hace frío, hace calor, hace sol. É “faz frio”, como no português.",
+  "a2-11": "Ao atender, diz-se ¿diga? na Espanha, ¿bueno? no México e ¿aló? em vários países. Despacio é devagar.",
+  "a2-12": "Cebolla soa “se-bô-ia”. Falta concorda com o que falta: falta sal, faltan dos huevos.",
+  "a2-13": "Mayor serve para idade: mayor que yo é mais velho do que eu. Mais novo é menor. Falso amigo: apellido é sobrenome, não apelido.",
+  "k2-5": "Mariposa é borboleta em espanhol. Bonito, não é?",
+  "k2-6": "Sueño quer dizer sono e também sonho. Tengo sueño é “estou com sono”.",
+  "a3-12": "Empezar a pede sempre o a: empecé a apagar. Computadora é da América Latina; na Espanha se diz ordenador.",
+  "a3-13": "Darse cuenta de é perceber: me di cuenta. Falso amigo: realizar em espanhol é fazer, não perceber.",
+  "k3-4": "Ruido é barulho. E galletas são biscoitos, não galhetas.",
+  "k3-5": "Pipa em espanhol é cachimbo ou semente. A pipa de voar é cometa. No México, papalote.",
+  "a1-14": "Me da igual é o nosso tanto faz. Se um amigo perguntar aonde você quer ir, soa mais simpático dizer donde tú quieras.",
+  "a1-15": "O lo no fim de escríbalo é o nosso isso: escreva isso. Com um amigo, troque o a por e: escríbelo.",
+  "a1-16": "Presente é regalo, e regalar é dar de presente. Ao pedir para abrir, não esqueça o lo: ¿puedo abrirlo?",
+  "a1-17": "Para desejar uma boa noite de sono, comece com que: que duermas bien, que descanses. É como dizer “espero que você durma bem”.",
+  "a1-18": "Cien é o cem redondo: cien personas. De 101 a 199 ele vira ciento: ciento uno, ciento veinte.",
+  "a1-19": "Capriche no ñ de años, que é o nosso nh. Com n simples a palavra muda para ano, que em espanhol é ânus.",
+  "a1-20": "Os nomes vêm dos planetas: martes é Marte, miércoles é Mercúrio e jueves é Júpiter. Pensar neles ajuda a não trocar terça por quarta.",
+  "a1-21": "Na Espanha se diz por la mañana e por la noche; em muitos países da América, en la mañana e en la noche. As duas formas são entendidas em todo lugar.",
+  "a1-22": "Se nunca vem antes do verbo, não use no: nunca tomo café. Se vem depois, o no aparece: no tomo café nunca.",
+  "a1-23": "Tomar café da manhã é um verbo só: desayunar. ¿Qué desayunas? é a pergunta mais natural para saber o que alguém come de manhã.",
+  "a1-24": "Em espanhol a palavra chefe muda: el jefe para homem, la jefa para mulher. O j raspa na garganta nas duas.",
+  "a1-25": "Para o transporte, use en onde o português usa de: voy en bicicleta, vuelvo en metro. A pé fica igual ao português: a pie.",
+  "a1-26": "Falso amigo: gracioso em espanhol é engraçado, quem faz a gente rir. Em vários países da América também se diz chistoso.",
+  "a1-27": "Óculos muda de nome: gafas na Espanha e na Colômbia, lentes no México, anteojos na Argentina. Gafas é feminino, por isso las encontré.",
+  "a1-28": "Estás en tu casa é um jeito carinhoso de dizer fique à vontade. Com mais cerimônia, diga está en su casa.",
+  "a1-29": "Batata é papa na América Latina e patata na Espanha. O acento faz diferença: papa é batata, papá é papai.",
+  "a1-30": "Cor é palavra masculina em espanhol: el color. Por isso se pede otro color, com o no fim de otro.",
+  "a1-31": "Dirigir carro é conducir ou, em boa parte da América, manejar. Dirigir em espanhol é comandar: dirigir una empresa.",
+  "a1-32": "Cuidado: tirar una foto em espanhol é jogar a foto fora. Para fotografar, diga tomar, sacar ou, na Espanha, hacer una foto.",
+  "a1-33": "Costas é la espalda, no singular: me duele la espalda. Já costa, em espanhol, é o litoral.",
+  "a1-34": "Na língua escrita, internet costuma ir sem artigo: internet está lento. Na fala da América também se ouve muito el internet.",
+  "a1-35": "Te é você. Antes do verbo fica solto, te espero; depois de um verbo como ver, vai grudado: verte.",
+  "a2-14": "Dinheiro trocado é cambio ou suelto. O troco que você recebe de volta é la vuelta na Espanha e el vuelto em boa parte da América.",
+  "a2-15": "Em espanhol se diz me corto el pelo mesmo quando quem corta é o cabeleireiro. O me de cortarme mostra que o cabelo é seu.",
+  "a2-16": "Torneira é grifo na Espanha, llave em boa parte da América e canilla na Argentina. No Peru, grifo é posto de gasolina!",
+  "a2-17": "Falso amigo: bolso é bolsa de mão. O bolso da calça, do casaco ou da mochila é bolsillo.",
+  "a2-18": "Em espanhol, é comum dizer que a coisa dá medo: me da miedo la oscuridad. No passado: me daba miedo.",
+  "a2-19": "Com ir e volver, o destino leva a, não para: fuimos a la playa, volver a casa.",
+  "a2-20": "Despertador e telefone não tocam, eles soam: sonó el despertador. Tocar é encostar em algo ou tocar um instrumento.",
+  "a2-21": "Probar, com b, vale para provar comida e para experimentar roupa. Na mesa, ¿quieres probar? é um convite para dar uma garfada.",
+  "a2-22": "Na comparação, use só que: más tranquilo que el mío. O nosso “do que” vira um que simples.",
+  "a2-23": "Personaje é masculino mesmo quando se fala de uma mulher: ella es mi personaje favorito.",
+  "a2-24": "La mañana também cobre a madrugada: las tres de la mañana são as três da madrugada. Las tres de la madrugada também está certo.",
+  "a2-25": "Quando o verbo cai sobre uma pessoa, entra um a antes do nome: invitar a Julia. Com coisas, não: llevo la fruta.",
+  "a2-26": "Mesmo com um monte de peças, roupa fica no singular: lavar la ropa, doblar la ropa. O plural las ropas soa estranho.",
+  "a2-27": "A conta do restaurante é la cuenta. A de luz é la factura ou el recibo na Espanha; em vários países da América também é la cuenta.",
+  "a2-28": "Deberías aconselha com delicadeza: deberías descansar. Debes descansar soa bem mais forte, quase uma ordem.",
+  "a2-29": "Errar, no dia a dia, é equivocarse: me equivoqué é eu errei. O verbo errar existe, mas se usa bem menos.",
+  "a2-30": "Passar na prova é aprobar: aprobé el examen. Ser reprovado é reprobar em boa parte da América e suspender na Espanha.",
+  "a2-31": "Carrera é corrida, mas também carreira e curso de faculdade. O verbo ajuda: correr una carrera, estudiar una carrera.",
+  "a2-32": "Outro dispensa o um: otra vez, otro café. “Una otra” não existe em espanhol.",
+  "a2-33": "A menudo quer dizer com frequência e não tem nada a ver com miúdo. Na América também se diz seguido: vernos más seguido.",
+  "a2-34": "O le já avisa que é para alguém, mesmo quando o nome aparece na frase: vamos a hacerle una fiesta a Alex. Essa repetição é normal.",
+  "a2-35": "Dentro de cinco años é daqui a cinco anos. Para trás no tempo, use hace: hace cinco años é cinco anos atrás.",
+  "a2-36": "Olvidarse pede de: me olvidé del horno. Sem o me, o de também some: olvidé el horno.",
+  "a2-37": "Reclamar da comida ou do serviço é quejarse: iba a quejarme. Reclamar em espanhol é mais exigir um direito, como um reembolso.",
+  "a2-38": "Paraguas termina em s, mas é um só: el paraguas, los paraguas. O nome vem de parar as águas.",
+  "a2-39": "Volver a mais outro verbo quer dizer fazer de novo: volvió a llamar é ligou de novo. Procurar alguém pelo telefone é preguntar por.",
+  "a2-40": "Tocar instrumento pede artigo: toca el piano, toca la guitarra. Em português a gente diz só toca piano.",
+  "a2-41": "Jugar pede a e artigo: jugar a las cartas, jugar al ajedrez. Em vários países da América se diz também jugar cartas.",
+  "a2-42": "Collar é a coleira do cachorro e também o colar do pescoço da gente. O contexto mostra qual é.",
+  "a2-43": "Celular é a palavra da América Latina; na Espanha se diz móvil. O verbo atender é contestar: contestó el taxista.",
+  "a2-44": "Aula, no sentido de lição, é clase: una clase de baile. Aula em espanhol é a sala onde a aula acontece.",
+  "a2-45": "Primero perde o o antes de palavra masculina no singular: el primer día. No feminino fica inteiro: la primera semana.",
+  "a2-46": "A propósito é o nosso de propósito: lo hizo a propósito. No começo da frase, serve para dizer por falar nisso.",
+  "a2-47": "La gente são as pessoas, não nós: mucha gente entra. Para o nosso “a gente vai”, diga nosotros vamos ou só vamos.",
+  "a2-48": "Ao fazer planos, use o presente depois de si: si llueve, si hace sol. O nosso “se chover, se fizer” não se usa assim em espanhol de hoje.",
+  "a2-49": "Andar de prédio é piso: vivo en el quinto piso. Na Espanha, piso também é apartamento.",
+  "a2-50": "Postar é publicar ou subir: subí una foto. Em espanhol a foto sobe para a internet.",
+  "a2-51": "Decía e volvería levam acento no í, que não aparece em dizia e voltaria. Ele mostra onde cai a força da palavra.",
+  "a2-52": "Sesenta (60) e setenta (70) quase se confundem no ouvido. Guarde assim: setenta tem o t de siete.",
+  "a2-53": "Al revés serve para a roupa do avesso, de trás para a frente e para tudo o que está ao contrário.",
+  "a3-14": "Pedir para alguém fazer algo é pedir que, com o verbo em outra forma: le pido que revise, te pido que vengas. “Pedir para revisar” soa brasileiro.",
+  "a3-15": "Vontade, no sentido de querer, é ganas, no plural: con ganas de mejorar, tengo ganas de dormir. Já voluntad costuma ser força de vontade ou intenção.",
+  "a3-16": "Cuidar de uma tarefa é encargarse de: me encargo de tres proyectos. Cuidar fica para pessoas, bichos, plantas e objetos.",
+  "a3-17": "Discutir em espanhol costuma soar como bater boca. Para uma conversa tranquila sobre um tema, prefira hablar de.",
+  "a3-18": "Em se le olvidó, é como se o esquecimento acontecesse com a pessoa. Se me olvidó soa menos culpado que olvidé.",
+  "a3-19": "Falso amigo na cozinha: salsa é molho. A salsinha se chama perejil.",
+  "a3-20": "Gaveta é cajón em quase todos os países. A palavra gaveta também existe, mas só se ouve em alguns lugares.",
+  "a3-21": "Armarse de valor é tomar coragem. Coraje também é coragem, mas no México me da coraje quer dizer me dá raiva.",
+  "a3-22": "Ser contra se diz com estar: estoy en contra de gastar tanto. Ser a favor é estar a favor.",
+  "a3-23": "Falso amigo: apenas é mal, quase não. Apenas se hablaban é mal se falavam. Para o nosso apenas, use solo.",
+  "a3-24": "Discordar é no estar de acuerdo. Discrepar também existe, mas soa mais formal, de debate ou de texto escrito.",
+  "a3-25": "Borrador é rascunho e também apagador. Borrar é apagar o que está escrito; apagar é desligar a luz ou o fogo.",
+  "a3-26": "Fila se entende em todo lugar. Na Espanha é mais comum cola: hacer cola. Cola também é cauda e cola de colar.",
+  "a3-27": "Remédio de farmácia é medicamento ou medicina. Remedio existe, mas lembra receita caseira ou solução para um problema.",
+  "a3-28": "Haver, no sentido de existir, não vai para o plural: habría menos ruido, había tres coches.",
+  "a3-29": "Chegar perto é acercarse: nadie se acercaba. O contrário é alejarse, ir para longe.",
+  "a3-30": "Show de música é concierto; na Argentina, também recital. A palavra show existe em espanhol e se ouve muito na América Latina.",
+  "a3-31": "Colo depende da cena: o gato fica en el regazo, e a criança vai en brazos.",
+  "a3-32": "Dizer sim e dizer não levam que no meio: decir que sí, decir que no. Também se ouve sem o que, mas com ele soa mais natural.",
+  "a3-33": "Mi yo de veinte años é o meu eu de vinte anos. Dá para imaginar também mi yo del futuro.",
+  "a3-34": "Metade pede artigo: la mitad de los problemas. Dizer só mitad, como a gente faz em português, soa incompleto.",
+  "a3-35": "Piada que se conta é chiste: contar un chiste. Broma é brincadeira: hacer una broma, lo dije en broma.",
+  "k1-10": "Televisión é uma palavra comprida, então muita criança fala só la tele!",
+  "k1-11": "O j de jabón é bem soprado, parecido com o r de rato: ja-BÓN! Fale três vezes e lave as mãos.",
+  "k1-12": "Tijeras é uma tesoura só, mas o nome vem com s porque ela tem duas lâminas. Zás, zás!",
+  "k1-13": "Nueve é nove, e nuevo é novo. Só a última letra muda. Escute bem!",
+  "k1-14": "Morango é fresa. Na Argentina e no Chile ele ganha outro nome: frutilla!",
+  "k1-15": "Dançar é bailar. Pense num baile: no baile todo mundo vai bailar!",
+  "k1-16": "Menina diz enojada e enferma. Menino diz enojado e enfermo. Feliz e triste servem para todo mundo!",
+  "k1-17": "Helado parece gelado, e é geladinho mesmo: é o sorvete!",
+  "k1-18": "Pegadinha: lagarta em espanhol é a fêmea do lagarto! A lagarta que vira borboleta se chama oruga.",
+  "k1-19": "Arcoíris é uma palavra só, tudo grudadinho. Fale bem forte o í: ar-co-Í-ris!",
+  "k1-20": "Camión é caminhão. Mas no México as crianças também vão para a escola de camión: lá, ele é o ônibus!",
+  "k1-21": "A ponte virou menino: el puente! Atravesse el puente e chegue ao castillo.",
+  "k1-22": "Pegadinha: polvo em espanhol é poeira! O bicho de oito braços se chama pulpo.",
+  "k1-23": "Mono é macaco. E na Espanha, quando uma coisa é fofinha, dizem: ¡qué mono!",
+  "k1-24": "Fogo é fuego e osso é hueso. Viu? O o virou ue nos dois!",
+  "k1-25": "O h de cohete não faz barulho: co-E-te. Quem faz barulho é o foguete!",
+  "k1-26": "Guitarra é também o nosso violão. A que liga na tomada é guitarra eléctrica.",
+  "k2-7": "Abuela é avó, e abuelita é um jeito bem carinhoso de chamar a vovó.",
+  "k2-8": "A barriga tem apelidos: panza no México e na Argentina, tripa na Espanha. Barriga também vale!",
+  "k2-9": "Sapato apertado? Diga que ele aperta você: me aprieta el zapato. Ai, ai, ai!",
+  "k2-10": "Contigo é com você, e conmigo é comigo. Convide alguém: ¿juegas conmigo?",
+  "k2-11": "Brinquedo é juguete. Ele vem de jugar, que é brincar!",
+  "k2-12": "Uma música para cantar é una canción. Escolha a sua: ¡me encanta esta canción!",
+  "k2-13": "Na hora do bolo, muitas crianças cantam Cumpleaños feliz. No México também cantam Las mañanitas!",
+  "k2-14": "Quando cai um montão de chuva, dizem ¡llueve a cántaros! Cántaros são jarros. Imagine jarros de água caindo do céu!",
+  "k2-15": "Janela é ventana. A janelinha do trem e do avião é ventanilla. É do vento que vem o nome!",
+  "k2-16": "Para dizer mais, use más: más grande é maior, más pequeño é menor. Compare os seus brinquedos!",
+  "k2-17": "Areia é arena, com n no meio: a-RE-na. Dá para fazer un castillo de arena bem alto!",
+  "k3-6": "A meia virou menino: un calcetín azul y otro amarillo. Em alguns países ela se chama media.",
+  "k3-7": "Bolha é burbuja. Sopre o j com força: bur-BU-ja! Parece que sai uma bolha da boca.",
+  "k3-8": "Recreio é recreo, sem i: re-CRE-o. É a hora de dividir um sándwich com um amigo!",
+  "k3-9": "Um caracol, dois caracoles! Para falar de muitos, ponha es no fim. Com sol é igual: soles.",
+  "k3-10": "Se comió quer dizer que a vaca comeu tudinho. Não sobrou nem um pedaço do chapéu!",
+  "k3-11": "Correr atrás de alguém é correr detrás de. Detrás começa com d, não esqueça!",
+  "k3-12": "Neto é nieto e neta é nieta. Um i pequenininho entrou na palavra!",
+  "k3-13": "Panela é olla, com dois L e sem H: fale Ó-ia. Com um L só e um H na frente, hola é olá!",
+  "k3-14": "Nevera é geladeira e lembra neve! Em outros países ela se chama refrigerador ou heladera.",
+  "k3-15": "Pegadinha: billete é dinheiro de papel ou passagem. O bilhetinho escrito é una nota!",
+  "k3-16": "O gato faz miau nas duas línguas. Mas o cachorro faz guau e o galo faz quiquiriquí!",
+  "k3-17": "Calçar os sapatos é ponerse los zapatos. Tirar é quitarse. Imagine fazer isso com oito pés!"
+ },
+ "sons": [
+  {
+   "t": "As cinco vogais puras",
+   "i": [
+    {
+     "s": "a",
+     "r": "á",
+     "como": "Sempre aberta e clara, com ou sem acento. Não vira um a fechado antes de m ou n.",
+     "ex": "cama",
+     "pt": "cama"
+    },
+    {
+     "s": "e",
+     "r": "ê",
+     "como": "Fica entre ê e é, sempre curta. No fim da palavra continua e: nunca vira i.",
+     "ex": "leche",
+     "pt": "leite"
+    },
+    {
+     "s": "i",
+     "r": "i",
+     "como": "Igual ao i de vida. Não faz chiar o t nem o d que vem antes.",
+     "ex": "isla",
+     "pt": "ilha"
+    },
+    {
+     "s": "o",
+     "r": "ô",
+     "como": "Fica entre ô e ó, sempre curta. No fim da palavra continua o: nunca vira u.",
+     "ex": "libro",
+     "pt": "livro"
+    },
+    {
+     "s": "u",
+     "r": "u",
+     "como": "Igual ao u de uva, com os lábios bem arredondados.",
+     "ex": "luna",
+     "pt": "lua"
+    }
+   ]
+  },
+  {
+   "t": "Vogal com n: sem nasalizar",
+   "i": [
+    {
+     "s": "an",
+     "r": "á + n",
+     "como": "Não é ã. Diga a vogal limpa pela boca e só depois encoste a língua para o n.",
+     "ex": "pan",
+     "pt": "pão"
+    },
+    {
+     "s": "en",
+     "r": "ê + n",
+     "como": "Não é \"ẽi\", como em bem. O n final é pronunciado de verdade.",
+     "ex": "tren",
+     "pt": "trem"
+    },
+    {
+     "s": "in",
+     "r": "i + n",
+     "como": "Não é o im de fim em português: o i sai limpo e o n aparece no final.",
+     "ex": "jardín",
+     "pt": "jardim"
+    },
+    {
+     "s": "on",
+     "r": "ô + n",
+     "como": "Não é \"õ\" nem \"ão\". A palavra termina com a língua atrás dos dentes.",
+     "ex": "jabón",
+     "pt": "sabão"
+    },
+    {
+     "s": "un",
+     "r": "u + n",
+     "como": "Não é o um nasal do português: a boca não fecha e o n é claro.",
+     "ex": "atún",
+     "pt": "atum"
+    }
+   ]
+  },
+  {
+   "t": "J, G e H",
+   "i": [
+    {
+     "s": "j / ge / gi",
+     "r": "r raspado na garganta",
+     "como": "Parecido com o r forte de rato, porém mais raspado. Nunca é o j de janela.",
+     "ex": "ojo",
+     "pt": "olho"
+    },
+    {
+     "s": "ga / go / gu",
+     "r": "g de gato",
+     "como": "Som do nosso g de gato; entre vogais, fica mais suave.",
+     "ex": "gato",
+     "pt": "gato"
+    },
+    {
+     "s": "gue / gui",
+     "r": "g com u mudo",
+     "como": "O u só está ali para manter o som do g, como em guitarra no português.",
+     "ex": "guitarra",
+     "pt": "violão, guitarra"
+    },
+    {
+     "s": "güe / güi",
+     "r": "g com u falado",
+     "como": "Os dois pontinhos avisam que o u é pronunciado, como em pinguim.",
+     "ex": "pingüino",
+     "pt": "pinguim"
+    },
+    {
+     "s": "h",
+     "r": "mudo",
+     "como": "Não tem som nenhum. Leia como se a letra não existisse.",
+     "ex": "hola",
+     "pt": "olá"
+    }
+   ]
+  },
+  {
+   "t": "LL, Y, Ñ, CH e L final",
+   "i": [
+    {
+     "s": "ll / y",
+     "r": "i forte, quase dj",
+     "como": "Na maioria dos países, as duas letras soam igual. Em Buenos Aires e Montevidéu, soam como \"ch\" ou \"j\".",
+     "ex": "lluvia",
+     "pt": "chuva"
+    },
+    {
+     "s": "y no fim",
+     "r": "i",
+     "como": "No fim da palavra, ou sozinha quando significa e, a letra y soa como i.",
+     "ex": "hoy",
+     "pt": "hoje"
+    },
+    {
+     "s": "ñ",
+     "r": "nh",
+     "como": "É o nosso nh, com a língua bem encostada no céu da boca.",
+     "ex": "mañana",
+     "pt": "amanhã, manhã"
+    },
+    {
+     "s": "ch",
+     "r": "tch",
+     "como": "Sempre como em tchau. Nunca como o ch de chuva.",
+     "ex": "noche",
+     "pt": "noite"
+    },
+    {
+     "s": "l no fim",
+     "r": "l de verdade",
+     "como": "Encoste a ponta da língua atrás dos dentes, como em lua. Não vira u: não é \"sou\".",
+     "ex": "sol",
+     "pt": "sol"
+    }
+   ]
+  },
+  {
+   "t": "Os sons do R",
+   "i": [
+    {
+     "s": "r entre vogais",
+     "r": "um toque, como em caro",
+     "como": "A ponta da língua dá uma batida só, igual ao nosso r de caro.",
+     "ex": "pero",
+     "pt": "mas"
+    },
+    {
+     "s": "rr / r no começo",
+     "r": "vibração longa",
+     "como": "A ponta da língua treme várias vezes. Não use o r de garganta, que em espanhol lembra o j.",
+     "ex": "perro",
+     "pt": "cachorro"
+    },
+    {
+     "s": "r no fim",
+     "r": "ponta da língua, sem sopro",
+     "como": "Toque curto e claro. Não some e não vira o r soprado de muitos sotaques do Brasil.",
+     "ex": "flor",
+     "pt": "flor"
+    },
+    {
+     "s": "tr / dr",
+     "r": "consoante + um toque",
+     "como": "O mesmo r leve de caro, colado na consoante, como em três.",
+     "ex": "tres",
+     "pt": "três"
+    }
+   ]
+  },
+  {
+   "t": "Z, C, S, QU e X",
+   "i": [
+    {
+     "s": "z / ce / ci",
+     "r": "th de think ou s",
+     "como": "Em quase toda a Espanha, a língua fica entre os dentes. Na América Latina, soa como s. Os dois estão certos.",
+     "ex": "cinco",
+     "pt": "cinco"
+    },
+    {
+     "s": "s",
+     "r": "s de sapo",
+     "como": "Sempre como em sapo. Entre vogais não vira z: casa soa \"cassa\".",
+     "ex": "casa",
+     "pt": "casa"
+    },
+    {
+     "s": "ca / co / cu",
+     "r": "k",
+     "como": "O mesmo som do nosso c de casa.",
+     "ex": "comer",
+     "pt": "comer"
+    },
+    {
+     "s": "que / qui",
+     "r": "k com u mudo",
+     "como": "O u nunca é pronunciado: quiero soa \"kiero\".",
+     "ex": "quiero",
+     "pt": "eu quero"
+    },
+    {
+     "s": "x",
+     "r": "ks",
+     "como": "Entre vogais, soa como em táxi. Exceção famosa: em México, o x tem som de j espanhol.",
+     "ex": "taxi",
+     "pt": "táxi"
+    }
+   ]
+  },
+  {
+   "t": "B, V, D e T",
+   "i": [
+    {
+     "s": "b / v no começo",
+     "r": "b de bola",
+     "como": "B e v têm o mesmo som em espanhol. O nosso v, com os dentes no lábio, não é usado.",
+     "ex": "vaca",
+     "pt": "vaca"
+    },
+    {
+     "s": "b / v entre vogais",
+     "r": "b frouxo",
+     "como": "Os lábios quase se tocam e o ar continua passando. Vale para as duas letras.",
+     "ex": "huevo",
+     "pt": "ovo"
+    },
+    {
+     "s": "d no começo",
+     "r": "d de dado",
+     "como": "Som firme, com a língua atrás dos dentes.",
+     "ex": "dos",
+     "pt": "dois"
+    },
+    {
+     "s": "d entre vogais",
+     "r": "d macio, como em this",
+     "como": "A língua só roça os dentes e o ar passa, parecido com o th inglês de this.",
+     "ex": "nada",
+     "pt": "nada"
+    },
+    {
+     "s": "di / ti",
+     "r": "d e t sem chiado",
+     "como": "Nada de \"dji\" ou \"tchi\": a língua toca os dentes e o som sai seco.",
+     "ex": "tía",
+     "pt": "tia"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,700 @@
+{
+ "meses": [
+  {
+   "t": "Meu pequeno mundo",
+   "d": "Você vai falar o nome de bichos, cores, brinquedos e da sua família."
+  },
+  {
+   "t": "Um dia inteiro comigo",
+   "d": "Você vai falar das suas roupas, da casa, da escola e de como se sente."
+  },
+  {
+   "t": "Aventura pelo mundo",
+   "d": "Você vai falar de viagens, bichos, dinossauros, planetas e música."
+  },
+  {
+   "t": "Tudo sobre mim",
+   "d": "Você vai falar frases inteiras sobre você, sua família e seus amigos."
+  },
+  {
+   "t": "Amigos, festas e passeios",
+   "d": "Você vai convidar amigos, ajudar em casa e falar dos seus passeios."
+  },
+  {
+   "t": "Histórias do meu dia",
+   "d": "Você vai contar o que aconteceu em casa, na escola e lá fora."
+  },
+  {
+   "t": "Histórias malucas",
+   "d": "Você vai contar histórias engraçadas com começo, meio e fim."
+  }
+ ],
+ "k1": [
+  {
+   "t": "Dentro de casa",
+   "can": "falar das coisas da minha casa",
+   "p": [
+    "cama",
+    "porta",
+    "sofá",
+    "televisão",
+    "relógio"
+   ],
+   "pic": [
+    "🛏️",
+    "🚪",
+    "🛋️",
+    "📺",
+    "🕰️"
+   ]
+  },
+  {
+   "t": "Hora do banho",
+   "can": "falar da hora do banho",
+   "p": [
+    "água",
+    "sabonete",
+    "chuveiro",
+    "dente",
+    "banheiro"
+   ],
+   "pic": [
+    "💧",
+    "🧼",
+    "🚿",
+    "🦷",
+    "🚽"
+   ]
+  },
+  {
+   "t": "Dia de aula",
+   "can": "falar das coisas da escola",
+   "p": [
+    "escola",
+    "professora",
+    "mochila",
+    "lápis",
+    "tesoura"
+   ],
+   "pic": [
+    "🏫",
+    "👩‍🏫",
+    "🎒",
+    "✏️",
+    "✂️"
+   ]
+  },
+  {
+   "t": "Contar até dez",
+   "can": "contar de seis até dez",
+   "p": [
+    "seis",
+    "sete",
+    "oito",
+    "nove",
+    "dez"
+   ],
+   "pic": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "t": "Hora do almoço",
+   "can": "falar o que tem no meu prato",
+   "p": [
+    "arroz",
+    "pizza",
+    "queijo",
+    "cenoura",
+    "morango"
+   ],
+   "pic": [
+    "🍚",
+    "🍕",
+    "🧀",
+    "🥕",
+    "🍓"
+   ]
+  },
+  {
+   "t": "Mexer o corpo",
+   "can": "dizer o que gosto de fazer",
+   "p": [
+    "correr",
+    "nadar",
+    "dançar",
+    "cantar",
+    "pintar"
+   ],
+   "pic": [
+    "🏃",
+    "🏊",
+    "💃",
+    "🎤",
+    "🎨"
+   ]
+  },
+  {
+   "t": "Feliz ou triste?",
+   "can": "dizer como eu me sinto",
+   "p": [
+    "feliz",
+    "triste",
+    "bravo",
+    "com sono",
+    "doente"
+   ],
+   "pic": [
+    "😄",
+    "😢",
+    "😠",
+    "😴",
+    "🤒"
+   ]
+  },
+  {
+   "t": "Dia de festa",
+   "can": "falar da minha festa",
+   "p": [
+    "festa",
+    "bolo",
+    "vela",
+    "presente",
+    "sorvete"
+   ],
+   "pic": [
+    "🎉",
+    "🎂",
+    "🕯️",
+    "🎁",
+    "🍦"
+   ]
+  },
+  {
+   "t": "Bichinhos do jardim",
+   "can": "falar dos bichinhos do jardim",
+   "p": [
+    "borboleta",
+    "lagarta",
+    "formiga",
+    "caracol",
+    "sapo"
+   ],
+   "pic": [
+    "🦋",
+    "🐛",
+    "🐜",
+    "🐌",
+    "🐸"
+   ]
+  },
+  {
+   "t": "Olhando para o céu",
+   "can": "falar do céu e do tempo",
+   "p": [
+    "nuvem",
+    "vento",
+    "arco-íris",
+    "raio",
+    "guarda-chuva"
+   ],
+   "pic": [
+    "☁️",
+    "🌬️",
+    "🌈",
+    "⚡",
+    "☂️"
+   ]
+  },
+  {
+   "t": "Vamos viajar",
+   "can": "dizer como eu quero viajar",
+   "p": [
+    "ônibus",
+    "avião",
+    "trem",
+    "barco",
+    "caminhão"
+   ],
+   "pic": [
+    "🚌",
+    "✈️",
+    "🚂",
+    "⛵",
+    "🚚"
+   ]
+  },
+  {
+   "t": "Lugares legais",
+   "can": "falar dos lugares que eu visito",
+   "p": [
+    "cidade",
+    "loja",
+    "castelo",
+    "ponte",
+    "montanha"
+   ],
+   "pic": [
+    "🏙️",
+    "🏪",
+    "🏰",
+    "🌉",
+    "⛰️"
+   ]
+  },
+  {
+   "t": "No fundo do mar",
+   "can": "falar do mar e dos seus bichos",
+   "p": [
+    "mar",
+    "praia",
+    "baleia",
+    "polvo",
+    "tartaruga"
+   ],
+   "pic": [
+    "🌊",
+    "🏖️",
+    "🐳",
+    "🐙",
+    "🐢"
+   ]
+  },
+  {
+   "t": "Safári",
+   "can": "falar dos bichos do safári",
+   "p": [
+    "leão",
+    "macaco",
+    "elefante",
+    "girafa",
+    "zebra"
+   ],
+   "pic": [
+    "🦁",
+    "🐵",
+    "🐘",
+    "🦒",
+    "🦓"
+   ]
+  },
+  {
+   "t": "No tempo dos dinossauros",
+   "can": "falar do mundo dos dinossauros",
+   "p": [
+    "dinossauro",
+    "vulcão",
+    "fogo",
+    "osso",
+    "folha"
+   ],
+   "pic": [
+    "🦕",
+    "🌋",
+    "🔥",
+    "🦴",
+    "🍁"
+   ]
+  },
+  {
+   "t": "Viagem ao espaço",
+   "can": "falar do que existe no espaço",
+   "p": [
+    "foguete",
+    "estrela",
+    "planeta",
+    "astronauta",
+    "extraterrestre"
+   ],
+   "pic": [
+    "🚀",
+    "⭐",
+    "🪐",
+    "👩‍🚀",
+    "👽"
+   ]
+  },
+  {
+   "t": "Minha banda",
+   "can": "falar o nome dos instrumentos",
+   "p": [
+    "música",
+    "guitarra",
+    "piano",
+    "tambor",
+    "trompete"
+   ],
+   "pic": [
+    "🎵",
+    "🎸",
+    "🎹",
+    "🥁",
+    "🎺"
+   ]
+  }
+ ],
+ "k2": [
+  {
+   "t": "Um abraço amigo",
+   "can": "cuidar de um amigo triste",
+   "p": [
+    "Meu amigo está triste.",
+    "Vou dar um abraço nele.",
+    "Agora ele está feliz!",
+    "Estou com saudade da vovó."
+   ]
+  },
+  {
+   "t": "Cuidar de mim",
+   "can": "pedir ajuda e cuidar do meu corpo",
+   "p": [
+    "Minha barriga está doendo.",
+    "Posso beber água?",
+    "Preciso lavar as mãos.",
+    "Eu caí, mas estou bem!"
+   ]
+  },
+  {
+   "t": "O que vou vestir",
+   "can": "escolher a minha roupa",
+   "p": [
+    "Vou usar a camisa amarela.",
+    "Perdi uma meia!",
+    "Meu sapato está apertado.",
+    "Esse chapéu é engraçado!"
+   ]
+  },
+  {
+   "t": "Bons amigos",
+   "can": "fazer amigos e pedir desculpa",
+   "p": [
+    "Quer sentar comigo?",
+    "Pode usar o meu lápis.",
+    "Desculpa, foi sem querer.",
+    "Gosto de brincar com você."
+   ]
+  },
+  {
+   "t": "Ajudar em casa",
+   "can": "oferecer ajuda em casa",
+   "p": [
+    "Eu arrumo a minha cama.",
+    "Onde eu guardo os brinquedos?",
+    "Posso ajudar na cozinha?",
+    "O cachorro também quer ajudar!"
+   ]
+  },
+  {
+   "t": "Nossa banda",
+   "can": "tocar e cantar com os amigos",
+   "p": [
+    "Eu toco tambor.",
+    "Você canta muito bem!",
+    "Adoro essa música!",
+    "Mais uma vez, por favor!"
+   ]
+  },
+  {
+   "t": "Festa de aniversário",
+   "can": "dar parabéns numa festa",
+   "p": [
+    "Feliz aniversário!",
+    "Este presente é para você.",
+    "Vamos soprar as velas!",
+    "Quero mais um pedaço de bolo."
+   ]
+  },
+  {
+   "t": "Vento e chuva",
+   "can": "falar da chuva e do vento",
+   "p": [
+    "Está chovendo muito!",
+    "Pegue o guarda-chuva.",
+    "O vento levou meu chapéu!",
+    "Que arco-íris lindo!"
+   ]
+  },
+  {
+   "t": "Viagem de trem",
+   "can": "conversar durante a viagem",
+   "p": [
+    "Nós vamos de trem.",
+    "Quero sentar na janela.",
+    "Falta muito para chegar?",
+    "Tem um avião lá em cima!"
+   ]
+  },
+  {
+   "t": "Grande e pequeno",
+   "can": "comparar o tamanho dos bichos",
+   "p": [
+    "Qual bicho é maior?",
+    "O elefante é maior que o leão.",
+    "A formiga é tão pequena!",
+    "O caracol anda bem devagar."
+   ]
+  },
+  {
+   "t": "Dia de praia",
+   "can": "contar o que fiz na praia",
+   "p": [
+    "Fiz um castelo de areia.",
+    "A água está gelada!",
+    "Vi uma tartaruga no mar.",
+    "Tem areia no meu sapato!"
+   ]
+  }
+ ],
+ "k3": [
+  {
+   "t": "Meias trocadas",
+   "can": "contar a história das meias trocadas",
+   "p": [
+    "Eu acordei tarde e me vesti bem rápido.",
+    "Na escola, todo mundo olhou para os meus pés.",
+    "Eu estava com uma meia azul e outra amarela.",
+    "No dia seguinte, meus amigos fizeram igual!"
+   ],
+   "q": [
+    "O que havia de diferente nas meias?",
+    "A cor",
+    "O tamanho",
+    "Um furo"
+   ]
+  },
+  {
+   "t": "Espuma na cozinha",
+   "can": "contar como ajudei na cozinha",
+   "p": [
+    "Eu quis ajudar meu pai a lavar os pratos.",
+    "Coloquei sabão demais, e a espuma cresceu.",
+    "Logo havia bolhas por toda a cozinha.",
+    "Meu pai fez uma barba branca com a espuma!"
+   ],
+   "q": [
+    "Por que a espuma cresceu?",
+    "Havia sabão demais",
+    "A água estava gelada",
+    "A janela estava aberta"
+   ]
+  },
+  {
+   "t": "O menino novo",
+   "can": "contar como fiz um novo amigo",
+   "p": [
+    "Um menino novo chegou à minha escola.",
+    "No recreio, ele não tinha com quem brincar.",
+    "Eu dei a ele metade do meu sanduíche.",
+    "Agora nós brincamos juntos todos os dias."
+   ],
+   "q": [
+    "O que o menino ganhou no recreio?",
+    "Metade de um sanduíche",
+    "Uma bola",
+    "Um livro"
+   ]
+  },
+  {
+   "t": "Corrida de caracóis",
+   "can": "contar uma corrida bem devagar",
+   "p": [
+    "Fizemos uma corrida de caracóis no jardim.",
+    "O meu caracol se chamava Foguete.",
+    "No meio do caminho, ele parou para comer uma folha.",
+    "Ninguém ganhou, mas todos os caracóis almoçaram."
+   ],
+   "q": [
+    "Por que o caracol Foguete parou?",
+    "Para comer uma folha",
+    "Para dormir um pouco",
+    "Para esperar os amigos"
+   ]
+  },
+  {
+   "t": "A vaca e o chapéu",
+   "can": "contar o que aconteceu na fazenda",
+   "p": [
+    "Nas férias, visitei a fazenda do meu tio.",
+    "Uma vaca comeu o meu chapéu novo.",
+    "Meu tio me emprestou o chapéu dele.",
+    "À tarde, a vaca comeu esse também!"
+   ],
+   "q": [
+    "Quantos chapéus a vaca comeu?",
+    "Dois",
+    "Um",
+    "Cinco"
+   ]
+  },
+  {
+   "t": "O barco do pato",
+   "can": "contar a história do guarda-chuva",
+   "p": [
+    "O vento levou o guarda-chuva da minha mãe.",
+    "Nós corremos atrás dele pelo parque inteiro.",
+    "Ele caiu aberto no meio do lago.",
+    "Um pato subiu nele e saiu navegando!"
+   ],
+   "q": [
+    "O que o pato fez com o guarda-chuva?",
+    "Usou como barco",
+    "Usou como chapéu",
+    "Usou como cama"
+   ]
+  },
+  {
+   "t": "O dinossauro do museu",
+   "can": "contar meu passeio ao museu",
+   "p": [
+    "Levei meu dinossauro de brinquedo ao museu.",
+    "Lá havia um dinossauro maior que um ônibus.",
+    "Eu tirei uma foto dos dois lado a lado.",
+    "Parecia uma foto do neto com o avô!"
+   ],
+   "q": [
+    "Como era o dinossauro do museu?",
+    "Maior que um ônibus",
+    "Menor que um gato",
+    "Do tamanho de um sapato"
+   ]
+  },
+  {
+   "t": "A banda das panelas",
+   "can": "contar como nasceu a nossa banda",
+   "p": [
+    "Nós queríamos uma banda, mas não tínhamos tambores.",
+    "Então nós usamos as panelas da cozinha.",
+    "Minha irmã cantou, e o cachorro cantou também.",
+    "Os vizinhos abriram as janelas e dançaram."
+   ],
+   "q": [
+    "O que eles usaram como tambores?",
+    "Panelas",
+    "Caixas",
+    "Cadeiras"
+   ]
+  },
+  {
+   "t": "O robô bagunceiro",
+   "can": "contar a história do robô bagunceiro",
+   "p": [
+    "Eu fiz um robô para arrumar o meu quarto.",
+    "Ele guardou os meus sapatos na geladeira.",
+    "Depois ele colocou o leite debaixo da cama.",
+    "No fim, eu arrumei tudo sem o robô."
+   ],
+   "q": [
+    "Onde o robô guardou os sapatos?",
+    "Na geladeira",
+    "Debaixo da cama",
+    "Na mochila"
+   ]
+  },
+  {
+   "t": "O tesouro da praia",
+   "can": "contar uma caça ao tesouro",
+   "p": [
+    "Meu avô desenhou um mapa do tesouro.",
+    "Nós cavamos na areia da praia a manhã toda.",
+    "Achamos uma caixa com morangos e um bilhete.",
+    "O bilhete dizia que era hora do lanche!"
+   ],
+   "q": [
+    "O que havia na caixa?",
+    "Morangos e um bilhete",
+    "Moedas de ouro",
+    "Brinquedos velhos"
+   ]
+  },
+  {
+   "t": "Foguete na sala",
+   "can": "contar minha viagem até a lua",
+   "p": [
+    "Meu irmão e eu fizemos um foguete com caixas.",
+    "Nós viajamos até a lua sem sair de casa.",
+    "Lá apareceu um extraterrestre que fazia miau.",
+    "Era o nosso gato, que também queria viajar!"
+   ],
+   "q": [
+    "Quem era o extraterrestre?",
+    "O gato",
+    "O irmão",
+    "Um robô"
+   ]
+  },
+  {
+   "t": "O polvo de oito sapatos",
+   "can": "contar uma história que eu inventei",
+   "p": [
+    "Eu inventei a história de um polvo muito elegante.",
+    "Ele tinha oito sapatos, um de cada cor.",
+    "Ele passava o dia inteiro colocando os sapatos.",
+    "Quando terminava, já era hora de dormir!"
+   ],
+   "q": [
+    "Por que o polvo demorava tanto?",
+    "Ele tinha oito sapatos",
+    "Ele estava com sono",
+    "Ele perdeu um sapato"
+   ]
+  }
+ ],
+ "conversas": [
+  {
+   "k": "k1",
+   "t": "Bom dia, mamãe!",
+   "quem": "Mamãe",
+   "l": [
+    "Bom dia! Está com sono?",
+    "Sim, mamãe.",
+    "Quer leite ou água?",
+    "Leite, por favor.",
+    "Onde está o seu sapato?",
+    "No meu pé!"
+   ]
+  },
+  {
+   "k": "k1",
+   "t": "Que bicho sou eu?",
+   "quem": "Vovô",
+   "l": [
+    "Que bicho sou eu?",
+    "Você é grande?",
+    "Não! Sou pequeno e verde.",
+    "Você é um sapo!",
+    "Isso! Você acertou!",
+    "Eba! Agora sou eu!"
+   ]
+  },
+  {
+   "k": "k2",
+   "t": "No balanço",
+   "quem": "Theo",
+   "l": [
+    "Oi! Quer brincar no balanço?",
+    "Quero! Você me empurra?",
+    "Claro! Está alto demais?",
+    "Não, está muito divertido!",
+    "Depois você me empurra?",
+    "Sim, agora é a sua vez!"
+   ]
+  },
+  {
+   "k": "k3",
+   "t": "Era uma vez",
+   "quem": "Vovó",
+   "l": [
+    "Hoje você me conta uma história?",
+    "Conto! Era uma vez um leão que adorava dançar.",
+    "E com quem ele dançava?",
+    "Com um macaco que tocava tambor.",
+    "Que divertido! E como termina a história?",
+    "Todos dançam até a lua aparecer."
+   ]
+  }
+ ]
+}

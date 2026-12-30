@@ -1,0 +1,3458 @@
+[
+ {
+  "id": "a1-14",
+  "nivel": "a1",
+  "licao": "Sim, não, talvez",
+  "objetivo": "responder sem travar",
+  "frases": [
+   {
+    "n": 356,
+    "pt": "Não"
+   },
+   {
+    "n": 357,
+    "pt": "Talvez"
+   },
+   {
+    "n": 358,
+    "pt": "Não sei"
+   },
+   {
+    "n": 359,
+    "pt": "Tanto faz"
+   },
+   {
+    "n": 360,
+    "pt": "Você tem razão"
+   }
+  ]
+ },
+ {
+  "id": "a1-15",
+  "nivel": "a1",
+  "licao": "Entender melhor",
+  "objetivo": "pedir para repetirem o que disseram",
+  "frases": [
+   {
+    "n": 361,
+    "pt": "Pode repetir?"
+   },
+   {
+    "n": 362,
+    "pt": "Como se diz isto?"
+   },
+   {
+    "n": 363,
+    "pt": "Escreva aqui, por favor"
+   },
+   {
+    "n": 364,
+    "pt": "Eu falo um pouco"
+   },
+   {
+    "n": 365,
+    "pt": "Agora eu entendi"
+   }
+  ]
+ },
+ {
+  "id": "a1-16",
+  "nivel": "a1",
+  "licao": "Um presente",
+  "objetivo": "dar e receber um presente",
+  "frases": [
+   {
+    "n": 366,
+    "pt": "O que é isto?"
+   },
+   {
+    "n": 367,
+    "pt": "É um presente"
+   },
+   {
+    "n": 368,
+    "pt": "É para você"
+   },
+   {
+    "n": 369,
+    "pt": "Posso abrir?"
+   },
+   {
+    "n": 370,
+    "pt": "Que lindo"
+   }
+  ]
+ },
+ {
+  "id": "a1-17",
+  "nivel": "a1",
+  "licao": "Hora de ir embora",
+  "objetivo": "me despedir com simpatia",
+  "frases": [
+   {
+    "n": 371,
+    "pt": "Preciso ir"
+   },
+   {
+    "n": 372,
+    "pt": "Até amanhã"
+   },
+   {
+    "n": 373,
+    "pt": "Boa viagem"
+   },
+   {
+    "n": 374,
+    "pt": "Boa sorte"
+   },
+   {
+    "n": 375,
+    "pt": "Durma bem"
+   }
+  ]
+ },
+ {
+  "id": "a1-18",
+  "nivel": "a1",
+  "licao": "Números maiores",
+  "objetivo": "entender idades e preços",
+  "frases": [
+   {
+    "n": 376,
+    "pt": "onze"
+   },
+   {
+    "n": 377,
+    "pt": "quinze"
+   },
+   {
+    "n": 378,
+    "pt": "vinte"
+   },
+   {
+    "n": 379,
+    "pt": "cinquenta"
+   },
+   {
+    "n": 380,
+    "pt": "cem"
+   }
+  ]
+ },
+ {
+  "id": "a1-19",
+  "nivel": "a1",
+  "licao": "Quantos anos?",
+  "objetivo": "falar de idade e aniversário",
+  "frases": [
+   {
+    "n": 381,
+    "pt": "Quantos anos você tem?"
+   },
+   {
+    "n": 382,
+    "pt": "Eu tenho trinta anos"
+   },
+   {
+    "n": 383,
+    "pt": "Quando é seu aniversário?"
+   },
+   {
+    "n": 384,
+    "pt": "É em maio"
+   },
+   {
+    "n": 385,
+    "pt": "Feliz aniversário"
+   }
+  ]
+ },
+ {
+  "id": "a1-20",
+  "nivel": "a1",
+  "licao": "A semana inteira",
+  "objetivo": "falar de todos os dias da semana",
+  "frases": [
+   {
+    "n": 386,
+    "pt": "terça-feira"
+   },
+   {
+    "n": 387,
+    "pt": "quarta-feira"
+   },
+   {
+    "n": 388,
+    "pt": "quinta-feira"
+   },
+   {
+    "n": 389,
+    "pt": "Até segunda"
+   },
+   {
+    "n": 390,
+    "pt": "Bom fim de semana"
+   }
+  ]
+ },
+ {
+  "id": "a1-21",
+  "nivel": "a1",
+  "licao": "Manhã, tarde e noite",
+  "objetivo": "dizer a parte do dia e a hora",
+  "frases": [
+   {
+    "n": 391,
+    "pt": "de manhã"
+   },
+   {
+    "n": 392,
+    "pt": "ao meio-dia"
+   },
+   {
+    "n": 393,
+    "pt": "à tarde"
+   },
+   {
+    "n": 394,
+    "pt": "à noite"
+   },
+   {
+    "n": 395,
+    "pt": "São sete e meia"
+   }
+  ]
+ },
+ {
+  "id": "a1-22",
+  "nivel": "a1",
+  "licao": "Sempre ou nunca",
+  "objetivo": "dizer com que frequência faço algo",
+  "frases": [
+   {
+    "n": 396,
+    "pt": "sempre"
+   },
+   {
+    "n": 397,
+    "pt": "às vezes"
+   },
+   {
+    "n": 398,
+    "pt": "nunca"
+   },
+   {
+    "n": 399,
+    "pt": "todo dia"
+   },
+   {
+    "n": 400,
+    "pt": "uma vez por semana"
+   }
+  ]
+ },
+ {
+  "id": "a1-23",
+  "nivel": "a1",
+  "licao": "Café da manhã",
+  "objetivo": "falar do que eu como e bebo de manhã",
+  "frases": [
+   {
+    "n": 401,
+    "pt": "O que você come de manhã?"
+   },
+   {
+    "n": 402,
+    "pt": "Eu como pão com ovo"
+   },
+   {
+    "n": 403,
+    "pt": "Eu bebo chá"
+   },
+   {
+    "n": 404,
+    "pt": "um pouco de leite"
+   },
+   {
+    "n": 405,
+    "pt": "Estou com sede"
+   }
+  ]
+ },
+ {
+  "id": "a1-24",
+  "nivel": "a1",
+  "licao": "Trabalho e estudo",
+  "objetivo": "dizer o que eu faço da vida",
+  "frases": [
+   {
+    "n": 406,
+    "pt": "Em que você trabalha?"
+   },
+   {
+    "n": 407,
+    "pt": "Eu trabalho em um hospital"
+   },
+   {
+    "n": 408,
+    "pt": "Eu sou estudante"
+   },
+   {
+    "n": 409,
+    "pt": "Minha chefe é legal"
+   },
+   {
+    "n": 410,
+    "pt": "Hoje é minha folga"
+   }
+  ]
+ },
+ {
+  "id": "a1-25",
+  "nivel": "a1",
+  "licao": "Ir e voltar",
+  "objetivo": "me locomover pela cidade",
+  "frases": [
+   {
+    "n": 411,
+    "pt": "Eu vou de bicicleta"
+   },
+   {
+    "n": 412,
+    "pt": "Eu volto de metrô"
+   },
+   {
+    "n": 413,
+    "pt": "Este ônibus vai ao centro?"
+   },
+   {
+    "n": 414,
+    "pt": "Eu desço aqui"
+   },
+   {
+    "n": 415,
+    "pt": "Vamos a pé"
+   }
+  ]
+ },
+ {
+  "id": "a1-26",
+  "nivel": "a1",
+  "licao": "Gente da minha vida",
+  "objetivo": "contar como são as pessoas que eu amo",
+  "frases": [
+   {
+    "n": 416,
+    "pt": "Meu pai acorda cedo"
+   },
+   {
+    "n": 417,
+    "pt": "Minha avó dança muito"
+   },
+   {
+    "n": 418,
+    "pt": "Meu amigo fala demais"
+   },
+   {
+    "n": 419,
+    "pt": "Ele é engraçado"
+   },
+   {
+    "n": 420,
+    "pt": "Ela mora longe"
+   }
+  ]
+ },
+ {
+  "id": "a1-27",
+  "nivel": "a1",
+  "licao": "Cadê meus óculos?",
+  "objetivo": "procurar e achar uma coisa em casa",
+  "frases": [
+   {
+    "n": 421,
+    "pt": "Onde estão meus óculos?"
+   },
+   {
+    "n": 422,
+    "pt": "na mesa"
+   },
+   {
+    "n": 423,
+    "pt": "na bolsa"
+   },
+   {
+    "n": 424,
+    "pt": "debaixo da cama"
+   },
+   {
+    "n": 425,
+    "pt": "Achei"
+   }
+  ]
+ },
+ {
+  "id": "a1-28",
+  "nivel": "a1",
+  "licao": "Visita em casa",
+  "objetivo": "receber alguém na minha casa",
+  "frases": [
+   {
+    "n": 426,
+    "pt": "Pode entrar"
+   },
+   {
+    "n": 427,
+    "pt": "Sente-se, por favor"
+   },
+   {
+    "n": 428,
+    "pt": "Quer beber alguma coisa?"
+   },
+   {
+    "n": 429,
+    "pt": "A cozinha é ali"
+   },
+   {
+    "n": 430,
+    "pt": "Fique à vontade"
+   }
+  ]
+ },
+ {
+  "id": "a1-29",
+  "nivel": "a1",
+  "licao": "Na feira",
+  "objetivo": "comprar a quantidade que eu quero",
+  "frases": [
+   {
+    "n": 431,
+    "pt": "dois quilos de batata"
+   },
+   {
+    "n": 432,
+    "pt": "seis ovos"
+   },
+   {
+    "n": 433,
+    "pt": "Está fresco?"
+   },
+   {
+    "n": 434,
+    "pt": "Mais um, por favor"
+   },
+   {
+    "n": 435,
+    "pt": "É só isso"
+   }
+  ]
+ },
+ {
+  "id": "a1-30",
+  "nivel": "a1",
+  "licao": "O que vestir",
+  "objetivo": "escolher uma roupa pela cor e pelo tamanho",
+  "frases": [
+   {
+    "n": 436,
+    "pt": "uma camisa branca"
+   },
+   {
+    "n": 437,
+    "pt": "sapatos pretos"
+   },
+   {
+    "n": 438,
+    "pt": "um casaco vermelho"
+   },
+   {
+    "n": 439,
+    "pt": "É muito pequeno"
+   },
+   {
+    "n": 440,
+    "pt": "Tem outra cor?"
+   }
+  ]
+ },
+ {
+  "id": "a1-31",
+  "nivel": "a1",
+  "licao": "Eu sei fazer",
+  "objetivo": "dizer o que sei e o que não sei fazer",
+  "frases": [
+   {
+    "n": 441,
+    "pt": "Eu sei cozinhar"
+   },
+   {
+    "n": 442,
+    "pt": "Eu não sei dirigir"
+   },
+   {
+    "n": 443,
+    "pt": "Você sabe nadar?"
+   },
+   {
+    "n": 444,
+    "pt": "Você me ensina?"
+   },
+   {
+    "n": 445,
+    "pt": "Eu consigo"
+   }
+  ]
+ },
+ {
+  "id": "a1-32",
+  "nivel": "a1",
+  "licao": "Posso?",
+  "objetivo": "pedir permissão com educação",
+  "frases": [
+   {
+    "n": 446,
+    "pt": "Posso sentar aqui?"
+   },
+   {
+    "n": 447,
+    "pt": "Posso tirar uma foto?"
+   },
+   {
+    "n": 448,
+    "pt": "Claro que sim"
+   },
+   {
+    "n": 449,
+    "pt": "Desculpe, não pode"
+   },
+   {
+    "n": 450,
+    "pt": "Só um momento"
+   }
+  ]
+ },
+ {
+  "id": "a1-33",
+  "nivel": "a1",
+  "licao": "Dói aqui",
+  "objetivo": "mostrar onde está doendo",
+  "frases": [
+   {
+    "n": 451,
+    "pt": "Dói aqui"
+   },
+   {
+    "n": 452,
+    "pt": "a cabeça"
+   },
+   {
+    "n": 453,
+    "pt": "a barriga"
+   },
+   {
+    "n": 454,
+    "pt": "as costas"
+   },
+   {
+    "n": 455,
+    "pt": "Preciso de um médico"
+   }
+  ]
+ },
+ {
+  "id": "a1-34",
+  "nivel": "a1",
+  "licao": "Celular na mão",
+  "objetivo": "trocar contato e pedir a senha",
+  "frases": [
+   {
+    "n": 456,
+    "pt": "Estou sem bateria"
+   },
+   {
+    "n": 457,
+    "pt": "Qual é a senha?"
+   },
+   {
+    "n": 458,
+    "pt": "A internet está lenta"
+   },
+   {
+    "n": 459,
+    "pt": "Este é o meu número"
+   },
+   {
+    "n": 460,
+    "pt": "Me mande uma mensagem"
+   }
+  ]
+ },
+ {
+  "id": "a1-35",
+  "nivel": "a1",
+  "licao": "Encontro marcado",
+  "objetivo": "chegar a um encontro e pedir desculpas",
+  "frases": [
+   {
+    "n": 461,
+    "pt": "Vamos comer juntos?"
+   },
+   {
+    "n": 462,
+    "pt": "Eu te espero aqui"
+   },
+   {
+    "n": 463,
+    "pt": "Estou chegando"
+   },
+   {
+    "n": 464,
+    "pt": "Desculpe o atraso"
+   },
+   {
+    "n": 465,
+    "pt": "Que bom ver você"
+   }
+  ]
+ },
+ {
+  "id": "a2-14",
+  "nivel": "a2",
+  "licao": "Dinheiro na mão",
+  "objetivo": "resolver um pagamento que não passa",
+  "frases": [
+   {
+    "n": 466,
+    "pt": "O cartão não está passando."
+   },
+   {
+    "n": 467,
+    "pt": "Preciso sacar dinheiro."
+   },
+   {
+    "n": 468,
+    "pt": "Onde tem um caixa eletrônico?"
+   },
+   {
+    "n": 469,
+    "pt": "Você tem troco?"
+   }
+  ]
+ },
+ {
+  "id": "a2-15",
+  "nivel": "a2",
+  "licao": "Cortar o cabelo",
+  "objetivo": "explicar o corte de cabelo que eu quero",
+  "frases": [
+   {
+    "n": 470,
+    "pt": "Quero cortar só as pontas."
+   },
+   {
+    "n": 471,
+    "pt": "Da última vez, ficou curto demais."
+   },
+   {
+    "n": 472,
+    "pt": "Quanto tempo vai demorar?"
+   },
+   {
+    "n": 473,
+    "pt": "Adorei, era isso que eu queria!"
+   }
+  ]
+ },
+ {
+  "id": "a2-16",
+  "nivel": "a2",
+  "licao": "Algo quebrou",
+  "objetivo": "pedir um conserto em casa",
+  "frases": [
+   {
+    "n": 474,
+    "pt": "A torneira está pingando."
+   },
+   {
+    "n": 475,
+    "pt": "A porta do banheiro não fecha."
+   },
+   {
+    "n": 476,
+    "pt": "Você conhece alguém que conserte isso?"
+   },
+   {
+    "n": 477,
+    "pt": "O técnico vem amanhã de manhã."
+   }
+  ]
+ },
+ {
+  "id": "a2-17",
+  "nivel": "a2",
+  "licao": "Achados e perdidos",
+  "objetivo": "descrever uma coisa que perdi",
+  "frases": [
+   {
+    "n": 478,
+    "pt": "Deixei minha mochila no ônibus."
+   },
+   {
+    "n": 479,
+    "pt": "Ela é preta e tem um bolso grande."
+   },
+   {
+    "n": 480,
+    "pt": "Todos os meus documentos estavam dentro."
+   },
+   {
+    "n": 481,
+    "pt": "Você me avisa se alguém encontrar?"
+   }
+  ]
+ },
+ {
+  "id": "a2-18",
+  "nivel": "a2",
+  "licao": "Quando eu era criança",
+  "objetivo": "contar como eu era na infância",
+  "frases": [
+   {
+    "n": 482,
+    "pt": "Quando eu era criança, eu tinha medo do escuro."
+   },
+   {
+    "n": 483,
+    "pt": "Eu brincava na rua até tarde."
+   },
+   {
+    "n": 484,
+    "pt": "Minha avó sempre fazia sopa para nós."
+   },
+   {
+    "n": 485,
+    "pt": "Eu queria ser astronauta."
+   }
+  ]
+ },
+ {
+  "id": "a2-19",
+  "nivel": "a2",
+  "licao": "Férias na praia",
+  "objetivo": "contar como foram minhas férias",
+  "frases": [
+   {
+    "n": 486,
+    "pt": "Nas férias, nós fomos à praia."
+   },
+   {
+    "n": 487,
+    "pt": "Eu comi peixe todos os dias."
+   },
+   {
+    "n": 488,
+    "pt": "Tirei mais de duzentas fotos."
+   },
+   {
+    "n": 489,
+    "pt": "Eu não queria voltar para casa."
+   }
+  ]
+ },
+ {
+  "id": "a2-20",
+  "nivel": "a2",
+  "licao": "Uma manhã difícil",
+  "objetivo": "explicar por que me atrasei",
+  "frases": [
+   {
+    "n": 490,
+    "pt": "O despertador não tocou."
+   },
+   {
+    "n": 491,
+    "pt": "Peguei o ônibus errado."
+   },
+   {
+    "n": 492,
+    "pt": "Cheguei com meia hora de atraso."
+   },
+   {
+    "n": 493,
+    "pt": "Amanhã vou sair mais cedo."
+   }
+  ]
+ },
+ {
+  "id": "a2-21",
+  "nivel": "a2",
+  "licao": "Comida nova",
+  "objetivo": "falar de uma comida que provei",
+  "frases": [
+   {
+    "n": 494,
+    "pt": "Nunca provei isso antes."
+   },
+   {
+    "n": 495,
+    "pt": "É doce ou apimentado?"
+   },
+   {
+    "n": 496,
+    "pt": "Achei que eu não ia gostar."
+   },
+   {
+    "n": 497,
+    "pt": "Quero aprender a fazer isso."
+   }
+  ]
+ },
+ {
+  "id": "a2-22",
+  "nivel": "a2",
+  "licao": "Qual é melhor?",
+  "objetivo": "comparar duas opções",
+  "frases": [
+   {
+    "n": 498,
+    "pt": "Este bairro é mais tranquilo que o meu."
+   },
+   {
+    "n": 499,
+    "pt": "O trem é mais rápido, mas custa mais."
+   },
+   {
+    "n": 500,
+    "pt": "Esta é a melhor padaria da cidade."
+   },
+   {
+    "n": 501,
+    "pt": "Os dois são quase iguais."
+   }
+  ]
+ },
+ {
+  "id": "a2-23",
+  "nivel": "a2",
+  "licao": "Filmes e séries",
+  "objetivo": "falar de uma série sem estragar o final",
+  "frases": [
+   {
+    "n": 502,
+    "pt": "O começo é lento, mas depois melhora muito."
+   },
+   {
+    "n": 503,
+    "pt": "Quem é o seu personagem favorito?"
+   },
+   {
+    "n": 504,
+    "pt": "Não me conte o final!"
+   },
+   {
+    "n": 505,
+    "pt": "Vou ver de novo no domingo."
+   }
+  ]
+ },
+ {
+  "id": "a2-24",
+  "nivel": "a2",
+  "licao": "Bichos de casa",
+  "objetivo": "falar das manias dos meus bichos",
+  "frases": [
+   {
+    "n": 506,
+    "pt": "Meu gato me acorda às cinco da manhã."
+   },
+   {
+    "n": 507,
+    "pt": "Meu cachorro tem medo de trovão."
+   },
+   {
+    "n": 508,
+    "pt": "Ele come mais do que eu."
+   },
+   {
+    "n": 509,
+    "pt": "Quem vai cuidar deles nas férias?"
+   }
+  ]
+ },
+ {
+  "id": "a2-25",
+  "nivel": "a2",
+  "licao": "Dia de parque",
+  "objetivo": "organizar um passeio ao ar livre",
+  "frases": [
+   {
+    "n": 510,
+    "pt": "Amanhã vai fazer sol."
+   },
+   {
+    "n": 511,
+    "pt": "Vamos fazer um piquenique no parque?"
+   },
+   {
+    "n": 512,
+    "pt": "Eu levo as frutas e o suco."
+   },
+   {
+    "n": 513,
+    "pt": "Podemos convidar a Júlia também."
+   }
+  ]
+ },
+ {
+  "id": "a2-26",
+  "nivel": "a2",
+  "licao": "Casa arrumada",
+  "objetivo": "dividir as tarefas da casa",
+  "frases": [
+   {
+    "n": 514,
+    "pt": "Eu varro a sala e você limpa o banheiro."
+   },
+   {
+    "n": 515,
+    "pt": "Eu já tirei o lixo."
+   },
+   {
+    "n": 516,
+    "pt": "Ainda falta dobrar as roupas."
+   },
+   {
+    "n": 517,
+    "pt": "Quem deixou as meias no sofá?"
+   }
+  ]
+ },
+ {
+  "id": "a2-27",
+  "nivel": "a2",
+  "licao": "Gastar menos",
+  "objetivo": "falar de contas e economia",
+  "frases": [
+   {
+    "n": 518,
+    "pt": "Este mês eu gastei demais."
+   },
+   {
+    "n": 519,
+    "pt": "A conta de luz veio muito alta."
+   },
+   {
+    "n": 520,
+    "pt": "É mais barato cozinhar em casa."
+   },
+   {
+    "n": 521,
+    "pt": "Vou anotar tudo o que eu compro."
+   }
+  ]
+ },
+ {
+  "id": "a2-28",
+  "nivel": "a2",
+  "licao": "Um bom conselho",
+  "objetivo": "aconselhar alguém com carinho",
+  "frases": [
+   {
+    "n": 522,
+    "pt": "Você deveria descansar um pouco."
+   },
+   {
+    "n": 523,
+    "pt": "Tente dormir mais cedo."
+   },
+   {
+    "n": 524,
+    "pt": "Por que você não fala com ela?"
+   },
+   {
+    "n": 525,
+    "pt": "É melhor não responder agora."
+   }
+  ]
+ },
+ {
+  "id": "a2-29",
+  "nivel": "a2",
+  "licao": "Falar do que sinto",
+  "objetivo": "dizer o que estou sentindo e dar apoio",
+  "frases": [
+   {
+    "n": 526,
+    "pt": "Estou com saudade de casa."
+   },
+   {
+    "n": 527,
+    "pt": "Fiquei com medo de errar."
+   },
+   {
+    "n": 528,
+    "pt": "Tenho muito orgulho de você."
+   },
+   {
+    "n": 529,
+    "pt": "Não se preocupe, vai dar tudo certo."
+   }
+  ]
+ },
+ {
+  "id": "a2-30",
+  "nivel": "a2",
+  "licao": "Semana de prova",
+  "objetivo": "falar de estudo e de provas",
+  "frases": [
+   {
+    "n": 530,
+    "pt": "Tenho uma prova na semana que vem."
+   },
+   {
+    "n": 531,
+    "pt": "A última parte é a mais difícil."
+   },
+   {
+    "n": 532,
+    "pt": "Vamos estudar juntos na biblioteca?"
+   },
+   {
+    "n": 533,
+    "pt": "Passei na prova!"
+   }
+  ]
+ },
+ {
+  "id": "a2-31",
+  "nivel": "a2",
+  "licao": "Começar a correr",
+  "objetivo": "contar como comecei um esporte",
+  "frases": [
+   {
+    "n": 534,
+    "pt": "Comecei a correr há um mês."
+   },
+   {
+    "n": 535,
+    "pt": "No primeiro dia, corri só cinco minutos."
+   },
+   {
+    "n": 536,
+    "pt": "Hoje meu corpo inteiro está doendo."
+   },
+   {
+    "n": 537,
+    "pt": "Quero participar de uma corrida em outubro."
+   }
+  ]
+ },
+ {
+  "id": "a2-32",
+  "nivel": "a2",
+  "licao": "Computador teimoso",
+  "objetivo": "explicar um problema no computador",
+  "frases": [
+   {
+    "n": 538,
+    "pt": "Meu computador está muito lento."
+   },
+   {
+    "n": 539,
+    "pt": "Você já tentou reiniciar?"
+   },
+   {
+    "n": 540,
+    "pt": "Esqueci minha senha de novo."
+   },
+   {
+    "n": 541,
+    "pt": "Agora está funcionando!"
+   }
+  ]
+ },
+ {
+  "id": "a2-33",
+  "nivel": "a2",
+  "licao": "Amigo de um amigo",
+  "objetivo": "puxar assunto com quem acabei de conhecer",
+  "frases": [
+   {
+    "n": 542,
+    "pt": "De onde você conhece a Júlia?"
+   },
+   {
+    "n": 543,
+    "pt": "Nós estudamos na mesma escola."
+   },
+   {
+    "n": 544,
+    "pt": "Já ouvi falar muito de você."
+   },
+   {
+    "n": 545,
+    "pt": "Precisamos nos ver mais vezes."
+   }
+  ]
+ },
+ {
+  "id": "a2-34",
+  "nivel": "a2",
+  "licao": "Festa surpresa",
+  "objetivo": "organizar uma festa em segredo",
+  "frases": [
+   {
+    "n": 546,
+    "pt": "Vamos fazer uma festa surpresa para o Alex."
+   },
+   {
+    "n": 547,
+    "pt": "Não conte nada para ele."
+   },
+   {
+    "n": 548,
+    "pt": "Eu compro o bolo e você traz os balões."
+   },
+   {
+    "n": 549,
+    "pt": "Silêncio, ele está chegando!"
+   }
+  ]
+ },
+ {
+  "id": "a2-35",
+  "nivel": "a2",
+  "licao": "Daqui a cinco anos",
+  "objetivo": "falar dos meus planos para o futuro",
+  "frases": [
+   {
+    "n": 550,
+    "pt": "No ano que vem, vou mudar de emprego."
+   },
+   {
+    "n": 551,
+    "pt": "Estou juntando dinheiro para viajar."
+   },
+   {
+    "n": 552,
+    "pt": "Um dia, quero morar perto do mar."
+   },
+   {
+    "n": 553,
+    "pt": "Daqui a cinco anos, quero ter minha própria casa."
+   }
+  ]
+ },
+ {
+  "id": "a2-36",
+  "nivel": "a2",
+  "licao": "O bolo queimado",
+  "objetivo": "contar um desastre na cozinha",
+  "frases": [
+   {
+    "n": 554,
+    "pt": "Ontem tentei fazer um bolo."
+   },
+   {
+    "n": 555,
+    "pt": "O telefone tocou, e eu esqueci o forno."
+   },
+   {
+    "n": 556,
+    "pt": "O bolo ficou todo preto."
+   },
+   {
+    "n": 557,
+    "pt": "Comemos sorvete, e ninguém reclamou."
+   }
+  ]
+ },
+ {
+  "id": "a2-37",
+  "nivel": "a2",
+  "licao": "O pedido trocado",
+  "objetivo": "contar uma surpresa no restaurante",
+  "frases": [
+   {
+    "n": 558,
+    "pt": "Pedi uma salada, mas veio uma sopa."
+   },
+   {
+    "n": 559,
+    "pt": "Eu ia reclamar, mas o cheiro era ótimo."
+   },
+   {
+    "n": 560,
+    "pt": "Provei e adorei."
+   },
+   {
+    "n": 561,
+    "pt": "Agora eu sempre peço aquela sopa."
+   }
+  ]
+ },
+ {
+  "id": "a2-38",
+  "nivel": "a2",
+  "licao": "O guarda-chuva errado",
+  "objetivo": "contar um engano e pedir desculpas",
+  "frases": [
+   {
+    "n": 562,
+    "pt": "Chovia muito quando saí do café."
+   },
+   {
+    "n": 563,
+    "pt": "Peguei um guarda-chuva preto e fui embora."
+   },
+   {
+    "n": 564,
+    "pt": "Em casa, vi que ele não era meu."
+   },
+   {
+    "n": 565,
+    "pt": "No dia seguinte, devolvi e pedi desculpas."
+   }
+  ]
+ },
+ {
+  "id": "a2-39",
+  "nivel": "a2",
+  "licao": "Quem é a Marta?",
+  "objetivo": "contar uma ligação engraçada",
+  "frases": [
+   {
+    "n": 566,
+    "pt": "Um homem me ligou procurando a Marta."
+   },
+   {
+    "n": 567,
+    "pt": "Eu disse que era o número errado."
+   },
+   {
+    "n": 568,
+    "pt": "Ele pediu desculpas e ligou de novo."
+   },
+   {
+    "n": 569,
+    "pt": "Na terceira vez, nós dois rimos."
+   }
+  ]
+ },
+ {
+  "id": "a2-40",
+  "nivel": "a2",
+  "licao": "O piano da vizinha",
+  "objetivo": "contar como passei a gostar de algo",
+  "frases": [
+   {
+    "n": 570,
+    "pt": "Minha vizinha toca piano toda noite."
+   },
+   {
+    "n": 571,
+    "pt": "No começo, o som me incomodava."
+   },
+   {
+    "n": 572,
+    "pt": "Agora eu abro a janela para ouvir."
+   },
+   {
+    "n": 573,
+    "pt": "Quando ela viaja, eu sinto falta."
+   }
+  ]
+ },
+ {
+  "id": "a2-41",
+  "nivel": "a2",
+  "licao": "Noite sem internet",
+  "objetivo": "contar uma noite diferente em casa",
+  "frases": [
+   {
+    "n": 574,
+    "pt": "Ontem ficamos sem internet."
+   },
+   {
+    "n": 575,
+    "pt": "As crianças reclamaram por uma hora."
+   },
+   {
+    "n": 576,
+    "pt": "Depois, jogamos cartas e rimos muito."
+   },
+   {
+    "n": 577,
+    "pt": "Hoje elas pediram para jogar de novo."
+   }
+  ]
+ },
+ {
+  "id": "a2-42",
+  "nivel": "a2",
+  "licao": "O cachorro perdido",
+  "objetivo": "contar como ajudei um cachorro",
+  "frases": [
+   {
+    "n": 578,
+    "pt": "Um cachorro me seguiu até em casa."
+   },
+   {
+    "n": 579,
+    "pt": "Na coleira havia um número de telefone."
+   },
+   {
+    "n": 580,
+    "pt": "Liguei, e o dono chegou em dez minutos."
+   },
+   {
+    "n": 581,
+    "pt": "O cachorro pulou de alegria."
+   }
+  ]
+ },
+ {
+  "id": "a2-43",
+  "nivel": "a2",
+  "licao": "O celular no táxi",
+  "objetivo": "contar uma gentileza que recebi",
+  "frases": [
+   {
+    "n": 582,
+    "pt": "Esqueci meu celular no táxi."
+   },
+   {
+    "n": 583,
+    "pt": "Liguei para o meu número, e o motorista atendeu."
+   },
+   {
+    "n": 584,
+    "pt": "Ele voltou só para me devolver o aparelho."
+   },
+   {
+    "n": 585,
+    "pt": "Eu quis pagar, mas ele não aceitou."
+   }
+  ]
+ },
+ {
+  "id": "a2-44",
+  "nivel": "a2",
+  "licao": "Aula de dança",
+  "objetivo": "rir de mim numa aula nova",
+  "frases": [
+   {
+    "n": 586,
+    "pt": "Minha amiga me levou a uma aula de dança."
+   },
+   {
+    "n": 587,
+    "pt": "Pisei no pé do professor três vezes."
+   },
+   {
+    "n": 588,
+    "pt": "Ele riu e disse que era normal."
+   },
+   {
+    "n": 589,
+    "pt": "Na semana que vem, vou voltar."
+   }
+  ]
+ },
+ {
+  "id": "a2-45",
+  "nivel": "a2",
+  "licao": "Cedo demais",
+  "objetivo": "contar meu primeiro dia num emprego",
+  "frases": [
+   {
+    "n": 590,
+    "pt": "No primeiro dia de trabalho, cheguei cedo demais."
+   },
+   {
+    "n": 591,
+    "pt": "A porta ainda estava fechada."
+   },
+   {
+    "n": 592,
+    "pt": "O segurança me ofereceu um chá."
+   },
+   {
+    "n": 593,
+    "pt": "Hoje ele é meu melhor amigo lá."
+   }
+  ]
+ },
+ {
+  "id": "a2-46",
+  "nivel": "a2",
+  "licao": "O relógio da cozinha",
+  "objetivo": "contar um costume da minha família",
+  "frases": [
+   {
+    "n": 594,
+    "pt": "O relógio da cozinha está dez minutos adiantado."
+   },
+   {
+    "n": 595,
+    "pt": "Meu pai fez isso de propósito."
+   },
+   {
+    "n": 596,
+    "pt": "Ele diz que assim ninguém se atrasa."
+   },
+   {
+    "n": 597,
+    "pt": "Todo mundo sabe, mas ainda funciona."
+   }
+  ]
+ },
+ {
+  "id": "a2-47",
+  "nivel": "a2",
+  "licao": "O gato da livraria",
+  "objetivo": "falar de um lugar curioso do meu bairro",
+  "frases": [
+   {
+    "n": 598,
+    "pt": "Um gato mora na livraria do bairro."
+   },
+   {
+    "n": 599,
+    "pt": "Ele dorme em cima dos livros mais caros."
+   },
+   {
+    "n": 600,
+    "pt": "Muita gente entra só para ver o gato."
+   },
+   {
+    "n": 601,
+    "pt": "Quase todos saem com um livro."
+   }
+  ]
+ },
+ {
+  "id": "a2-48",
+  "nivel": "a2",
+  "licao": "Se chover",
+  "objetivo": "fazer planos para sol e para chuva",
+  "frases": [
+   {
+    "n": 602,
+    "pt": "No sábado, vamos acampar perto do lago."
+   },
+   {
+    "n": 603,
+    "pt": "Se fizer sol, vamos nadar bastante."
+   },
+   {
+    "n": 604,
+    "pt": "Se chover, vamos dormir na casa de um amigo."
+   },
+   {
+    "n": 605,
+    "pt": "De qualquer jeito, vai ser divertido."
+   }
+  ]
+ },
+ {
+  "id": "a2-49",
+  "nivel": "a2",
+  "licao": "Cinco andares",
+  "objetivo": "contar como mudei um hábito",
+  "frases": [
+   {
+    "n": 606,
+    "pt": "O médico disse que eu precisava andar mais."
+   },
+   {
+    "n": 607,
+    "pt": "Então parei de usar o elevador."
+   },
+   {
+    "n": 608,
+    "pt": "A primeira semana foi horrível."
+   },
+   {
+    "n": 609,
+    "pt": "Hoje subo cinco andares sem parar."
+   }
+  ]
+ },
+ {
+  "id": "a2-50",
+  "nivel": "a2",
+  "licao": "A foto da minha rua",
+  "objetivo": "contar uma amizade que começou online",
+  "frases": [
+   {
+    "n": 610,
+    "pt": "Postei uma foto da minha rua na internet."
+   },
+   {
+    "n": 611,
+    "pt": "Uma mulher de outro país comentou."
+   },
+   {
+    "n": 612,
+    "pt": "Ela contou que morou aqui quando era criança."
+   },
+   {
+    "n": 613,
+    "pt": "Agora trocamos mensagens toda semana."
+   }
+  ]
+ },
+ {
+  "id": "a2-51",
+  "nivel": "a2",
+  "licao": "A carta antiga",
+  "objetivo": "contar uma lembrança de família",
+  "frases": [
+   {
+    "n": 614,
+    "pt": "Arrumando o armário, achei uma carta antiga."
+   },
+   {
+    "n": 615,
+    "pt": "Era do meu avô para a minha avó."
+   },
+   {
+    "n": 616,
+    "pt": "Ele dizia que voltaria antes do inverno."
+   },
+   {
+    "n": 617,
+    "pt": "Minha avó leu e sorriu em silêncio."
+   }
+  ]
+ },
+ {
+  "id": "a2-52",
+  "nivel": "a2",
+  "licao": "Nadar aos sessenta",
+  "objetivo": "falar de alguém que me inspira",
+  "frases": [
+   {
+    "n": 618,
+    "pt": "Minha mãe aprendeu a nadar aos sessenta anos."
+   },
+   {
+    "n": 619,
+    "pt": "Muita gente disse que era tarde demais."
+   },
+   {
+    "n": 620,
+    "pt": "Ela treinou três vezes por semana."
+   },
+   {
+    "n": 621,
+    "pt": "No verão, ela nadou no mar comigo."
+   }
+  ]
+ },
+ {
+  "id": "a2-53",
+  "nivel": "a2",
+  "licao": "A camisa do avesso",
+  "objetivo": "contar um mico que acabou bem",
+  "frases": [
+   {
+    "n": 622,
+    "pt": "Eu me vesti com pressa para uma entrevista."
+   },
+   {
+    "n": 623,
+    "pt": "No fim, vi que minha camisa estava do avesso."
+   },
+   {
+    "n": 624,
+    "pt": "A entrevistadora sorriu e não disse nada."
+   },
+   {
+    "n": 625,
+    "pt": "Mesmo assim, consegui o emprego!"
+   }
+  ]
+ },
+ {
+  "id": "a3-14",
+  "nivel": "a3",
+  "licao": "Assumir um erro",
+  "objetivo": "contar um erro e dizer como resolvi",
+  "frases": [
+   {
+    "n": 626,
+    "pt": "Enviei um relatório para o cliente com um número errado."
+   },
+   {
+    "n": 627,
+    "pt": "Pensei em ficar em silêncio, mas resolvi ligar na mesma hora."
+   },
+   {
+    "n": 628,
+    "pt": "O cliente agradeceu e disse que todo mundo erra."
+   },
+   {
+    "n": 629,
+    "pt": "Desde aquele dia, sempre peço para alguém revisar o que escrevo."
+   }
+  ]
+ },
+ {
+  "id": "a3-15",
+  "nivel": "a3",
+  "licao": "Criticar com cuidado",
+  "objetivo": "fazer uma crítica que ajuda",
+  "frases": [
+   {
+    "n": 630,
+    "pt": "Antes de criticar, eu começo pelo que funcionou bem."
+   },
+   {
+    "n": 631,
+    "pt": "Depois, falo de um problema só, com um exemplo claro."
+   },
+   {
+    "n": 632,
+    "pt": "Em vez de dizer que está ruim, eu sugiro um caminho."
+   },
+   {
+    "n": 633,
+    "pt": "Assim, a pessoa sai com vontade de melhorar."
+   }
+  ]
+ },
+ {
+  "id": "a3-16",
+  "nivel": "a3",
+  "licao": "Pedir um aumento",
+  "objetivo": "negociar meu salário com bons motivos",
+  "frases": [
+   {
+    "n": 634,
+    "pt": "Faz dois anos que o meu salário é o mesmo."
+   },
+   {
+    "n": 635,
+    "pt": "Nesse tempo, passei a cuidar de três projetos em vez de um."
+   },
+   {
+    "n": 636,
+    "pt": "Minha chefe prometeu que ia conversar com a direção."
+   },
+   {
+    "n": 637,
+    "pt": "Se a resposta for não, vou perguntar o que ainda falta."
+   }
+  ]
+ },
+ {
+  "id": "a3-17",
+  "nivel": "a3",
+  "licao": "Uma dupla improvável",
+  "objetivo": "trabalhar com quem pensa diferente",
+  "frases": [
+   {
+    "n": 638,
+    "pt": "Meu colega planeja tudo, e eu gosto de improvisar."
+   },
+   {
+    "n": 639,
+    "pt": "No primeiro projeto, discutimos quase todos os dias."
+   },
+   {
+    "n": 640,
+    "pt": "Com o tempo, percebemos que um corrigia as falhas do outro."
+   },
+   {
+    "n": 641,
+    "pt": "Se pensássemos igual, teríamos cometido os mesmos erros."
+   }
+  ]
+ },
+ {
+  "id": "a3-18",
+  "nivel": "a3",
+  "licao": "Um estranho no trem",
+  "objetivo": "contar um encontro que me marcou",
+  "frases": [
+   {
+    "n": 642,
+    "pt": "No trem, um senhor me perguntou que livro eu estava lendo."
+   },
+   {
+    "n": 643,
+    "pt": "Era o livro favorito dele, mas ele tinha esquecido o final."
+   },
+   {
+    "n": 644,
+    "pt": "Li as últimas páginas em voz alta até a estação dele."
+   },
+   {
+    "n": 645,
+    "pt": "Nunca soube o nome dele, mas nunca esqueci aquela viagem."
+   }
+  ]
+ },
+ {
+  "id": "a3-19",
+  "nivel": "a3",
+  "licao": "O molho da minha avó",
+  "objetivo": "contar uma história de família com emoção",
+  "frases": [
+   {
+    "n": 646,
+    "pt": "Minha avó nunca escreveu a receita do molho dela."
+   },
+   {
+    "n": 647,
+    "pt": "Quando eu perguntava, ela dizia que bastava prestar atenção."
+   },
+   {
+    "n": 648,
+    "pt": "Passei anos tentando, mas sempre faltava alguma coisa."
+   },
+   {
+    "n": 649,
+    "pt": "Um dia percebi que o segredo era cozinhar sem pressa."
+   }
+  ]
+ },
+ {
+  "id": "a3-20",
+  "nivel": "a3",
+  "licao": "O celular na gaveta",
+  "objetivo": "contar uma experiência que fiz comigo",
+  "frases": [
+   {
+    "n": 650,
+    "pt": "Passei o fim de semana todo com o celular na gaveta."
+   },
+   {
+    "n": 651,
+    "pt": "Nas primeiras horas, eu pensava nele a cada cinco minutos."
+   },
+   {
+    "n": 652,
+    "pt": "No domingo, eu já tinha lido um livro inteiro."
+   },
+   {
+    "n": 653,
+    "pt": "Não virei outra pessoa, mas agora faço isso todo mês."
+   }
+  ]
+ },
+ {
+  "id": "a3-21",
+  "nivel": "a3",
+  "licao": "O segredo do vizinho",
+  "objetivo": "criar suspense numa história",
+  "frases": [
+   {
+    "n": 654,
+    "pt": "Todas as noites, meu vizinho saía com uma mala enorme."
+   },
+   {
+    "n": 655,
+    "pt": "Minha imaginação criou as histórias mais absurdas."
+   },
+   {
+    "n": 656,
+    "pt": "Um dia, tomei coragem e perguntei o que ele levava ali."
+   },
+   {
+    "n": 657,
+    "pt": "Ele abriu a mala, sorriu e me mostrou um acordeão."
+   }
+  ]
+ },
+ {
+  "id": "a3-22",
+  "nivel": "a3",
+  "licao": "Comprar menos",
+  "objetivo": "explicar como decido o que comprar",
+  "frases": [
+   {
+    "n": 658,
+    "pt": "Antes de comprar qualquer coisa, eu espero uma semana."
+   },
+   {
+    "n": 659,
+    "pt": "Na maioria das vezes, a vontade desaparece sozinha."
+   },
+   {
+    "n": 660,
+    "pt": "Não é que eu seja contra gastar dinheiro."
+   },
+   {
+    "n": 661,
+    "pt": "Só quero que cada coisa em casa tenha um motivo."
+   }
+  ]
+ },
+ {
+  "id": "a3-23",
+  "nivel": "a3",
+  "licao": "Sorvete no pátio",
+  "objetivo": "contar como um problema uniu pessoas",
+  "frases": [
+   {
+    "n": 662,
+    "pt": "Numa noite de muito calor, faltou luz no prédio inteiro."
+   },
+   {
+    "n": 663,
+    "pt": "Os vizinhos, que mal se falavam, desceram para o pátio."
+   },
+   {
+    "n": 664,
+    "pt": "Alguém trouxe sorvete, porque ia derreter de qualquer jeito."
+   },
+   {
+    "n": 665,
+    "pt": "Quando a luz voltou, ninguém queria subir para casa."
+   }
+  ]
+ },
+ {
+  "id": "a3-24",
+  "nivel": "a3",
+  "licao": "Discordar sem brigar",
+  "objetivo": "manter a amizade mesmo discordando",
+  "frases": [
+   {
+    "n": 666,
+    "pt": "Minha melhor amiga e eu discordamos sobre quase tudo."
+   },
+   {
+    "n": 667,
+    "pt": "Antes, qualquer conversa virava uma briga sem vencedor."
+   },
+   {
+    "n": 668,
+    "pt": "Hoje, cada pessoa repete a ideia da outra antes de responder."
+   },
+   {
+    "n": 669,
+    "pt": "Continuamos discordando, mas pelo menos nos entendemos."
+   }
+  ]
+ },
+ {
+  "id": "a3-25",
+  "nivel": "a3",
+  "licao": "A máquina ajuda",
+  "objetivo": "opinar sobre inteligência artificial",
+  "frases": [
+   {
+    "n": 670,
+    "pt": "Uso inteligência artificial para escrever o primeiro rascunho."
+   },
+   {
+    "n": 671,
+    "pt": "Ela é rápida, mas às vezes inventa coisas com muita confiança."
+   },
+   {
+    "n": 672,
+    "pt": "Por isso, confiro cada informação antes de enviar um texto."
+   },
+   {
+    "n": 673,
+    "pt": "A máquina ajuda, mas a responsabilidade continua sendo minha."
+   }
+  ]
+ },
+ {
+  "id": "a3-26",
+  "nivel": "a3",
+  "licao": "O pão que sobrava",
+  "objetivo": "contar como um negócio deu certo",
+  "frases": [
+   {
+    "n": 674,
+    "pt": "Quando abrimos a padaria, todos disseram que era loucura."
+   },
+   {
+    "n": 675,
+    "pt": "No primeiro mês, sobrava mais pão do que a gente vendia."
+   },
+   {
+    "n": 676,
+    "pt": "Então começamos a dar o pão que sobrava aos vizinhos."
+   },
+   {
+    "n": 677,
+    "pt": "Eles gostaram, voltaram para comprar, e hoje há fila na porta."
+   }
+  ]
+ },
+ {
+  "id": "a3-27",
+  "nivel": "a3",
+  "licao": "Uma consulta diferente",
+  "objetivo": "contar uma conversa que me surpreendeu",
+  "frases": [
+   {
+    "n": 678,
+    "pt": "Fui ao médico porque sentia muita dor nas costas."
+   },
+   {
+    "n": 679,
+    "pt": "Ele quis saber quantas vezes eu tinha rido naquela semana."
+   },
+   {
+    "n": 680,
+    "pt": "Achei a pergunta estranha, mas não consegui responder."
+   },
+   {
+    "n": 681,
+    "pt": "Saí de lá com um remédio e a ordem de ver meus amigos."
+   }
+  ]
+ },
+ {
+  "id": "a3-28",
+  "nivel": "a3",
+  "licao": "Cidade sem carros",
+  "objetivo": "defender uma proposta para a cidade",
+  "frases": [
+   {
+    "n": 682,
+    "pt": "Imagine se o centro da cidade não tivesse carros."
+   },
+   {
+    "n": 683,
+    "pt": "Haveria menos barulho, e as crianças poderiam brincar na rua."
+   },
+   {
+    "n": 684,
+    "pt": "É verdade que algumas lojas teriam medo de perder clientes."
+   },
+   {
+    "n": 685,
+    "pt": "Mesmo assim, acho que valeria a pena testar por um mês."
+   }
+  ]
+ },
+ {
+  "id": "a3-29",
+  "nivel": "a3",
+  "licao": "O rio voltou",
+  "objetivo": "mostrar com uma história que dá para mudar",
+  "frases": [
+   {
+    "n": 686,
+    "pt": "O rio da minha cidade era tão sujo que ninguém chegava perto."
+   },
+   {
+    "n": 687,
+    "pt": "Um grupo de moradores começou a limpar as margens aos sábados."
+   },
+   {
+    "n": 688,
+    "pt": "Dez anos depois, os peixes voltaram, e os visitantes também."
+   },
+   {
+    "n": 689,
+    "pt": "Quem acha que uma pessoa não muda nada deveria conhecer esse rio."
+   }
+  ]
+ },
+ {
+  "id": "a3-30",
+  "nivel": "a3",
+  "licao": "O melhor show",
+  "objetivo": "contar uma decepção que virou alegria",
+  "frases": [
+   {
+    "n": 690,
+    "pt": "Esperei três meses pelo show da minha banda favorita."
+   },
+   {
+    "n": 691,
+    "pt": "No dia, choveu tanto que o som parou de funcionar."
+   },
+   {
+    "n": 692,
+    "pt": "Então o cantor desceu do palco e cantou no meio do público."
+   },
+   {
+    "n": 693,
+    "pt": "Mesmo sem microfone, foi o melhor show que eu já vi."
+   }
+  ]
+ },
+ {
+  "id": "a3-31",
+  "nivel": "a3",
+  "licao": "Mudar de ideia",
+  "objetivo": "explicar por que mudei de ideia",
+  "frases": [
+   {
+    "n": 694,
+    "pt": "Eu tinha certeza de que nunca teria um gato."
+   },
+   {
+    "n": 695,
+    "pt": "Então uma amiga me pediu para cuidar do gato dela por uma semana."
+   },
+   {
+    "n": 696,
+    "pt": "Isso foi há três anos, e ele está no meu colo agora."
+   },
+   {
+    "n": 697,
+    "pt": "Mudar de ideia não é fraqueza, é sinal de que você aprendeu algo."
+   }
+  ]
+ },
+ {
+  "id": "a3-32",
+  "nivel": "a3",
+  "licao": "Aprender a dizer não",
+  "objetivo": "recusar um pedido sem culpa",
+  "frases": [
+   {
+    "n": 698,
+    "pt": "Durante anos, eu disse sim para tudo o que me pediam."
+   },
+   {
+    "n": 699,
+    "pt": "Eu tinha medo de que as pessoas ficassem chateadas comigo."
+   },
+   {
+    "n": 700,
+    "pt": "Quando finalmente disse não, meu colega respondeu que entendia."
+   },
+   {
+    "n": 701,
+    "pt": "Se eu soubesse que era tão simples, teria começado antes."
+   }
+  ]
+ },
+ {
+  "id": "a3-33",
+  "nivel": "a3",
+  "licao": "Conselho para mim",
+  "objetivo": "imaginar o que eu faria diferente",
+  "frases": [
+   {
+    "n": 702,
+    "pt": "Se eu pudesse falar comigo aos vinte anos, pediria calma."
+   },
+   {
+    "n": 703,
+    "pt": "Eu achava que precisava decidir a vida inteira de uma vez."
+   },
+   {
+    "n": 704,
+    "pt": "Mudei de carreira duas vezes, e nada de terrível aconteceu."
+   },
+   {
+    "n": 705,
+    "pt": "Se eu não tivesse errado, não saberia do que gosto hoje."
+   }
+  ]
+ },
+ {
+  "id": "a3-34",
+  "nivel": "a3",
+  "licao": "Carta para o futuro",
+  "objetivo": "escrever para o meu eu do futuro",
+  "frases": [
+   {
+    "n": 706,
+    "pt": "Escrevi uma carta para abrir daqui a dez anos."
+   },
+   {
+    "n": 707,
+    "pt": "Contei o que me preocupa hoje e o que me faz rir."
+   },
+   {
+    "n": 708,
+    "pt": "Espero que, até lá, metade dos problemas já pareça pequena."
+   },
+   {
+    "n": 709,
+    "pt": "E, se eu tiver esquecido meus sonhos, a carta vai me lembrar."
+   }
+  ]
+ },
+ {
+  "id": "a3-35",
+  "nivel": "a3",
+  "licao": "Cheguei até aqui",
+  "objetivo": "contar como aprendi esta língua",
+  "frases": [
+   {
+    "n": 710,
+    "pt": "Quando comecei, eu mal conseguia dizer meu nome nesta língua."
+   },
+   {
+    "n": 711,
+    "pt": "Hoje consigo contar uma história, discordar e até fazer uma piada."
+   },
+   {
+    "n": 712,
+    "pt": "Ainda procuro algumas palavras, mas perdi o medo de falar."
+   },
+   {
+    "n": 713,
+    "pt": "Se alguém me perguntasse o segredo, eu diria: um pouco todo dia."
+   }
+  ]
+ },
+ {
+  "id": "k1-10",
+  "nivel": "k1",
+  "licao": "Dentro de casa",
+  "objetivo": "falar das coisas da minha casa",
+  "frases": [
+   {
+    "n": 714,
+    "pt": "cama"
+   },
+   {
+    "n": 715,
+    "pt": "porta"
+   },
+   {
+    "n": 716,
+    "pt": "sofá"
+   },
+   {
+    "n": 717,
+    "pt": "televisão"
+   },
+   {
+    "n": 718,
+    "pt": "relógio"
+   }
+  ]
+ },
+ {
+  "id": "k1-11",
+  "nivel": "k1",
+  "licao": "Hora do banho",
+  "objetivo": "falar da hora do banho",
+  "frases": [
+   {
+    "n": 719,
+    "pt": "água"
+   },
+   {
+    "n": 720,
+    "pt": "sabonete"
+   },
+   {
+    "n": 721,
+    "pt": "chuveiro"
+   },
+   {
+    "n": 722,
+    "pt": "dente"
+   },
+   {
+    "n": 723,
+    "pt": "banheiro"
+   }
+  ]
+ },
+ {
+  "id": "k1-12",
+  "nivel": "k1",
+  "licao": "Dia de aula",
+  "objetivo": "falar das coisas da escola",
+  "frases": [
+   {
+    "n": 724,
+    "pt": "escola"
+   },
+   {
+    "n": 725,
+    "pt": "professora"
+   },
+   {
+    "n": 726,
+    "pt": "mochila"
+   },
+   {
+    "n": 727,
+    "pt": "lápis"
+   },
+   {
+    "n": 728,
+    "pt": "tesoura"
+   }
+  ]
+ },
+ {
+  "id": "k1-13",
+  "nivel": "k1",
+  "licao": "Contar até dez",
+  "objetivo": "contar de seis até dez",
+  "frases": [
+   {
+    "n": 729,
+    "pt": "seis"
+   },
+   {
+    "n": 730,
+    "pt": "sete"
+   },
+   {
+    "n": 731,
+    "pt": "oito"
+   },
+   {
+    "n": 732,
+    "pt": "nove"
+   },
+   {
+    "n": 733,
+    "pt": "dez"
+   }
+  ]
+ },
+ {
+  "id": "k1-14",
+  "nivel": "k1",
+  "licao": "Hora do almoço",
+  "objetivo": "falar o que tem no meu prato",
+  "frases": [
+   {
+    "n": 734,
+    "pt": "arroz"
+   },
+   {
+    "n": 735,
+    "pt": "pizza"
+   },
+   {
+    "n": 736,
+    "pt": "queijo"
+   },
+   {
+    "n": 737,
+    "pt": "cenoura"
+   },
+   {
+    "n": 738,
+    "pt": "morango"
+   }
+  ]
+ },
+ {
+  "id": "k1-15",
+  "nivel": "k1",
+  "licao": "Mexer o corpo",
+  "objetivo": "dizer o que gosto de fazer",
+  "frases": [
+   {
+    "n": 739,
+    "pt": "correr"
+   },
+   {
+    "n": 740,
+    "pt": "nadar"
+   },
+   {
+    "n": 741,
+    "pt": "dançar"
+   },
+   {
+    "n": 742,
+    "pt": "cantar"
+   },
+   {
+    "n": 743,
+    "pt": "pintar"
+   }
+  ]
+ },
+ {
+  "id": "k1-16",
+  "nivel": "k1",
+  "licao": "Feliz ou triste?",
+  "objetivo": "dizer como eu me sinto",
+  "frases": [
+   {
+    "n": 744,
+    "pt": "feliz"
+   },
+   {
+    "n": 745,
+    "pt": "triste"
+   },
+   {
+    "n": 746,
+    "pt": "bravo"
+   },
+   {
+    "n": 747,
+    "pt": "com sono"
+   },
+   {
+    "n": 748,
+    "pt": "doente"
+   }
+  ]
+ },
+ {
+  "id": "k1-17",
+  "nivel": "k1",
+  "licao": "Dia de festa",
+  "objetivo": "falar da minha festa",
+  "frases": [
+   {
+    "n": 749,
+    "pt": "festa"
+   },
+   {
+    "n": 750,
+    "pt": "bolo"
+   },
+   {
+    "n": 751,
+    "pt": "vela"
+   },
+   {
+    "n": 752,
+    "pt": "presente"
+   },
+   {
+    "n": 753,
+    "pt": "sorvete"
+   }
+  ]
+ },
+ {
+  "id": "k1-18",
+  "nivel": "k1",
+  "licao": "Bichinhos do jardim",
+  "objetivo": "falar dos bichinhos do jardim",
+  "frases": [
+   {
+    "n": 754,
+    "pt": "borboleta"
+   },
+   {
+    "n": 755,
+    "pt": "lagarta"
+   },
+   {
+    "n": 756,
+    "pt": "formiga"
+   },
+   {
+    "n": 757,
+    "pt": "caracol"
+   },
+   {
+    "n": 758,
+    "pt": "sapo"
+   }
+  ]
+ },
+ {
+  "id": "k1-19",
+  "nivel": "k1",
+  "licao": "Olhando para o céu",
+  "objetivo": "falar do céu e do tempo",
+  "frases": [
+   {
+    "n": 759,
+    "pt": "nuvem"
+   },
+   {
+    "n": 760,
+    "pt": "vento"
+   },
+   {
+    "n": 761,
+    "pt": "arco-íris"
+   },
+   {
+    "n": 762,
+    "pt": "raio"
+   },
+   {
+    "n": 763,
+    "pt": "guarda-chuva"
+   }
+  ]
+ },
+ {
+  "id": "k1-20",
+  "nivel": "k1",
+  "licao": "Vamos viajar",
+  "objetivo": "dizer como eu quero viajar",
+  "frases": [
+   {
+    "n": 764,
+    "pt": "ônibus"
+   },
+   {
+    "n": 765,
+    "pt": "avião"
+   },
+   {
+    "n": 766,
+    "pt": "trem"
+   },
+   {
+    "n": 767,
+    "pt": "barco"
+   },
+   {
+    "n": 768,
+    "pt": "caminhão"
+   }
+  ]
+ },
+ {
+  "id": "k1-21",
+  "nivel": "k1",
+  "licao": "Lugares legais",
+  "objetivo": "falar dos lugares que eu visito",
+  "frases": [
+   {
+    "n": 769,
+    "pt": "cidade"
+   },
+   {
+    "n": 770,
+    "pt": "loja"
+   },
+   {
+    "n": 771,
+    "pt": "castelo"
+   },
+   {
+    "n": 772,
+    "pt": "ponte"
+   },
+   {
+    "n": 773,
+    "pt": "montanha"
+   }
+  ]
+ },
+ {
+  "id": "k1-22",
+  "nivel": "k1",
+  "licao": "No fundo do mar",
+  "objetivo": "falar do mar e dos seus bichos",
+  "frases": [
+   {
+    "n": 774,
+    "pt": "mar"
+   },
+   {
+    "n": 775,
+    "pt": "praia"
+   },
+   {
+    "n": 776,
+    "pt": "baleia"
+   },
+   {
+    "n": 777,
+    "pt": "polvo"
+   },
+   {
+    "n": 778,
+    "pt": "tartaruga"
+   }
+  ]
+ },
+ {
+  "id": "k1-23",
+  "nivel": "k1",
+  "licao": "Safári",
+  "objetivo": "falar dos bichos do safári",
+  "frases": [
+   {
+    "n": 779,
+    "pt": "leão"
+   },
+   {
+    "n": 780,
+    "pt": "macaco"
+   },
+   {
+    "n": 781,
+    "pt": "elefante"
+   },
+   {
+    "n": 782,
+    "pt": "girafa"
+   },
+   {
+    "n": 783,
+    "pt": "zebra"
+   }
+  ]
+ },
+ {
+  "id": "k1-24",
+  "nivel": "k1",
+  "licao": "No tempo dos dinossauros",
+  "objetivo": "falar do mundo dos dinossauros",
+  "frases": [
+   {
+    "n": 784,
+    "pt": "dinossauro"
+   },
+   {
+    "n": 785,
+    "pt": "vulcão"
+   },
+   {
+    "n": 786,
+    "pt": "fogo"
+   },
+   {
+    "n": 787,
+    "pt": "osso"
+   },
+   {
+    "n": 788,
+    "pt": "folha"
+   }
+  ]
+ },
+ {
+  "id": "k1-25",
+  "nivel": "k1",
+  "licao": "Viagem ao espaço",
+  "objetivo": "falar do que existe no espaço",
+  "frases": [
+   {
+    "n": 789,
+    "pt": "foguete"
+   },
+   {
+    "n": 790,
+    "pt": "estrela"
+   },
+   {
+    "n": 791,
+    "pt": "planeta"
+   },
+   {
+    "n": 792,
+    "pt": "astronauta"
+   },
+   {
+    "n": 793,
+    "pt": "extraterrestre"
+   }
+  ]
+ },
+ {
+  "id": "k1-26",
+  "nivel": "k1",
+  "licao": "Minha banda",
+  "objetivo": "falar o nome dos instrumentos",
+  "frases": [
+   {
+    "n": 794,
+    "pt": "música"
+   },
+   {
+    "n": 795,
+    "pt": "guitarra"
+   },
+   {
+    "n": 796,
+    "pt": "piano"
+   },
+   {
+    "n": 797,
+    "pt": "tambor"
+   },
+   {
+    "n": 798,
+    "pt": "trompete"
+   }
+  ]
+ },
+ {
+  "id": "k2-7",
+  "nivel": "k2",
+  "licao": "Um abraço amigo",
+  "objetivo": "cuidar de um amigo triste",
+  "frases": [
+   {
+    "n": 799,
+    "pt": "Meu amigo está triste."
+   },
+   {
+    "n": 800,
+    "pt": "Vou dar um abraço nele."
+   },
+   {
+    "n": 801,
+    "pt": "Agora ele está feliz!"
+   },
+   {
+    "n": 802,
+    "pt": "Estou com saudade da vovó."
+   }
+  ]
+ },
+ {
+  "id": "k2-8",
+  "nivel": "k2",
+  "licao": "Cuidar de mim",
+  "objetivo": "pedir ajuda e cuidar do meu corpo",
+  "frases": [
+   {
+    "n": 803,
+    "pt": "Minha barriga está doendo."
+   },
+   {
+    "n": 804,
+    "pt": "Posso beber água?"
+   },
+   {
+    "n": 805,
+    "pt": "Preciso lavar as mãos."
+   },
+   {
+    "n": 806,
+    "pt": "Eu caí, mas estou bem!"
+   }
+  ]
+ },
+ {
+  "id": "k2-9",
+  "nivel": "k2",
+  "licao": "O que vou vestir",
+  "objetivo": "escolher a minha roupa",
+  "frases": [
+   {
+    "n": 807,
+    "pt": "Vou usar a camisa amarela."
+   },
+   {
+    "n": 808,
+    "pt": "Perdi uma meia!"
+   },
+   {
+    "n": 809,
+    "pt": "Meu sapato está apertado."
+   },
+   {
+    "n": 810,
+    "pt": "Esse chapéu é engraçado!"
+   }
+  ]
+ },
+ {
+  "id": "k2-10",
+  "nivel": "k2",
+  "licao": "Bons amigos",
+  "objetivo": "fazer amigos e pedir desculpa",
+  "frases": [
+   {
+    "n": 811,
+    "pt": "Quer sentar comigo?"
+   },
+   {
+    "n": 812,
+    "pt": "Pode usar o meu lápis."
+   },
+   {
+    "n": 813,
+    "pt": "Desculpa, foi sem querer."
+   },
+   {
+    "n": 814,
+    "pt": "Gosto de brincar com você."
+   }
+  ]
+ },
+ {
+  "id": "k2-11",
+  "nivel": "k2",
+  "licao": "Ajudar em casa",
+  "objetivo": "oferecer ajuda em casa",
+  "frases": [
+   {
+    "n": 815,
+    "pt": "Eu arrumo a minha cama."
+   },
+   {
+    "n": 816,
+    "pt": "Onde eu guardo os brinquedos?"
+   },
+   {
+    "n": 817,
+    "pt": "Posso ajudar na cozinha?"
+   },
+   {
+    "n": 818,
+    "pt": "O cachorro também quer ajudar!"
+   }
+  ]
+ },
+ {
+  "id": "k2-12",
+  "nivel": "k2",
+  "licao": "Nossa banda",
+  "objetivo": "tocar e cantar com os amigos",
+  "frases": [
+   {
+    "n": 819,
+    "pt": "Eu toco tambor."
+   },
+   {
+    "n": 820,
+    "pt": "Você canta muito bem!"
+   },
+   {
+    "n": 821,
+    "pt": "Adoro essa música!"
+   },
+   {
+    "n": 822,
+    "pt": "Mais uma vez, por favor!"
+   }
+  ]
+ },
+ {
+  "id": "k2-13",
+  "nivel": "k2",
+  "licao": "Festa de aniversário",
+  "objetivo": "dar parabéns numa festa",
+  "frases": [
+   {
+    "n": 823,
+    "pt": "Feliz aniversário!"
+   },
+   {
+    "n": 824,
+    "pt": "Este presente é para você."
+   },
+   {
+    "n": 825,
+    "pt": "Vamos soprar as velas!"
+   },
+   {
+    "n": 826,
+    "pt": "Quero mais um pedaço de bolo."
+   }
+  ]
+ },
+ {
+  "id": "k2-14",
+  "nivel": "k2",
+  "licao": "Vento e chuva",
+  "objetivo": "falar da chuva e do vento",
+  "frases": [
+   {
+    "n": 827,
+    "pt": "Está chovendo muito!"
+   },
+   {
+    "n": 828,
+    "pt": "Pegue o guarda-chuva."
+   },
+   {
+    "n": 829,
+    "pt": "O vento levou meu chapéu!"
+   },
+   {
+    "n": 830,
+    "pt": "Que arco-íris lindo!"
+   }
+  ]
+ },
+ {
+  "id": "k2-15",
+  "nivel": "k2",
+  "licao": "Viagem de trem",
+  "objetivo": "conversar durante a viagem",
+  "frases": [
+   {
+    "n": 831,
+    "pt": "Nós vamos de trem."
+   },
+   {
+    "n": 832,
+    "pt": "Quero sentar na janela."
+   },
+   {
+    "n": 833,
+    "pt": "Falta muito para chegar?"
+   },
+   {
+    "n": 834,
+    "pt": "Tem um avião lá em cima!"
+   }
+  ]
+ },
+ {
+  "id": "k2-16",
+  "nivel": "k2",
+  "licao": "Grande e pequeno",
+  "objetivo": "comparar o tamanho dos bichos",
+  "frases": [
+   {
+    "n": 835,
+    "pt": "Qual bicho é maior?"
+   },
+   {
+    "n": 836,
+    "pt": "O elefante é maior que o leão."
+   },
+   {
+    "n": 837,
+    "pt": "A formiga é tão pequena!"
+   },
+   {
+    "n": 838,
+    "pt": "O caracol anda bem devagar."
+   }
+  ]
+ },
+ {
+  "id": "k2-17",
+  "nivel": "k2",
+  "licao": "Dia de praia",
+  "objetivo": "contar o que fiz na praia",
+  "frases": [
+   {
+    "n": 839,
+    "pt": "Fiz um castelo de areia."
+   },
+   {
+    "n": 840,
+    "pt": "A água está gelada!"
+   },
+   {
+    "n": 841,
+    "pt": "Vi uma tartaruga no mar."
+   },
+   {
+    "n": 842,
+    "pt": "Tem areia no meu sapato!"
+   }
+  ]
+ },
+ {
+  "id": "k3-6",
+  "nivel": "k3",
+  "licao": "Meias trocadas",
+  "objetivo": "contar a história das meias trocadas",
+  "frases": [
+   {
+    "n": 843,
+    "pt": "Eu acordei tarde e me vesti bem rápido."
+   },
+   {
+    "n": 844,
+    "pt": "Na escola, todo mundo olhou para os meus pés."
+   },
+   {
+    "n": 845,
+    "pt": "Eu estava com uma meia azul e outra amarela."
+   },
+   {
+    "n": 846,
+    "pt": "No dia seguinte, meus amigos fizeram igual!"
+   }
+  ]
+ },
+ {
+  "id": "k3-7",
+  "nivel": "k3",
+  "licao": "Espuma na cozinha",
+  "objetivo": "contar como ajudei na cozinha",
+  "frases": [
+   {
+    "n": 847,
+    "pt": "Eu quis ajudar meu pai a lavar os pratos."
+   },
+   {
+    "n": 848,
+    "pt": "Coloquei sabão demais, e a espuma cresceu."
+   },
+   {
+    "n": 849,
+    "pt": "Logo havia bolhas por toda a cozinha."
+   },
+   {
+    "n": 850,
+    "pt": "Meu pai fez uma barba branca com a espuma!"
+   }
+  ]
+ },
+ {
+  "id": "k3-8",
+  "nivel": "k3",
+  "licao": "O menino novo",
+  "objetivo": "contar como fiz um novo amigo",
+  "frases": [
+   {
+    "n": 851,
+    "pt": "Um menino novo chegou à minha escola."
+   },
+   {
+    "n": 852,
+    "pt": "No recreio, ele não tinha com quem brincar."
+   },
+   {
+    "n": 853,
+    "pt": "Eu dei a ele metade do meu sanduíche."
+   },
+   {
+    "n": 854,
+    "pt": "Agora nós brincamos juntos todos os dias."
+   }
+  ]
+ },
+ {
+  "id": "k3-9",
+  "nivel": "k3",
+  "licao": "Corrida de caracóis",
+  "objetivo": "contar uma corrida bem devagar",
+  "frases": [
+   {
+    "n": 855,
+    "pt": "Fizemos uma corrida de caracóis no jardim."
+   },
+   {
+    "n": 856,
+    "pt": "O meu caracol se chamava Foguete."
+   },
+   {
+    "n": 857,
+    "pt": "No meio do caminho, ele parou para comer uma folha."
+   },
+   {
+    "n": 858,
+    "pt": "Ninguém ganhou, mas todos os caracóis almoçaram."
+   }
+  ]
+ },
+ {
+  "id": "k3-10",
+  "nivel": "k3",
+  "licao": "A vaca e o chapéu",
+  "objetivo": "contar o que aconteceu na fazenda",
+  "frases": [
+   {
+    "n": 859,
+    "pt": "Nas férias, visitei a fazenda do meu tio."
+   },
+   {
+    "n": 860,
+    "pt": "Uma vaca comeu o meu chapéu novo."
+   },
+   {
+    "n": 861,
+    "pt": "Meu tio me emprestou o chapéu dele."
+   },
+   {
+    "n": 862,
+    "pt": "À tarde, a vaca comeu esse também!"
+   }
+  ]
+ },
+ {
+  "id": "k3-11",
+  "nivel": "k3",
+  "licao": "O barco do pato",
+  "objetivo": "contar a história do guarda-chuva",
+  "frases": [
+   {
+    "n": 863,
+    "pt": "O vento levou o guarda-chuva da minha mãe."
+   },
+   {
+    "n": 864,
+    "pt": "Nós corremos atrás dele pelo parque inteiro."
+   },
+   {
+    "n": 865,
+    "pt": "Ele caiu aberto no meio do lago."
+   },
+   {
+    "n": 866,
+    "pt": "Um pato subiu nele e saiu navegando!"
+   }
+  ]
+ },
+ {
+  "id": "k3-12",
+  "nivel": "k3",
+  "licao": "O dinossauro do museu",
+  "objetivo": "contar meu passeio ao museu",
+  "frases": [
+   {
+    "n": 867,
+    "pt": "Levei meu dinossauro de brinquedo ao museu."
+   },
+   {
+    "n": 868,
+    "pt": "Lá havia um dinossauro maior que um ônibus."
+   },
+   {
+    "n": 869,
+    "pt": "Eu tirei uma foto dos dois lado a lado."
+   },
+   {
+    "n": 870,
+    "pt": "Parecia uma foto do neto com o avô!"
+   }
+  ]
+ },
+ {
+  "id": "k3-13",
+  "nivel": "k3",
+  "licao": "A banda das panelas",
+  "objetivo": "contar como nasceu a nossa banda",
+  "frases": [
+   {
+    "n": 871,
+    "pt": "Nós queríamos uma banda, mas não tínhamos tambores."
+   },
+   {
+    "n": 872,
+    "pt": "Então nós usamos as panelas da cozinha."
+   },
+   {
+    "n": 873,
+    "pt": "Minha irmã cantou, e o cachorro cantou também."
+   },
+   {
+    "n": 874,
+    "pt": "Os vizinhos abriram as janelas e dançaram."
+   }
+  ]
+ },
+ {
+  "id": "k3-14",
+  "nivel": "k3",
+  "licao": "O robô bagunceiro",
+  "objetivo": "contar a história do robô bagunceiro",
+  "frases": [
+   {
+    "n": 875,
+    "pt": "Eu fiz um robô para arrumar o meu quarto."
+   },
+   {
+    "n": 876,
+    "pt": "Ele guardou os meus sapatos na geladeira."
+   },
+   {
+    "n": 877,
+    "pt": "Depois ele colocou o leite debaixo da cama."
+   },
+   {
+    "n": 878,
+    "pt": "No fim, eu arrumei tudo sem o robô."
+   }
+  ]
+ },
+ {
+  "id": "k3-15",
+  "nivel": "k3",
+  "licao": "O tesouro da praia",
+  "objetivo": "contar uma caça ao tesouro",
+  "frases": [
+   {
+    "n": 879,
+    "pt": "Meu avô desenhou um mapa do tesouro."
+   },
+   {
+    "n": 880,
+    "pt": "Nós cavamos na areia da praia a manhã toda."
+   },
+   {
+    "n": 881,
+    "pt": "Achamos uma caixa com morangos e um bilhete."
+   },
+   {
+    "n": 882,
+    "pt": "O bilhete dizia que era hora do lanche!"
+   }
+  ]
+ },
+ {
+  "id": "k3-16",
+  "nivel": "k3",
+  "licao": "Foguete na sala",
+  "objetivo": "contar minha viagem até a lua",
+  "frases": [
+   {
+    "n": 883,
+    "pt": "Meu irmão e eu fizemos um foguete com caixas."
+   },
+   {
+    "n": 884,
+    "pt": "Nós viajamos até a lua sem sair de casa."
+   },
+   {
+    "n": 885,
+    "pt": "Lá apareceu um extraterrestre que fazia miau."
+   },
+   {
+    "n": 886,
+    "pt": "Era o nosso gato, que também queria viajar!"
+   }
+  ]
+ },
+ {
+  "id": "k3-17",
+  "nivel": "k3",
+  "licao": "O polvo de oito sapatos",
+  "objetivo": "contar uma história que eu inventei",
+  "frases": [
+   {
+    "n": 887,
+    "pt": "Eu inventei a história de um polvo muito elegante."
+   },
+   {
+    "n": 888,
+    "pt": "Ele tinha oito sapatos, um de cada cor."
+   },
+   {
+    "n": 889,
+    "pt": "Ele passava o dia inteiro colocando os sapatos."
+   },
+   {
+    "n": 890,
+    "pt": "Quando terminava, já era hora de dormir!"
+   }
+  ]
+ },
+ {
+  "nivel": "a1c",
+  "conversa": "Onde você está?",
+  "frases": [
+   {
+    "n": 891,
+    "quem": "Lia",
+    "pt": "Oi! Onde você está?"
+   },
+   {
+    "n": 892,
+    "quem": "quem estuda",
+    "pt": "Estou no ônibus. Desculpe o atraso!"
+   },
+   {
+    "n": 893,
+    "quem": "Lia",
+    "pt": "Tudo bem. Você vai demorar?"
+   },
+   {
+    "n": 894,
+    "quem": "quem estuda",
+    "pt": "Não, chego em dez minutos."
+   },
+   {
+    "n": 895,
+    "quem": "Lia",
+    "pt": "Estou na frente do café."
+   },
+   {
+    "n": 896,
+    "quem": "quem estuda",
+    "pt": "Estou vendo você!"
+   }
+  ]
+ },
+ {
+  "nivel": "a2c",
+  "conversa": "Cara de sono",
+  "frases": [
+   {
+    "n": 897,
+    "quem": "Amigo",
+    "pt": "Que cara de sono! Você está bem?"
+   },
+   {
+    "n": 898,
+    "quem": "quem estuda",
+    "pt": "Dormi só quatro horas esta noite."
+   },
+   {
+    "n": 899,
+    "quem": "Amigo",
+    "pt": "De novo? O que aconteceu?"
+   },
+   {
+    "n": 900,
+    "quem": "quem estuda",
+    "pt": "Fiquei vendo uma série até as três."
+   },
+   {
+    "n": 901,
+    "quem": "Amigo",
+    "pt": "Você deveria deixar o celular na sala."
+   },
+   {
+    "n": 902,
+    "quem": "quem estuda",
+    "pt": "Boa ideia. Vou tentar hoje à noite."
+   }
+  ]
+ },
+ {
+  "nivel": "a2c",
+  "conversa": "Visitando um apartamento",
+  "frases": [
+   {
+    "n": 903,
+    "quem": "Corretora",
+    "pt": "Este tem dois quartos e uma varanda."
+   },
+   {
+    "n": 904,
+    "quem": "quem estuda",
+    "pt": "É mais claro que o outro. O aluguel é maior?"
+   },
+   {
+    "n": 905,
+    "quem": "Corretora",
+    "pt": "Um pouco, mas já inclui a internet."
+   },
+   {
+    "n": 906,
+    "quem": "quem estuda",
+    "pt": "E o bairro é tranquilo à noite?"
+   },
+   {
+    "n": 907,
+    "quem": "Corretora",
+    "pt": "É, sim. E o metrô fica a cinco minutos."
+   },
+   {
+    "n": 908,
+    "quem": "quem estuda",
+    "pt": "Gostei muito. Posso voltar amanhã com a minha mãe?"
+   }
+  ]
+ },
+ {
+  "nivel": "a2c",
+  "conversa": "A quinta tentativa",
+  "frases": [
+   {
+    "n": 909,
+    "quem": "Colega",
+    "pt": "Por que você está sorrindo tanto?"
+   },
+   {
+    "n": 910,
+    "quem": "quem estuda",
+    "pt": "Minha mãe passou na prova de direção!"
+   },
+   {
+    "n": 911,
+    "quem": "Colega",
+    "pt": "Que ótimo! Foi a primeira tentativa dela?"
+   },
+   {
+    "n": 912,
+    "quem": "quem estuda",
+    "pt": "Não, foi a quinta. Ela nunca desistiu."
+   },
+   {
+    "n": 913,
+    "quem": "Colega",
+    "pt": "E aonde ela quer ir primeiro?"
+   },
+   {
+    "n": 914,
+    "quem": "quem estuda",
+    "pt": "Ela disse que vai me levar ao trabalho amanhã."
+   }
+  ]
+ },
+ {
+  "nivel": "a3c",
+  "conversa": "Perto do mar",
+  "frases": [
+   {
+    "n": 915,
+    "quem": "Amiga",
+    "pt": "Se você pudesse morar em qualquer lugar, onde seria?"
+   },
+   {
+    "n": 916,
+    "quem": "quem estuda",
+    "pt": "Perto do mar, mesmo que eu ganhasse menos."
+   },
+   {
+    "n": 917,
+    "quem": "Amiga",
+    "pt": "E do que você sentiria mais falta?"
+   },
+   {
+    "n": 918,
+    "quem": "quem estuda",
+    "pt": "Dos amigos, mas acho que eles iriam me visitar."
+   },
+   {
+    "n": 919,
+    "quem": "Amiga",
+    "pt": "Então por que você ainda não foi?"
+   },
+   {
+    "n": 920,
+    "quem": "quem estuda",
+    "pt": "Boa pergunta. Acho que eu estava esperando alguém perguntar."
+   }
+  ]
+ },
+ {
+  "nivel": "k1c",
+  "conversa": "Bom dia, mamãe!",
+  "frases": [
+   {
+    "n": 921,
+    "quem": "Mamãe",
+    "pt": "Bom dia! Está com sono?"
+   },
+   {
+    "n": 922,
+    "quem": "quem estuda",
+    "pt": "Sim, mamãe."
+   },
+   {
+    "n": 923,
+    "quem": "Mamãe",
+    "pt": "Quer leite ou água?"
+   },
+   {
+    "n": 924,
+    "quem": "quem estuda",
+    "pt": "Leite, por favor."
+   },
+   {
+    "n": 925,
+    "quem": "Mamãe",
+    "pt": "Onde está o seu sapato?"
+   },
+   {
+    "n": 926,
+    "quem": "quem estuda",
+    "pt": "No meu pé!"
+   }
+  ]
+ },
+ {
+  "nivel": "k1c",
+  "conversa": "Que bicho sou eu?",
+  "frases": [
+   {
+    "n": 927,
+    "quem": "Vovô",
+    "pt": "Que bicho sou eu?"
+   },
+   {
+    "n": 928,
+    "quem": "quem estuda",
+    "pt": "Você é grande?"
+   },
+   {
+    "n": 929,
+    "quem": "Vovô",
+    "pt": "Não! Sou pequeno e verde."
+   },
+   {
+    "n": 930,
+    "quem": "quem estuda",
+    "pt": "Você é um sapo!"
+   },
+   {
+    "n": 931,
+    "quem": "Vovô",
+    "pt": "Isso! Você acertou!"
+   },
+   {
+    "n": 932,
+    "quem": "quem estuda",
+    "pt": "Eba! Agora sou eu!"
+   }
+  ]
+ },
+ {
+  "nivel": "k2c",
+  "conversa": "No balanço",
+  "frases": [
+   {
+    "n": 933,
+    "quem": "Theo",
+    "pt": "Oi! Quer brincar no balanço?"
+   },
+   {
+    "n": 934,
+    "quem": "quem estuda",
+    "pt": "Quero! Você me empurra?"
+   },
+   {
+    "n": 935,
+    "quem": "Theo",
+    "pt": "Claro! Está alto demais?"
+   },
+   {
+    "n": 936,
+    "quem": "quem estuda",
+    "pt": "Não, está muito divertido!"
+   },
+   {
+    "n": 937,
+    "quem": "Theo",
+    "pt": "Depois você me empurra?"
+   },
+   {
+    "n": 938,
+    "quem": "quem estuda",
+    "pt": "Sim, agora é a sua vez!"
+   }
+  ]
+ },
+ {
+  "nivel": "k3c",
+  "conversa": "Era uma vez",
+  "frases": [
+   {
+    "n": 939,
+    "quem": "Vovó",
+    "pt": "Hoje você me conta uma história?"
+   },
+   {
+    "n": 940,
+    "quem": "quem estuda",
+    "pt": "Conto! Era uma vez um leão que adorava dançar."
+   },
+   {
+    "n": 941,
+    "quem": "Vovó",
+    "pt": "E com quem ele dançava?"
+   },
+   {
+    "n": 942,
+    "quem": "quem estuda",
+    "pt": "Com um macaco que tocava tambor."
+   },
+   {
+    "n": 943,
+    "quem": "Vovó",
+    "pt": "Que divertido! E como termina a história?"
+   },
+   {
+    "n": 944,
+    "quem": "quem estuda",
+    "pt": "Todos dançam até a lua aparecer."
+   }
+  ]
+ }
+]

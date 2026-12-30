@@ -1,0 +1,25 @@
+const {chromium}=require('playwright');let U;
+(async()=>{const sv=await require('./sv.js')();U=sv.U;const b=await chromium.launch();const log=(...a)=>console.log(...a);
+const mk=async(w,h,st,o={})=>{const c=await b.newContext({viewport:{width:w,height:h},reducedMotion:'reduce',...o});
+await c.addInitScript(()=>{class R{start(){window.__r=this;setTimeout(()=>{const t=window.__say;this.onresult({results:[Object.assign([{transcript:t}],{isFinal:true})]});this.onend&&this.onend()},30)}stop(){}abort(){}};window.SpeechRecognition=window.webkitSpeechRecognition=R});
+const p=await c.newPage();p.setDefaultTimeout(4000);p.on('pageerror',e=>log('JS',e.message));p.on('request',r=>{if(!/^(http:..localhost|blob)/.test(r.url())&&!r.url().startsWith('data'))log('EXT',r.url())});await p.goto(U);if(st){await p.evaluate(s=>{localStorage.pipa=JSON.stringify(s)},st);await p.goto(U+'#trilha');await p.reload();await p.waitForSelector('.tr')}return p};
+const st=(lang,modo,nivel,x={})=>({cur:'x',perfis:{x:{lang,modo,nivel,fitas:{},srs:{},sk:{},total:0,...x}},dias:{},meta:2,rom:true,efeito:false});
+const setEx=(p,ex)=>p.evaluate(ex=>{const L=JSON.parse(localStorage['pipa-licao2']);L.ex=ex;L.i=0;L.r=null;localStorage['pipa-licao2']=JSON.stringify(L)},ex);
+const go=async(p,ex)=>{await p.goto(U+'#trilha');await p.waitForTimeout(40);await p.click('[data-a=licao] >> nth=0');await p.waitForTimeout(60);await setEx(p,ex);await p.reload();await p.waitForTimeout(150)};
+await Promise.all([
+(async()=>{const p=await mk(390,844);await p.click('text=Descobrir meu nível');await p.click('#app [data-v=a]');await p.click('#app [data-v=en]');await p.waitForSelector('[data-a=nao-sei]');await p.screenshot({path:'s1.png'});
+ for(let i=0;i<12;i++){const T=await p.evaluate(()=>JSON.parse(localStorage['pipa-teste2']));if(T.fim)break;const e=T.ex[T.i];if(i<8){if(e.ops)await p.click(`[data-a=resp][data-v="${e.ops.indexOf(e.k==='lacuna'?e.certa:e.n)}"]`);else{for(let j=0;j<e.w.length;j++)await p.click(`[data-a=poe][data-v="${j}"]`);await p.click('[data-a=conf-monta]')}}else await p.click('[data-a=nao-sei]')}
+ log('teste:',await p.innerText('.vit h2'));await p.goBack();await p.waitForTimeout(80);log('voltar:',await p.innerText('#app h2'))})(),
+(async()=>{const p=await mk(390,844,st('en','a',1));await p.click('.ceu .btn');await p.click('[data-a=visto]');await p.click('[data-a=visto]');await p.click('[data-a=sair]');log('retoma:',await p.innerText('.ceu .btn'),'|',(await p.innerText('.ceu p')).split('\n')[1]);
+ for(const [n,t] of[[13,'the bill please'],[13,'the bill'],[40,'I wake up at 7'],[70,'the idea is good but it cost to much'],[55,'i have never been their'],[2,'thanks']]){await go(p,[{k:'digita',s:'escrever',n},{k:'novo',s:'ler',n:1}]);await p.fill('#dig',t);await p.press('#dig','Enter');log('digita',t,'=>',(await p.innerText('.fb')).replace(/\n+/g,' / '))}
+ await p.screenshot({path:'s2.png'});
+ for(const [n,t] of[[40,'I wake up at 7'],[40,'I work from home on Mondays']]){await p.evaluate(t=>sessionStorage.t=t,t);await go(p,[{k:'fala',s:'falar',n,cego:true,viu:0},{k:'novo',s:'ler',n:1}]);await p.evaluate(t=>window.__say=t,t);await p.click('#bmic');await p.waitForTimeout(80);log('fala',t,'=>',(await p.locator('.fb, .ouviu').first().innerText()).slice(0,90).replace(/\n+/g,' / '))}
+ await p.goto(U+'#trilha');await p.waitForTimeout(60);await p.click('[data-a=conversa]');await p.waitForTimeout(80);await p.screenshot({path:'s3.png'})})(),
+(async()=>{const p=await mk(1100,1500,st('ko','a',1,{fitas:{'a1-0':3,'a1-1':1},total:9,sk:{ler:20,ouvir:9,falar:4,escrever:12},conv:{0:2},sons:{0:1}}));await p.screenshot({path:'t1.png'});await p.setViewportSize({width:390,height:844});await p.click('[data-a=sons][data-v="1"]');await p.waitForTimeout(80);await p.screenshot({path:'s4.png'})})(),
+(async()=>{const p=await mk(390,844,st('ja','k',1));await p.screenshot({path:'k0.png'});await p.click('.ceu .btn');await p.waitForTimeout(60);await p.click('[data-a=visto]');await p.waitForTimeout(80);await p.screenshot({path:'k1.png'});await p.click('[data-a=resp]');
+ await go(p,[{k:'fala',s:'falar',n:20,viu:0},{k:'novo',s:'ler',n:1}]);log('kids mic aparece:',!!(await p.$('#bmic')));
+ await p.goto(U+'#trilha');await p.waitForTimeout(60);await p.click('text=Ajustes');await p.waitForTimeout(60);await p.click('text=Ligar o microfone');log('adulto:',await p.innerText('#app .ops'));
+ await p.goto(U+'#inicio');await p.waitForTimeout(60);log('videos p/ kids visível:',await p.isVisible('#videos'));
+ const p2=await mk(390,844,st('ja','k',3));await p2.click('.ceu .btn');await p2.waitForTimeout(80);await p2.screenshot({path:'k2.png'});
+ await go(p2,[{k:'pares',s:'ler',ns:[20,21,22,23],a:[21,20,23,22],b:[20,21,22,23],ok:[21],sel:null,err:0}]);await p2.screenshot({path:'k3.png'});for(const n of[20,22,23]){await p2.click(`[data-a=par-a][data-v="${n}"]`);await p2.click(`[data-a=par-b][data-v="${n}"]`)}await p2.click('#cont');await p2.waitForTimeout(80);await p2.screenshot({path:'k4.png'})})()
+]);sv.s.close();await b.close()})().catch(e=>{console.log(e.message);process.exit(1)})

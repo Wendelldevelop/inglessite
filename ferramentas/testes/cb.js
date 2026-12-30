@@ -1,0 +1,5 @@
+// cobertura: toda frase e exemplo tem audio? o navegador toca TODOS de verdade?
+const {chromium}=require('playwright');(async()=>{const sv=await require('./sv.js')();const b=await chromium.launch();
+await Promise.all(process.argv.slice(2).map(async l=>{const p=await b.newPage();await p.goto(sv.U);const r=await p.evaluate(async l=>{await new Promise(k=>{const s=document.createElement('script');s.src='idiomas/'+l+'.js';s.onload=k;document.head.append(s)});const L=LINGUA[l],falta=[];const pk={};let n=0,ruim=[],dur=0;const ctx=new OfflineAudioContext(1,24000,24000);
+for(const id of [...L.f.keys(),...L.x.map((_,i)=>'x'+i)]){const a=L.a[id];if(!a){falta.push(id);continue}pk[a[0]]??=await(await fetch('audio/'+l+'-'+a[0]+'.mp3')).arrayBuffer();try{const d=await ctx.decodeAudioData(pk[a[0]].slice(a[1],a[1]+a[2]));const m=d.getChannelData(0).reduce((x,y)=>Math.max(x,Math.abs(y)),0);dur+=d.duration;if(d.duration<.25||d.duration>12||m<.1)ruim.push([id,d.duration,m]);n++}catch(e){ruim.push([id,'nao decodifica'])}}
+return{l,n,falta:falta.length,f:falta.slice(0,5),ruim,min:Math.round(dur/6)/10}},l);console.log(JSON.stringify(r))}));await b.close();sv.s.close()})()
