@@ -25,7 +25,8 @@ Quando o site tiver endereço próprio, troque o valor de `ENDERECO` em `conteud
 
 | Onde | O que tem |
 |---|---|
-| `index.html`, `estilo.css`, `app.js` | página inicial, visual e funcionamento |
+| `index.html`, `casa.css`, `aula.js`, `img/` | página inicial e a lição que roda na abertura |
+| `estilo.css`, `app.js` | visual e funcionamento do curso |
 | `conteudo.js`, `curso2.js`, `curso3.js`, `curso4.js` | lições e conversas em português |
 | `cursos.js` | cursos gratuitos de universidades |
 | `idiomas/XX.json` | frases, pronúncia, respostas aceitas e dicas de cada idioma |

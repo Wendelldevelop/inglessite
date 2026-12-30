@@ -3,82 +3,121 @@
 <head>
 <meta charset="utf-8">
 <title>Pipa idiomas</title>
-<meta name="claude:search" content="Site em português para aprender inglês, chinês, coreano, francês, japonês e espanhol. A pessoa escolhe adulto ou kids, um de três níveis ou faz um teste rápido, e treina ler, escrever, falar e ouvir em lições curtas, sons e letras, e conversas simuladas. Cada vitória vira uma fita na rabiola de uma pipa. Visual em verde-petróleo e tangerina, com bastante fundo claro e uma pipa geométrica. Parecido com um app de idiomas como o Duolingo.">
+<meta name="claude:search" content="Site em português para aprender inglês, chinês, coreano, francês, japonês e espanhol. A pessoa escolhe adulto ou kids, um de três níveis ou faz um teste rápido, e treina ler, escrever, falar e ouvir em lições curtas, sons e letras, e conversas simuladas. Cada vitória vira uma fita na rabiola de uma pipa. Visual azul com botões amarelos e detalhes em rosa. A página inicial abre com uma lição rodando em um celular e mostra métodos, níveis, os sete meses, planos, links e dúvidas. Parecido com um app de idiomas como o Duolingo.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Lições curtas e grátis de inglês, espanhol, francês, japonês, coreano e chinês, com áudio, fala e conversas. Para adultos e crianças, sem cadastro.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Pipa: aprenda um idioma em poucos minutos por dia">
+<meta property="og:title" content="Pipa: um idioma novo em lições de três minutos">
 <meta property="og:description" content="Lições curtas e grátis de inglês, espanhol, francês, japonês, coreano e chinês, com áudio, fala e conversas. Para adultos e crianças, sem cadastro.">
 <link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="casa.css">
 </head>
 <body>
 <header>
-  <a class="logo" href="#inicio"><svg viewBox="0 0 30 36" aria-hidden="true"><path d="M15 1 28 14 15 30 2 14Z" fill="#ffc978"/><path d="M15 1 28 14H2Z" fill="#ff8660"/><path d="M15 30q5 2 1 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>Pipa</a>
-  <button class="abre" data-a="menu" aria-expanded="false" aria-controls="menu">Menu</button><nav aria-label="Principal"><span id="menu"><a href="#idiomas">Idiomas</a><a href="#metodos">Como funciona</a><a href="#jornada">Os 7 meses</a><a href="#planos">Planos</a><a href="#duvidas">Dúvidas</a></span><a class="btn sm" id="navcta" href="#comecar">Começar</a></nav>
+  <a class="logo" href="#inicio"><svg viewBox="0 0 30 36" aria-hidden="true"><path d="M15 1 28 14 15 30 2 14Z" fill="#ff3f86" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M15 1 28 14H2Z" fill="#ffd12e"/><path d="M15 30q5 2 1 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>Pipa</a>
+  <nav aria-label="Principal"><button class="abre" data-a="menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>Menu</button><div id="menu"><a href="#metodos">Como funciona</a><a href="#niveis">Níveis</a><a href="#jornada">Os 7 meses</a><a href="#planos" data-so-adulto>Planos</a><a href="#links" data-so-adulto>Links</a><a href="#duvidas">Dúvidas</a></div></nav>
+  <a class="btn sm" id="navcta" data-comeca href="#comecar">Começar</a>
 </header>
 
 <main id="casa">
-  <section class="hero" id="inicio">
-    <div class="in">
-      <div class="txt">
-        <h1>Aprenda um idioma em poucos minutos por dia</h1>
-        <p>Inglês, espanhol, francês, japonês, coreano ou chinês. São sete meses de lições curtas para ler, escrever, falar e ouvir, do zero ou de onde você parou.</p>
-        <p class="acts"><a class="btn" id="herocta" href="#comecar">Começar agora</a><a class="btn ghost" href="#jogo">Experimentar um pouco</a></p>
-        <p class="selinho">Cada lição vira uma fita na sua pipa. Grátis no lançamento, sem cadastro.</p>
-      </div>
-      <div class="pipa" id="heropipa"></div>
+  <section class="topo" id="inicio"><div class="w">
+    <div class="topo-tx">
+      <h1>Um idioma novo em lições de três minutos</h1>
+      <p class="chamada">Você ouve, monta a frase, fala no microfone e vê na hora o que acertou. São sete meses de curso, do primeiro oi até conversar sobre trabalho.</p>
+      <p class="rot" id="rot-lang">Quero aprender</p>
+      <div class="escolhe" role="group" aria-labelledby="rot-lang" data-linguas></div>
+      <p class="acts"><a class="btn" id="herocta" data-comeca href="#comecar">Começar grátis</a><a class="btn ghost" href="#planos" data-so-adulto>Ver planos</a></p>
+      <p class="mini-nota">Grátis no lançamento, sem cartão e sem cadastro.</p>
     </div>
-    <div id="bairro"></div>
-    <button class="para" data-a="parar" aria-pressed="false" aria-label="Parar animação" title="Parar animação"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pp" d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="3.500" stroke-linecap="round"/><path class="pl" d="M8 5v14l11-7Z" fill="currentColor"/></svg></button>
-  </section>
-  <section class="band sol" id="jogo"><div class="w jogo">
-    <div><h2>Que idioma é este?</h2><p class="lead">Toque, ouça e adivinhe. Cada acerto amarra uma fita na pipa. No fim, você monta uma frase de verdade.</p><div id="brinca"></div></div>
-    <div class="fitas" id="jogopipa"></div>
+    <div class="aula" id="aula"></div>
   </div></section>
-  <section class="band" id="idiomas"><div class="w">
-    <h2>Escolha o seu idioma</h2>
-    <p class="lead">Todos têm <span data-n="a"></span> lições para adultos e <span data-n="k"></span> para crianças, com áudio em cada frase.</p>
-    <div id="lang"></div>
+
+  <section class="fatos" aria-label="O curso em números"><dl class="w">
+    <div><dt>Idiomas</dt><dd>6</dd></div>
+    <div><dt>Meses de curso</dt><dd>7</dd></div>
+    <div><dt>Lições para adultos</dt><dd data-n="a"></dd></div>
+    <div><dt>Lições para crianças</dt><dd data-n="k"></dd></div>
+    <div><dt>Frases com áudio, por idioma</dt><dd data-n="f"></dd></div>
+  </dl></section>
+
+  <section class="sec" id="metodos"><div class="w">
+    <div class="cab"><h2>Quatro jeitos de estudar que já foram medidos</h2><p>Em cada um, o que você faz no Pipa e o que pesquisadores encontraram em outras turmas.</p></div>
+    <ol class="met">
+      <li><div><h3>Falar desde o primeiro dia</h3><p>Aperte o microfone e fale. O site ouve, marca palavra por palavra e mostra o que treinar.</p></div>
+        <div class="ex" aria-hidden="true"><p class="pal" lang="en"><b class="s">A</b><b class="s">coffee,</b><b class="t">please</b></p><p>2 palavras certas, 1 para treinar</p></div>
+        <p class="pes"><strong>15 estudos</strong> em que o computador ouviu alunos de inglês. O efeito na pronúncia foi médio, maior nos sons do que no ritmo da fala. <a href="https://doi.org/10.1017/S0958344023000113" target="_blank" rel="noopener">Ngo, Chen e Lai, 2024</a></p></li>
+      <li><div><h3>Saber na hora onde errou</h3><p>Errou? A resposta certa aparece com áudio, e a frase volta na mesma lição para você acertar.</p></div>
+        <div class="ex" aria-hidden="true"><p class="pal" lang="en"><s>Good night</s><b class="s">Good morning</b></p><p>Bom dia</p></div>
+        <p class="pes"><strong>827 alunos</strong> em sala de aula, em 15 estudos. Corrigir a fala do aluno ajudou no aprendizado. Lá, quem corrigia era o professor. <a href="https://doi.org/10.1017/S0272263109990520" target="_blank" rel="noopener">Lyster e Saito, 2010</a></p></li>
+      <li><div><h3>Lembrar sem olhar</h3><p>Na primeira rodada, a frase aparece. Na segunda, você monta. Na terceira, a ajuda some e a frase sai de você.</p></div>
+        <div class="ex" aria-hidden="true"><p class="pal" lang="en"><b>morning</b><b>Good</b></p><p class="pal"><b class="vz"></b><b class="vz"></b></p></div>
+        <p class="pes"><strong>272 comparações</strong> entre jeitos de estudar, em várias matérias. Quem testava a memória aprendia mais do que quem só relia. <a href="https://doi.org/10.3102/0034654316689306" target="_blank" rel="noopener">Adesope, Trevisan e Sundararajan, 2017</a></p></li>
+      <li><div><h3>Rever antes de esquecer</h3><p>Acertou? A frase descansa e volta em outro dia. Cada acerto aumenta o intervalo.</p></div>
+        <div class="ex" aria-hidden="true"><p class="dias"><span>hoje</span><span>amanhã</span><span>dias depois</span><span>semanas depois</span></p></div>
+        <p class="pes"><strong>3.411 pessoas</strong> aprendendo idiomas, em 48 experimentos. Espaçar o estudo funcionou melhor do que fazer tudo de uma vez. <a href="https://eld.bl.uk/catalog/100152978253_0x000001" target="_blank" rel="noopener">Kim e Webb, 2022</a></p></li>
+    </ol>
+    <p class="fonte">Os números são de participantes dessas pesquisas, não de usuários do Pipa. O próprio Pipa ainda não foi avaliado em um estudo, e os autores não têm ligação com ele. O tempo para aprender muda de pessoa para pessoa. <a href="#pesquisas">Ver como cada lição usa isso</a></p>
   </div></section>
-  <section class="voo" id="metodos"><div class="w">
-    <div class="ceuzinho" id="ceuzinho"></div>
-    <div class="trajeto">
-      <h2>Quatro métodos fazem sua pipa subir</h2>
-      <p class="lead">Não inventamos estes métodos. Eles vêm de pesquisas sobre aprendizado, e é assim que o Pipa usa cada um.</p>
-      <ol class="passos"><li class="passo" data-n="1"><h3>Falar desde o primeiro dia</h3><p>Aperte o microfone e fale. O site ouve, marca palavra por palavra e mostra o que treinar.</p><div class="cena" aria-hidden="true"><p class="marca" lang="en"><span class="s">A</span> <span class="s">coffee,</span> <span class="t">please</span></p><p class="nt">2 palavras certas, 1 para treinar</p></div></li><li class="passo" data-n="2"><h3>Saber na hora onde errou</h3><p>Errou? A resposta certa aparece com áudio, e a frase volta no fim da lição para você acertar.</p><div class="cena" aria-hidden="true"><p class="marca" lang="en"><s>Good night</s></p><p class="marca" lang="en"><span class="s">Good morning</span></p><p class="nt">Bom dia</p></div></li><li class="passo" data-n="3"><h3>Lembrar sem olhar</h3><p>A primeira fita mostra a frase. Na segunda você monta. Na terceira a ajuda some e a frase sai de você.</p><div class="cena" aria-hidden="true"><p class="marca" lang="en"><span>Good morning</span></p><p class="marca" lang="en"><span>morning</span> <span>Good</span></p><p class="marca"><span class="vz">&nbsp;</span> <span class="vz">&nbsp;</span></p></div></li><li class="passo" data-n="4"><h3>Rever antes de esquecer</h3><p>Acertou? A frase descansa e volta em outro dia. Cada acerto aumenta o intervalo.</p><div class="cena" aria-hidden="true"><ol class="dias"><li>hoje</li><li>amanhã</li><li>dias depois</li><li>semanas depois</li></ol></div></li></ol>
-    </div>
+
+  <section class="sec suave" id="niveis"><div class="w">
+    <div class="cab"><h2>Comece do ponto certo</h2><p>Toque na frase para ouvir. Se ela já é fácil para você, pule para o próximo nível.</p></div>
+    <div class="escolhe" role="group" aria-label="Idioma das frases" data-linguas></div>
+    <div class="niv" id="niv"></div>
+    <div class="teste"><div><h3>Não sei meu nível</h3><p>Um teste de até 12 perguntas mostra por onde começar. Leva poucos minutos e não precisa de cadastro.</p></div><a class="btn azul" href="#comecar" data-a="ini-nivel" data-v="0">Fazer o teste</a></div>
   </div></section>
-  <section class="band" id="resultados"><div class="w">
-    <h2>Do primeiro oi até fechar um acordo</h2>
-    <p class="lead">Escolha um idioma e toque nas frases. São frases do curso, uma de cada nível.</p>
-    <div id="cresce"></div>
-  </div></section>
-  <section class="jornada" id="jornada"><div class="w">
-    <h2>Sete meses de curso, duas lições por dia</h2>
-    <p class="lead">Cada mês termina com uma prova e um selo. Toque em uma pipa para ver o que você aprende naquele mês.</p>
+
+  <section class="sec" id="jornada"><div class="w">
+    <div class="cab"><h2>O que você aprende em cada mês</h2><p>Sete meses, com duas lições por dia. Cada mês termina com uma prova e um selo. Toque em um mês para ver a lista de lições.</p></div>
     <div id="voos"></div>
     <div id="mes"></div>
   </div></section>
-  <section class="band" id="niveis"><div class="w">
-    <h2>De onde você quer partir?</h2>
-    <div class="niv" id="niv"></div>
-  </div></section>
-  <section class="duo">
-    <a href="#comecar" data-a="ini-modo" data-v="a"><h2>Adulto</h2><p>Café, viagem, trabalho, opinião. Frases que você usa ainda esta semana.</p><span class="btn sm">Quero para mim</span></a>
-    <a href="#comecar" data-a="ini-modo" data-v="k"><h2>Kids</h2><p>Bichos, cores, lanche e histórias. Figuras para começar, letras grandes e nada de digitar.</p><span class="btn sm">É para criança</span></a>
+
+  <section class="quem" id="quem"><h2 class="so-leitor">Adulto ou Kids</h2>
+    <div class="q-a"><div><h3>Adulto</h3><p>Café, viagem, trabalho e opinião. Frases que você usa ainda esta semana.</p>
+      <ul><li><span data-n="a"></span> lições e <span data-n="ca"></span> conversas</li><li>Escreve de memória e fala sem ver a resposta</li><li>Prova e selo no fim de cada mês</li></ul>
+      <a class="btn" href="#comecar" data-a="ini-modo" data-v="a">Quero para mim</a></div>
+      <img src="img/adulto.webp" width="600" height="831" alt="Tela do curso adulto: uma conversa de café em inglês" loading="lazy"></div>
+    <div class="q-k"><div><h3>Kids</h3><p>Bichos, cores, lanche e histórias. Letras grandes e nada de digitar.</p>
+      <ul><li><span data-n="k"></span> lições e <span data-n="ck"></span> conversas</li><li>Começa com figuras e som</li><li>Microfone só liga com um adulto por perto</li></ul>
+      <a class="btn azul" href="#comecar" data-a="ini-modo" data-v="k">É para criança</a></div>
+      <img src="img/kids.webp" width="600" height="831" alt="Tela do curso Kids: ligar os bichos às palavras em inglês" loading="lazy"></div>
   </section>
-  <section class="band sol" id="planos"><div class="w">
-    <h2>Grátis durante o lançamento</h2>
-    <p class="lead">Todas as lições, em todos os idiomas, sem cartão e sem cadastro.</p>
-    <div class="acts"><a class="btn azul" id="planocta" href="#comecar">Começar grátis</a></div>
-    <details class="nivel depois"><summary><b>Quanto vai custar depois?</b><span>Preços previstos. O pagamento ainda não está aberto.</span></summary><div id="plano"></div></details>
+
+  <section class="sec suave" id="planos"><div class="w">
+    <div class="cab"><h2>Planos</h2><p>Durante o lançamento, tudo é grátis. Os outros preços valem depois, e o pagamento ainda não está aberto.</p></div>
+    <div class="planos" id="plano"></div>
   </div></section>
-  <section class="band" id="duvidas"><div class="w">
-    <h2>Dúvidas comuns</h2>
-    <div class="faq"><details class="nivel"><summary><b>Preciso criar conta?</b></summary><p>Não. Suas fitas ficam guardadas neste navegador. Para passar para outro aparelho, abra a sua trilha e toque em “Guardar ou trazer progresso”.</p></details><details class="nivel"><summary><b>Preciso falar no microfone?</b></summary><p>Não. Você pode pular a fala e montar a frase no lugar. Se quiser falar, o site mostra quais palavras saíram certas.</p></details><details class="nivel"><summary><b>Quanto tempo leva por dia?</b></summary><p>Uma lição leva uns 3 minutos. Com duas lições e a revisão, são uns 10 minutos por dia. No começo você escolhe se quer uma, duas ou quatro.</p></details><details class="nivel"><summary><b>Vou falar o idioma depois dos sete meses?</b></summary><p>Depende do idioma e de quanto você pratica, então não prometemos um prazo. O curso vai do primeiro oi até contar histórias e defender uma ideia. Quem começa no nível 2 tem cinco meses de lições novas, e quem começa no nível 3 tem dois. Depois, as revisões continuam.</p></details><details class="nivel"><summary><b>Serve para criança?</b></summary><p>Sim. O modo Kids começa com figuras, tem letras grandes e nada de digitar. O microfone vem desligado: na primeira vez, o site pede para chamar um adulto.</p></details><details class="nivel"><summary><b>Quem fez as lições?</b></summary><p>Elas foram escritas com ajuda de inteligência artificial e podem ter erros. O Pipa não dá diploma nem garante resultado em provas.</p></details></div>
+
+  <section class="sec amarelo" id="jogo"><div class="w jogo">
+    <div><h2>Que idioma é este?</h2><p>Toque, ouça e adivinhe. São três rodadas. No fim, você monta uma frase de verdade.</p></div>
+    <div id="brinca"></div>
   </div></section>
-  <section class="parte"><div class="w"><h2>Agora monte o seu curso</h2><p>Escolha o idioma, o nível e quem vai aprender.</p><div class="acts"><a class="btn" id="partecta" href="#comecar">Começar agora</a><a class="btn ghost" href="#comecar" data-a="ini-nivel" data-v="0">Descobrir meu nível</a></div></div><div class="passa" id="passa" aria-hidden="true"></div></section>
+
+  <section class="sec" id="links" data-so-adulto><div class="w">
+    <div class="cab"><h2>Links para ir além</h2><p>Cursos de universidades para estudar junto com o Pipa. As aulas são em outro idioma, quase sempre inglês, mas o navegador traduz a página.</p></div>
+    <div class="escolhe" role="group" aria-label="Idioma dos cursos" data-linguas></div>
+    <div class="alem"><div id="unis-casa"></div>
+      <ul class="atalhos" id="atalhos"></ul></div>
+  </div></section>
+
+  <section class="sec suave" id="duvidas"><div class="w duv">
+    <div class="cab"><h2>Dúvidas comuns</h2><p>Não achou a sua? Veja também a <a href="#privacidade">página de privacidade e créditos</a>.</p></div>
+    <div class="faq">
+      <details open data-so-adulto><summary>Quanto custa?</summary><p>Hoje, nada. Durante o lançamento, todas as lições são grátis, sem cartão. Depois, os planos previstos vão de <span data-p="1"></span> por um mês a <span data-p="6"></span> por seis meses, e o vitalício custa <span data-p="v"></span>.</p></details>
+      <details><summary>Preciso criar conta?</summary><p>Não. Seu progresso fica guardado neste navegador. Para passar para outro aparelho, abra a sua trilha e toque em “Guardar ou trazer progresso”.</p></details>
+      <details><summary>Funciona no celular?</summary><p>Sim, direto no navegador, sem instalar nada. Para falar no microfone, abra no Chrome.</p></details>
+      <details><summary>Preciso falar no microfone?</summary><p>Não. Você pode pular a fala e montar a frase no lugar. Se quiser falar, o site mostra quais palavras saíram certas.</p></details>
+      <details><summary>Quanto tempo leva por dia?</summary><p>Uma lição leva uns 3 minutos. Com duas lições e a revisão, são uns 10 minutos por dia. No começo você escolhe se quer uma, duas ou quatro.</p></details>
+      <details><summary>Vou falar o idioma depois dos sete meses?</summary><p>Depende do idioma e de quanto você pratica, então não prometemos um prazo. O curso vai do primeiro oi até contar histórias e defender uma ideia. Quem começa no nível 2 tem cinco meses de lições novas, e quem começa no nível 3 tem dois. Depois, as revisões continuam.</p></details>
+      <details><summary>Serve para criança?</summary><p>Sim. O modo Kids começa com figuras, tem letras grandes e nada de digitar. O microfone vem desligado: na primeira vez, o site pede para chamar um adulto.</p></details>
+      <details><summary>Quem fez as lições?</summary><p>Elas foram escritas com ajuda de inteligência artificial e podem ter erros. O Pipa não dá diploma nem garante resultado em provas.</p></details>
+    </div>
+  </div></section>
+
+  <section class="fim"><div class="fim-tx"><h2>Sua primeira frase em outro idioma sai hoje</h2><p>Escolha o idioma, diga quanto já sabe e faça a primeira lição em três minutos.</p>
+    <p class="acts"><a class="btn" id="partecta" data-comeca href="#comecar">Começar grátis</a><a class="btn ghost" href="#comecar" data-a="ini-nivel" data-v="0">Descobrir meu nível</a></p></div>
+    <img src="img/amigos.webp" width="1200" height="800" alt="Grupo de amigos sentados de costas, abraçados, olhando o mar" loading="lazy"></section>
 </main>
 
 <main id="mais" hidden>
@@ -117,14 +156,20 @@
     <p>No modo Kids o microfone vem desligado. Na primeira vez, o site pede para chamar um adulto antes de ligar. Os cursos e vídeos de outros sites não aparecem.</p>
     <h3>Aprendizado</h3>
     <p>As lições foram escritas para o Pipa com ajuda de inteligência artificial e podem ter erros. O Pipa não dá diploma nem garante resultado em provas.</p>
-    <h3>Áudios e letras</h3>
-    <p>A maior parte das vozes é sintética, feita por computador com <a href="https://huggingface.co/Supertone/supertonic-3" rel="noopener">Supertonic 3</a> e <a href="https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh" rel="noopener">Kokoro</a> (licença Apache 2.0). Palavras curtas em chinês são de Chen Wang, Yue Tan, Nicolas Vion e Hugo Pierre Lopez, do <a href="https://github.com/hugolpz/audio-cmn/" rel="noopener">Audio-CMN</a>, 2015, licença <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. Cortamos o silêncio e ajustamos o volume, e essas versões seguem a mesma licença. As letras Gabarito e Figtree usam a licença SIL Open Font 1.1.</p>
+    <h3>Áudios, letras e foto</h3>
+    <p>A maior parte das vozes é sintética, feita por computador com <a href="https://huggingface.co/Supertone/supertonic-3" rel="noopener">Supertonic 3</a> e <a href="https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh" rel="noopener">Kokoro</a> (licença Apache 2.0). Palavras curtas em chinês são de Chen Wang, Yue Tan, Nicolas Vion e Hugo Pierre Lopez, do <a href="https://github.com/hugolpz/audio-cmn/" rel="noopener">Audio-CMN</a>, 2015, licença <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. Cortamos o silêncio e ajustamos o volume, e essas versões seguem a mesma licença. As letras Gabarito e Figtree usam a licença SIL Open Font 1.1. A foto dos amigos é do <a href="https://unsplash.com/license" rel="noopener">Unsplash</a>.</p>
   </div></section>
 </main>
 
 <main id="app" hidden></main>
 
-<footer><div class="w"><strong>Pipa</strong><p>Seu progresso fica guardado neste aparelho, neste navegador.</p><p class="pe"><a href="#idiomas">Idiomas</a> <a href="#jornada">Os 7 meses</a> <a href="#niveis">Níveis</a> <a href="#planos">Planos</a> <a href="#pesquisas">Pesquisas</a> <a href="#cursos">Cursos de universidades</a> <a href="#videos">Vídeos</a> <a href="#privacidade">Privacidade e créditos</a></p></div></footer>
+<footer><div class="w pe">
+  <div class="pe-a"><strong>Pipa</strong><p>Inglês, espanhol, francês, japonês, coreano e chinês, para adultos e crianças.</p><p>Seu progresso fica guardado neste aparelho, neste navegador.</p></div>
+  <nav aria-label="Curso"><h2>Curso</h2><a href="#metodos">Como funciona</a><a href="#niveis">Níveis</a><a href="#jornada">Os 7 meses</a><a href="#planos" data-so-adulto>Planos</a><a href="#duvidas">Dúvidas</a></nav>
+  <nav aria-label="Idiomas"><h2>Idiomas</h2><span id="pe-lang"></span></nav>
+  <nav aria-label="Saiba mais"><h2>Saiba mais</h2><a href="#pesquisas">Pesquisas</a><a href="#cursos">Cursos de universidades</a><a href="#videos">Vídeos</a><a href="#privacidade">Privacidade e créditos</a></nav>
+  <nav aria-label="Redes" data-so-adulto><h2>Redes</h2><span id="pe-redes"></span></nav>
+</div></footer>
 <div id="aviso" role="status" aria-live="polite"></div>
 <script src="conteudo.js"></script>
 <script src="curso2.js"></script>
@@ -132,5 +177,6 @@
 <script src="curso4.js"></script>
 <script src="cursos.js"></script>
 <script src="app.js"></script>
+<script src="aula.js"></script>
 </body>
 </html>
