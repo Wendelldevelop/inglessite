@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <title>Pipa idiomas</title>
-<meta name="claude:search" content="Site em português para aprender inglês, chinês, coreano, francês, japonês e espanhol. A pessoa escolhe adulto ou kids, um de três níveis ou faz um teste rápido, e treina ler, escrever, falar e ouvir em lições curtas, sons e letras, e conversas simuladas. Cada vitória vira uma fita na rabiola de uma pipa. Visual azul com botões amarelos e detalhes em rosa. A página inicial abre com uma lição rodando em um celular e mostra métodos, níveis, os sete meses, planos, links e dúvidas. Parecido com um app de idiomas como o Duolingo.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="claude:search" content="Site em português para aprender inglês, espanhol, francês, japonês, coreano e chinês. A pessoa escolhe adulto ou kids, um de três níveis ou faz um teste rápido, e segue sete meses de lições curtas para ler, escrever, falar no microfone e ouvir, com conversas, sons e letras. O curso tem quatro abas: Hoje, Treinar, Frases e Progresso. Cada lição prende uma fita na rabiola de uma pipa. Visual azul, amarelo e rosa. A página inicial abre com uma lição rodando em um celular e mostra métodos, níveis, meses, planos, links e dúvidas. Parecido com um app como o Duolingo.">
+<meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content">
+<meta name="theme-color" content="#1f4fe0">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cg stroke='%23121b45' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M18 2 33 16 18 33 3 16Z' fill='%23ff3f86'/%3E%3Cpath d='M18 2 33 16H3Z' fill='%23ffd12e'/%3E%3C/g%3E%3C/svg%3E">
 <meta name="description" content="Lições curtas e grátis de inglês, espanhol, francês, japonês, coreano e chinês, com áudio, fala e conversas. Para adultos e crianças, sem cadastro.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -12,6 +14,7 @@
 <meta property="og:description" content="Lições curtas e grátis de inglês, espanhol, francês, japonês, coreano e chinês, com áudio, fala e conversas. Para adultos e crianças, sem cadastro.">
 <link rel="stylesheet" href="estilo.css">
 <link rel="stylesheet" href="casa.css">
+<link rel="stylesheet" href="curso.css">
 </head>
 <body>
 <header>
@@ -23,13 +26,14 @@
 <main id="casa">
   <section class="topo" id="inicio"><div class="w">
     <div class="topo-tx">
-      <h1>Um idioma novo em lições de três minutos</h1>
+      <svg class="pipa-p" viewBox="0 0 96 150" aria-hidden="true"><path d="M46.4 90L46.5 98L47.2 106L47.4 114L46.3 122L43.6 130L40.4 138L38 146" fill="none" stroke="currentColor" stroke-width="2.5"/><g transform="rotate(-2 47 106)"><g transform="translate(47 106) scale(0.26)"><g><path d="M0 0C-12-22-40-24-38-2-38 20-12 20 0 0ZM0 0C12-22 40-24 38-2 38 20 12 20 0 0Z" fill="#ff3f86" class="lp"/><path d="M0 0C-12 6-28 8-37 3-34 20-12 20 0 0ZM0 0C12 6 28 8 37 3 34 20 12 20 0 0Z" fill="#121b45" opacity=".16"/><circle r="6" fill="#121b45" opacity=".55"/></g></g></g><g transform="rotate(18 46 122)"><g transform="translate(46 122) scale(0.26)"><g><path d="M0 0C-12-22-40-24-38-2-38 20-12 20 0 0ZM0 0C12-22 40-24 38-2 38 20 12 20 0 0Z" fill="#ffffff" class="lp"/><path d="M0 0C-12 6-28 8-37 3-34 20-12 20 0 0ZM0 0C12 6 28 8 37 3 34 20 12 20 0 0Z" fill="#121b45" opacity=".16"/><circle r="6" fill="#121b45" opacity=".55"/></g></g></g><g transform="translate(54 46) rotate(12) scale(0.38)"><path d="M0-110 88-14 0 118-88-14Z" fill="#ff3f86" class="lp"/><path d="M0-110 88-14H-88Z" fill="#ffd12e"/><path d="M0-110 88-14 0 118Z" fill="#121b45" opacity=".12"/><path d="M0-110V118M-88-14H88" stroke="#121b45" stroke-width="3" opacity=".5"/><path d="M0-62 38-14 0 40-38-14Z" fill="#fff"/><path d="M0-62 38-14 0 40Z" fill="#dfe6ff"/></g></svg><h1>Um idioma novo em lições de três minutos</h1>
       <p class="chamada">Você ouve, monta a frase, fala no microfone e vê na hora o que acertou. São sete meses de curso, do primeiro oi até conversar sobre trabalho.</p>
       <p class="rot" id="rot-lang">Quero aprender</p>
       <div class="escolhe" role="group" aria-labelledby="rot-lang" data-linguas></div>
       <p class="acts"><a class="btn" id="herocta" data-comeca href="#comecar">Começar grátis</a><a class="btn ghost" href="#planos" data-so-adulto>Ver planos</a></p>
       <p class="mini-nota">Grátis no lançamento, sem cartão e sem cadastro.</p>
     </div>
+    <svg class="pipa-g" viewBox="0 0 190 660" aria-hidden="true"><path d="M88 192L88.2 200L89.6 208L92 216L95 224L98.3 232L101.4 240L103.8 248L103.8 256L101.5 264L98.2 272L94.1 280L89.5 288L84.5 296L79.4 304L74.4 312L69.9 320L66.1 328L63 336L61 344L60 352L60.1 360L61.3 368L63.5 376L66.5 384L70.2 392L74.3 400L78.6 408L82.8 416L86.7 424L90 432L92.5 440L94.2 448L94.7 456L94.2 464L92.6 472L89.9 480L86.4 488L82.1 496L77.3 504L72.3 512L67.2 520L62.4 528L58 536L54.4 544L51.6 552L49.9 560L49.2 568L49.7 576L51.2 584L53.6 592L56.9 600L60.7 608L64.9 616L69.2 624L73.3 632L77.1 640L80.2 648L82.4 656" fill="none" stroke="currentColor" stroke-width="2.5"/><g transform="rotate(16 104 256)"><g transform="translate(104 256) scale(0.5)"><g><path d="M0 0C-12-22-40-24-38-2-38 20-12 20 0 0ZM0 0C12-22 40-24 38-2 38 20 12 20 0 0Z" fill="#ff3f86" class="lp"/><path d="M0 0C-12 6-28 8-37 3-34 20-12 20 0 0ZM0 0C12 6 28 8 37 3 34 20 12 20 0 0Z" fill="#121b45" opacity=".16"/><circle r="6" fill="#121b45" opacity=".55"/></g></g></g><g transform="rotate(26 70 320)"><g transform="translate(70 320) scale(0.5)"><g><path d="M0 0C-12-22-40-24-38-2-38 20-12 20 0 0ZM0 0C12-22 40-24 38-2 38 20 12 20 0 0Z" fill="#ffffff" class="lp"/><path d="M0 0C-12 6-28 8-37 3-34 20-12 20 0 0ZM0 0C12 6 28 8 37 3 34 20 12 20 0 0Z" fill="#121b45" opacity=".16"/><circle r="6" fill="#121b45" opacity=".55"/></g></g></g><g transform="rotate(-21 63 376)"><g transform="translate(63 376) scale(0.5)"><g><path d="M0 0C-12-22-40-24-38-2-38 20-12 20 0 0ZM0 0C12-22 40-24 38-2 38 20 12 20 0 0Z" fill="#5fe0c0" class="lp"/><path d="M0 0C-12 6-28 8-37 3-34 20-12 20 0 0ZM0 0C12 6 28 8 37 3 34 20 12 20 0 0Z" fill="#121b45" opacity=".16"/><circle r="6" fill="#121b45" opacity=".55"/></g></g></g><g transform="rotate(-11 93 440)"><g transform="translate(93 440) scale(0.5)"><g><path d="M0 0C-12-22-40-24-38-2-38 20-12 20 0 0ZM0 0C12-22 40-24 38-2 38 20 12 20 0 0Z" fill="#ff8a3d" class="lp"/><path d="M0 0C-12 6-28 8-37 3-34 20-12 20 0 0ZM0 0C12 6 28 8 37 3 34 20 12 20 0 0Z" fill="#121b45" opacity=".16"/><circle r="6" fill="#121b45" opacity=".55"/></g></g></g><g transform="rotate(32 77 504)"><g transform="translate(77 504) scale(0.5)"><g><path d="M0 0C-12-22-40-24-38-2-38 20-12 20 0 0ZM0 0C12-22 40-24 38-2 38 20 12 20 0 0Z" fill="#a9c1ff" class="lp"/><path d="M0 0C-12 6-28 8-37 3-34 20-12 20 0 0ZM0 0C12 6 28 8 37 3 34 20 12 20 0 0Z" fill="#121b45" opacity=".16"/><circle r="6" fill="#121b45" opacity=".55"/></g></g></g><g transform="rotate(-3 49 568)"><g transform="translate(49 568) scale(0.5)"><g><path d="M0 0C-12-22-40-24-38-2-38 20-12 20 0 0ZM0 0C12-22 40-24 38-2 38 20 12 20 0 0Z" fill="#ffd12e" class="lp"/><path d="M0 0C-12 6-28 8-37 3-34 20-12 20 0 0ZM0 0C12 6 28 8 37 3 34 20 12 20 0 0Z" fill="#121b45" opacity=".16"/><circle r="6" fill="#121b45" opacity=".55"/></g></g></g><g transform="translate(104 104) rotate(12) scale(0.8)"><path d="M0-110 88-14 0 118-88-14Z" fill="#ff3f86" class="lp"/><path d="M0-110 88-14H-88Z" fill="#ffd12e"/><path d="M0-110 88-14 0 118Z" fill="#121b45" opacity=".12"/><path d="M0-110V118M-88-14H88" stroke="#121b45" stroke-width="3" opacity=".5"/><path d="M0-62 38-14 0 40-38-14Z" fill="#fff"/><path d="M0-62 38-14 0 40Z" fill="#dfe6ff"/></g></svg>
     <div class="aula" id="aula"></div>
   </div></section>
 
@@ -40,6 +44,16 @@
     <div><dt>Lições para crianças</dt><dd data-n="k"></dd></div>
     <div><dt>Frases com áudio, por idioma</dt><dd data-n="f"></dd></div>
   </dl></section>
+
+  <section class="partes" id="dentro">
+    <div class="cab w"><h2>Por dentro do curso</h2><p>São quatro partes, sempre à mão. Você abre e já sabe o que fazer hoje.</p></div>
+    <ul>
+      <li><div><h3>Hoje</h3><p>A próxima lição já vem escolhida. Cada uma prende uma fita na sua pipa.</p></div><img src="img/hoje.webp" width="600" height="1077" alt="Tela Hoje: a próxima lição, a pipa com as fitas e o mês 1" loading="lazy"></li>
+      <li><div><h3>Treinar</h3><p>Ouvir, falar, ler ou escrever. Tem conversas e os sons difíceis para brasileiros.</p></div><img src="img/treinar.webp" width="600" height="1077" alt="Tela Treinar: botões para ouvir, falar, ler e escrever" loading="lazy"></li>
+      <li><div><h3>Frases</h3><p>Tudo que você aprendeu fica guardado. Procure, ouça uma ou ouça todas.</p></div><img src="img/frases.webp" width="600" height="1077" alt="Tela Frases: caderno com busca, áudio e quando cada frase volta" loading="lazy"></li>
+      <li><div><h3>Progresso</h3><p>Seus dias de estudo, os selos de cada mês e o que você já consegue falar.</p></div><img src="img/progresso.webp" width="600" height="1077" alt="Tela Progresso: fitas, dias de estudo e selos dos meses" loading="lazy"></li>
+    </ul>
+  </section>
 
   <section class="sec" id="metodos"><div class="w">
     <div class="cab"><h2>Quatro jeitos de estudar que já foram medidos</h2><p>Em cada um, o que você faz no Pipa e o que pesquisadores encontraram em outras turmas.</p></div>
@@ -77,11 +91,11 @@
     <div class="q-a"><div><h3>Adulto</h3><p>Café, viagem, trabalho e opinião. Frases que você usa ainda esta semana.</p>
       <ul><li><span data-n="a"></span> lições e <span data-n="ca"></span> conversas</li><li>Escreve de memória e fala sem ver a resposta</li><li>Prova e selo no fim de cada mês</li></ul>
       <a class="btn" href="#comecar" data-a="ini-modo" data-v="a">Quero para mim</a></div>
-      <img src="img/adulto.webp" width="600" height="831" alt="Tela do curso adulto: uma conversa de café em inglês" loading="lazy"></div>
+      <img src="img/adulto.webp" width="600" height="1077" alt="Tela do curso adulto: uma conversa de café em inglês" loading="lazy"></div>
     <div class="q-k"><div><h3>Kids</h3><p>Bichos, cores, lanche e histórias. Letras grandes e nada de digitar.</p>
       <ul><li><span data-n="k"></span> lições e <span data-n="ck"></span> conversas</li><li>Começa com figuras e som</li><li>Microfone só liga com um adulto por perto</li></ul>
       <a class="btn azul" href="#comecar" data-a="ini-modo" data-v="k">É para criança</a></div>
-      <img src="img/kids.webp" width="600" height="831" alt="Tela do curso Kids: ligar os bichos às palavras em inglês" loading="lazy"></div>
+      <img src="img/kids.webp" width="600" height="862" alt="Tela do curso Kids: escolher a figura do bicho que a palavra diz" loading="lazy"></div>
   </section>
 
   <section class="sec suave" id="planos"><div class="w">
@@ -105,7 +119,7 @@
     <div class="cab"><h2>Dúvidas comuns</h2><p>Não achou a sua? Veja também a <a href="#privacidade">página de privacidade e créditos</a>.</p></div>
     <div class="faq">
       <details open data-so-adulto><summary>Quanto custa?</summary><p>Hoje, nada. Durante o lançamento, todas as lições são grátis, sem cartão. Depois, os planos previstos vão de <span data-p="1"></span> por um mês a <span data-p="6"></span> por seis meses, e o vitalício custa <span data-p="v"></span>.</p></details>
-      <details><summary>Preciso criar conta?</summary><p>Não. Seu progresso fica guardado neste navegador. Para passar para outro aparelho, abra a sua trilha e toque em “Guardar ou trazer progresso”.</p></details>
+      <details><summary>Preciso criar conta?</summary><p>Não. Seu progresso fica guardado neste navegador. Para usar em outro aparelho, abra a tela Progresso e toque em “Guardar ou trazer progresso”.</p></details>
       <details><summary>Funciona no celular?</summary><p>Sim, direto no navegador, sem instalar nada. Para falar no microfone, abra no Chrome.</p></details>
       <details><summary>Preciso falar no microfone?</summary><p>Não. Você pode pular a fala e montar a frase no lugar. Se quiser falar, o site mostra quais palavras saíram certas.</p></details>
       <details><summary>Quanto tempo leva por dia?</summary><p>Uma lição leva uns 3 minutos. Com duas lições e a revisão, são uns 10 minutos por dia. No começo você escolhe se quer uma, duas ou quatro.</p></details>
@@ -149,7 +163,7 @@
   <section class="band" id="privacidade"><div class="w priv">
     <h2>Privacidade e créditos</h2>
     <h3>Seus dados</h3>
-    <p>O Pipa não pede nome, e-mail nem senha. Lições, acertos e escolhas ficam guardados só neste navegador. Para levar a outro aparelho, copie o código em “Guardar ou trazer progresso”, na sua trilha. O código guarda só o seu avanço, sem nome nem voz. Para apagar tudo, limpe os dados do site no navegador.</p>
+    <p>O Pipa não pede nome, e-mail nem senha. Lições, acertos e escolhas ficam guardados só neste navegador. Para levar a outro aparelho, copie o código em “Guardar ou trazer progresso”, na tela Progresso. O código guarda só o seu avanço, sem nome nem voz. Para apagar tudo, limpe os dados do site no navegador.</p>
     <h3>Microfone</h3>
     <p>Ele só liga quando você toca no botão. O Pipa não guarda sua voz. Para virar texto, o áudio pode passar pelo serviço de voz do navegador, como o do Google no Chrome, com as regras de privacidade desse serviço. O que o site entendeu fica só neste navegador.</p>
     <h3>Crianças</h3>

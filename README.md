@@ -3,6 +3,13 @@
 Site para estudar idiomas em português: inglês, espanhol, francês, japonês, coreano e chinês.
 São sete meses de curso, com duas lições por dia, em três níveis, nos modos Adulto e Kids. Cada lição vira uma fita na pipa.
 
+O curso tem quatro abas:
+
+- **Hoje**: a próxima lição, já escolhida, e as lições do mês.
+- **Treinar**: ouvir, falar, ler ou escrever, conversas, aulas de fala, letras e sons.
+- **Frases**: o caderno com tudo que a pessoa aprendeu. Dá para procurar e ouvir uma ou todas.
+- **Progresso**: dias de estudo, selos dos meses e o que a pessoa já consegue falar.
+
 ## Abrir no computador
 
 O site precisa de um servidor simples. Se abrir o `index.html` com dois cliques, o áudio não toca.
@@ -26,7 +33,13 @@ Quando o site tiver endereço próprio, troque o valor de `ENDERECO` em `conteud
 | Onde | O que tem |
 |---|---|
 | `index.html`, `casa.css`, `aula.js`, `img/` | página inicial e a lição que roda na abertura |
-| `estilo.css`, `app.js` | visual e funcionamento do curso |
+| `curso.css` | visual do curso por dentro |
+| `estilo.css` | cores, letras e botões usados no site todo |
+| `fonte/motor.js` | conteúdo, memória, som, microfone, correção e criação dos exercícios |
+| `fonte/casa.js` | funcionamento da página inicial |
+| `fonte/telas.js` | as telas do curso |
+| `fonte/navega.js` | o que acontece em cada toque e a troca de tela |
+| `app.js` | os quatro arquivos de `fonte/` juntos, gerado por `node monta.js` |
 | `conteudo.js`, `curso2.js`, `curso3.js`, `curso4.js` | lições e conversas em português |
 | `cursos.js` | cursos gratuitos de universidades |
 | `idiomas/XX.json` | frases, pronúncia, respostas aceitas e dicas de cada idioma |
@@ -35,19 +48,34 @@ Quando o site tiver endereço próprio, troque o valor de `ENDERECO` em `conteud
 | `fontes/` | letras Gabarito e Figtree |
 | `ferramentas/` | textos de origem, gravação de áudio e testes |
 
+## Mudar o funcionamento
+
+Edite os arquivos de `fonte/` e rode `node monta.js`. Não edite `app.js` nem `idiomas/XX.js`: eles são refeitos toda vez.
+
 ## Mudar uma frase
 
 1. Edite `idiomas/XX.json`.
 2. Rode `node monta.js`.
-3. Se o texto falado mudou, grave o áudio de novo.
+3. Se o texto falado mudou, grave o áudio de novo. Dê um nome novo ao pacote (`audio/XX-nome.mp3`), para nenhum navegador tocar o antigo.
 
 A ordem das frases não pode mudar, porque o progresso dos alunos usa o número de cada uma. Frases novas entram sempre no fim.
 
-Os programas em `ferramentas/` têm caminhos de pasta da máquina onde foram feitos. Ajuste antes de usar.
+## Testes
+
+Ficam em `ferramentas/testes/` e usam o Playwright. Rode a partir da pasta principal, por exemplo:
+
+```
+node ferramentas/testes/rm.js en . a1     # um robô faz todas as lições do nível 1 adulto de inglês
+node ferramentas/testes/sim7.js a         # simula 210 dias de estudo
+node ferramentas/testes/cb.js en es       # confere se toda frase tem áudio
+node ferramentas/testes/contraste.js      # mede o contraste dos textos, no claro e no escuro
+```
+
+Os programas em `ferramentas/audio/` e `ferramentas/conteudo/` têm caminhos de pasta da máquina onde foram feitos. Ajuste antes de usar.
 
 ## Progresso dos alunos
 
-Fica guardado só no navegador de cada pessoa. Não há cadastro nem servidor. Para mudar de aparelho, o aluno usa "Guardar ou trazer progresso" na trilha.
+Fica guardado só no navegador de cada pessoa. Não há cadastro nem servidor. Para mudar de aparelho, o aluno usa "Guardar ou trazer progresso" na aba Progresso.
 
 ## Créditos
 
