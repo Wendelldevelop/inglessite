@@ -240,3 +240,5 @@ header[hidden]{display:none}
 @keyframes sobebarra{from{transform:translateY(60%)}}
 @media(prefers-reduced-motion:reduce){.pmini{opacity:1;transform:none}}
 [data-parado] .pmini{opacity:1;transform:none;transition:none!important}
+#aviso{pointer-events:none}
+@media(max-width:760px){body:has(.lic) #aviso{top:max(12px,env(safe-area-inset-top));bottom:auto}}
